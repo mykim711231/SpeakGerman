@@ -13,7 +13,12 @@ export type SettingsData = {
   showTarget: boolean;
   showKo: boolean;
   showChunks: boolean;
+  /** 단어장·단어 시트·플래시카드의 발음. */
   showIpa: boolean;
+  /** 대화 본문의 발음(병음·가나·로마자). LANG.dialogueReading인 언어에서만 쓴다. */
+  showDialogueReading: boolean;
+  /** 레벨이 오를수록 본문 발음을 줄인다: 1·2레벨 표시, 3레벨 줄마다 눌러서 보기, 4레벨 숨김. */
+  fadeReading: boolean;
   theme: Theme;
   keepAwake: boolean;
   ttsVolume: number;
@@ -47,6 +52,8 @@ export const KOREAN_AUDIO_DEFAULTS = {
 
 export const STUDY_SETTING_DEFAULTS = {
   showIpa: true,
+  showDialogueReading: true,
+  fadeReading: false,
   theme: 'light' as Theme,
   keepAwake: false,
   ttsVolume: 1,
@@ -76,7 +83,7 @@ type S = SettingsData & {
   setKoreanVoiceUri: (v: string | null) => void;
   setKoreanRate: (v: number) => void;
   setKoOrder: (v: 'after' | 'before') => void;
-  toggle: (k: 'showTarget' | 'showKo' | 'showChunks' | 'showIpa' | 'flashcardAutoPlay' | 'readKoreanInLessons' | 'readKoreanInPractice') => void;
+  toggle: (k: 'showTarget' | 'showKo' | 'showChunks' | 'showIpa' | 'showDialogueReading' | 'fadeReading' | 'flashcardAutoPlay' | 'readKoreanInLessons' | 'readKoreanInPractice') => void;
   setFontSize: (v: FontSize) => void;
   setBlueLight: (v: BlueLight) => void;
   setLevel: (v: StudyLevel) => void;
@@ -128,12 +135,14 @@ export const useSettingsStore = create<S>()(
     }),
     {
       name: 'speakgerman-settings',
-      version: 3,
+      version: 4,
       migrate: (persisted) => {
         const state = (persisted ?? {}) as Partial<S>;
         return {
           ...state,
           theme: state.theme === 'system' || !state.theme ? 'light' : state.theme,
+          // 발음 토글이 둘로 갈렸다. 예전에 발음을 껐다면 본문도 꺼진 채로 둔다.
+          showDialogueReading: state.showDialogueReading ?? state.showIpa ?? true,
           deviceAB: state.deviceAB ?? true,
           voiceUriB: state.voiceUriB ?? null,
         } as S;
