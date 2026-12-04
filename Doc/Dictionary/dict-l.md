@@ -2,7 +2,7 @@
 
 단어 수: 105
 
-### l | /ɛl/
+### L | /ɛl/
 - 품사: 명사
 - 뜻:
   1. L 사이즈
@@ -34,7 +34,7 @@
   - vol8-05 / 응용 대화 1
 - 상태: draft
 
-### lage | /ˈlaːɡə/
+### Lage | /ˈlaːɡə/
 - 품사: 명사
 - 뜻:
   1. 상황
@@ -42,7 +42,7 @@
   - vol8-03 / 응용 대화 1
 - 상태: draft
 
-### lager | /ˈlaːɡɐ/
+### Lager | /ˈlaːɡɐ/
 - 품사: 명사
 - 뜻:
   1. 창고
@@ -52,7 +52,7 @@
   - vol7-14 / 응용 대화 1
 - 상태: draft
 
-### landung | /ˈlandʊŋ/
+### Landung | /ˈlandʊŋ/
 - 품사: 명사
 - 뜻:
   1. 착륙
@@ -175,7 +175,7 @@
   - vol8-19 / 응용 대화 1
 - 상태: draft
 
-### laptop | /ˈlɛptɔp/
+### Laptop | /ˈlɛptɔp/
 - 품사: 명사
 - 뜻:
   1. 노트북
@@ -262,7 +262,7 @@
   - vol8-12 / 기본 대화 1
 - 상태: draft
 
-### lastschrift | /ˈlastʃʁɪft/
+### Lastschrift | /ˈlastʃʁɪft/
 - 품사: 명사
 - 뜻:
   1. 자동이체
@@ -270,7 +270,7 @@
   - vol3-04 / 응용 대화 1
 - 상태: draft
 
-### laufband | /ˈlaʊ̯fbant/
+### Laufband | /ˈlaʊ̯fbant/
 - 품사: 명사
 - 뜻:
   1. 러닝머신
@@ -304,7 +304,7 @@
   - vol7-19 / 응용 대화 1
 - 상태: draft
 
-### laufwerk | /ˈlaʊ̯fvɛʁk/
+### Laufwerk | /ˈlaʊ̯fvɛʁk/
 - 품사: 명사
 - 뜻:
   1. 드라이브
@@ -313,7 +313,7 @@
   - vol5-15 / 응용 대화 1
 - 상태: draft
 
-### laufzeit | /ˈlaʊ̯ftsaɪ̯t/
+### Laufzeit | /ˈlaʊ̯ftsaɪ̯t/
 - 품사: 명사
 - 뜻:
   1. 약정 기간
@@ -327,7 +327,7 @@
   - vol6-19 / 기본 대화 1
 - 상태: draft
 
-### laufzeitende | /ˈlaʊ̯ftsaɪ̯tˌʔɛndə/
+### Laufzeitende | /ˈlaʊ̯ftsaɪ̯tˌʔɛndə/
 - 품사: 명사
 - 뜻:
   1. 계약 기간 종료
@@ -365,7 +365,7 @@
   - vol8-10 / 기본 대화 1
 - 상태: draft
 
-### layout | /leˈaʊ̯t/
+### Layout | /leˈaʊ̯t/
 - 품사: 명사
 - 뜻:
   1. 레이아웃
@@ -384,7 +384,7 @@
   - vol7-14 / 응용 대화 1
 - 상태: draft
 
-### leder | /ˈleːdɐ/
+### Leder | /ˈleːdɐ/
 - 품사: 명사
 - 뜻:
   1. 가죽
@@ -392,7 +392,7 @@
   - vol2-17 / 응용 대화 1
 - 상태: draft
 
-### lee | /leː/
+### Lee | /leː/
 - 품사: 명사
 - 뜻:
   1. 리(성씨)
@@ -443,7 +443,7 @@
   - vol6-05 / 기본 대화 1
 - 상태: draft
 
-### lehren | /ˈleːʁən/
+### Lehren | /ˈleːʁən/
 - 품사: 명사
 - 뜻:
   1. 교훈
@@ -559,7 +559,7 @@
   - vol6-11 / 응용 대화 1
 - 상태: draft
 
-### leistung | /ˈlaɪ̯stʊŋ/
+### Leistung | /ˈlaɪ̯stʊŋ/
 - 품사: 명사
 - 뜻:
   1. 성과, 실적
@@ -568,7 +568,7 @@
   - vol6-18 / 응용 대화 1
 - 상태: draft
 
-### leistungen | /ˈlaɪ̯stʊŋən/
+### Leistungen | /ˈlaɪ̯stʊŋən/
 - 품사: 명사
 - 뜻:
   1. 서비스, 급부
@@ -576,7 +576,7 @@
   - vol7-01 / 응용 대화 1
 - 상태: draft
 
-### leitung | /ˈlaɪ̯tʊŋ/
+### Leitung | /ˈlaɪ̯tʊŋ/
 - 품사: 명사
 - 뜻:
   1. 연결, 회선
@@ -587,7 +587,7 @@
   - vol8-15 / 응용 대화 1
 - 상태: draft
 
-### lena | /ˈleːna/
+### Lena | /ˈleːna/
 - 품사: 명사
 - 뜻:
   1. 레나
@@ -596,7 +596,7 @@
   - vol3-10 / 기본 대화 1
 - 상태: draft
 
-### lenkungskreis | /ˈlɛŋkʊŋsˌkʁaɪ̯s/
+### Lenkungskreis | /ˈlɛŋkʊŋsˌkʁaɪ̯s/
 - 품사: 명사
 - 뜻:
   1. 운영 위원회
@@ -604,7 +604,7 @@
   - vol5-05 / 응용 대화 1
 - 상태: draft
 
-### leonhardt | /ˈleːɔnhaʁt/
+### Leonhardt | /ˈleːɔnhaʁt/
 - 품사: 명사
 - 뜻:
   1. 레온하르트
@@ -691,7 +691,7 @@
   - vol8-15 / 기본 대화 1
 - 상태: draft
 
-### licht | /lɪçt/
+### Licht | /lɪçt/
 - 품사: 명사
 - 뜻:
   1. 불, 빛
@@ -729,7 +729,7 @@
   - vol4-19 / 기본 대화 1
 - 상태: draft
 
-### lieferantenvielfalt | /ˈliːfəʁantn̩ˌfiːlfalt/
+### Lieferantenvielfalt | /ˈliːfəʁantn̩ˌfiːlfalt/
 - 품사: 명사
 - 뜻:
   1. 공급처 다양성
@@ -745,7 +745,7 @@
   - vol1-15 / 응용 대화 1
 - 상태: draft
 
-### lieferengpasses | /ˈliːfɐˌʔɛŋpasəs/
+### Lieferengpasses | /ˈliːfɐˌʔɛŋpasəs/
 - 품사: 명사
 - 뜻:
   1. 납품 병목
@@ -753,7 +753,7 @@
   - vol7-02 / 기본 대화 1
 - 상태: draft
 
-### lieferfrist | /ˈliːfɐfʁɪst/
+### Lieferfrist | /ˈliːfɐfʁɪst/
 - 품사: 명사
 - 뜻:
   1. 납기
@@ -761,7 +761,7 @@
   - vol4-11 / 기본 대화 1
 - 상태: draft
 
-### lieferkapazität | /ˈliːfɐkapatsiˌtɛːt/
+### Lieferkapazität | /ˈliːfɐkapatsiˌtɛːt/
 - 품사: 명사
 - 뜻:
   1. 납품 능력
@@ -786,7 +786,7 @@
   - vol8-18 / 기본 대화 1
 - 상태: draft
 
-### lieferrhythmus | /ˈliːfɐˌʁʏtmʊs/
+### Lieferrhythmus | /ˈliːfɐˌʁʏtmʊs/
 - 품사: 명사
 - 뜻:
   1. 납품 주기
@@ -794,7 +794,7 @@
   - vol6-01 / 응용 대화 1
 - 상태: draft
 
-### lieferschein | /ˈliːfɐʃaɪ̯n/
+### Lieferschein | /ˈliːfɐʃaɪ̯n/
 - 품사: 명사
 - 뜻:
   1. 배송 전표
@@ -819,7 +819,7 @@
   - vol7-03 / 기본 대화 1
 - 상태: draft
 
-### liefertermin | /ˈliːfɐtɛʁˌmiːn/
+### Liefertermin | /ˈliːfɐtɛʁˌmiːn/
 - 품사: 명사
 - 뜻:
   1. 납품 일자
@@ -829,7 +829,7 @@
   - vol7-02 / 기본 대화 1
 - 상태: draft
 
-### liefertreue | /ˈliːfɐˌtʁɔʏ̯ə/
+### Liefertreue | /ˈliːfɐˌtʁɔʏ̯ə/
 - 품사: 명사
 - 뜻:
   1. 납기 준수
@@ -837,7 +837,7 @@
   - vol5-10 / 기본 대화 1
 - 상태: draft
 
-### lieferung | /ˈliːfəʁʊŋ/
+### Lieferung | /ˈliːfəʁʊŋ/
 - 품사: 명사
 - 뜻:
   1. 배달, 납품
@@ -859,7 +859,7 @@
   - vol7-17 / 기본 대화 1
 - 상태: draft
 
-### lieferungen | /ˈliːfəʁʊŋən/
+### Lieferungen | /ˈliːfəʁʊŋən/
 - 품사: 명사
 - 뜻:
   1. 납품
@@ -868,7 +868,7 @@
   - vol6-10 / 기본 대화 1
 - 상태: draft
 
-### liefervertrag | /ˈliːfɐfɛʁˌtʁaːk/
+### Liefervertrag | /ˈliːfɐfɛʁˌtʁaːk/
 - 품사: 명사
 - 뜻:
   1. 공급 계약
@@ -876,7 +876,7 @@
   - vol6-12 / 기본 대화 1
 - 상태: draft
 
-### lieferverzug | /ˈliːfɐfɛʁˌtsuːk/
+### Lieferverzug | /ˈliːfɐfɛʁˌtsuːk/
 - 품사: 명사
 - 뜻:
   1. 납기 지연
@@ -884,7 +884,7 @@
   - vol6-12 / 기본 대화 1
 - 상태: draft
 
-### lieferzeit | /ˈliːfɐtsaɪ̯t/
+### Lieferzeit | /ˈliːfɐtsaɪ̯t/
 - 품사: 명사
 - 뜻:
   1. 배송 시간, 납기
@@ -900,7 +900,7 @@
   - vol7-14 / 응용 대화 1
 - 상태: draft
 
-### lieferzeiten | /ˈliːfɐtsaɪ̯tn̩/
+### Lieferzeiten | /ˈliːfɐtsaɪ̯tn̩/
 - 품사: 명사
 - 뜻:
   1. 납품 기간
@@ -945,7 +945,7 @@
   - vol8-13 / 응용 대화 1
 - 상태: draft
 
-### linde | /ˈlɪndə/
+### Linde | /ˈlɪndə/
 - 품사: 명사
 - 뜻:
   1. 린데(보리수)
@@ -953,7 +953,7 @@
   - vol1-02 / 기본 대화 1
 - 상태: draft
 
-### linie | /ˈliːni̯ə/
+### Linie | /ˈliːni̯ə/
 - 품사: 명사
 - 뜻:
   1. 노선
@@ -990,7 +990,7 @@
   - vol1-03 / 묶음 단어 1
 - 상태: draft
 
-### liste | /ˈlɪstə/
+### Liste | /ˈlɪstə/
 - 품사: 명사
 - 뜻:
   1. 목록
@@ -998,7 +998,7 @@
   - vol5-07 / 기본 대화 1
 - 상태: draft
 
-### lobby | /ˈlɔbi/
+### Lobby | /ˈlɔbi/
 - 품사: 명사
 - 뜻:
   1. 로비
@@ -1014,7 +1014,7 @@
   - vol7-09 / 묶음 단어 2
 - 상태: draft
 
-### logik | /ˈloːɡɪk/
+### Logik | /ˈloːɡɪk/
 - 품사: 명사
 - 뜻:
   1. 논리
@@ -1031,7 +1031,7 @@
   - vol8-15 / 묶음 단어 1
 - 상태: draft
 
-### logistik | /loˈɡɪstɪk/
+### Logistik | /loˈɡɪstɪk/
 - 품사: 명사
 - 뜻:
   1. 물류
@@ -1048,7 +1048,7 @@
   - vol7-06 / 기본 대화 1
 - 상태: draft
 
-### lösung | /ˈløːzʊŋ/
+### Lösung | /ˈløːzʊŋ/
 - 품사: 명사
 - 뜻:
   1. 해결책
@@ -1063,7 +1063,7 @@
   - vol8-13 / 응용 대화 1
 - 상태: draft
 
-### luft | /lʊft/
+### Luft | /lʊft/
 - 품사: 명사
 - 뜻:
   1. 공기, 여지
@@ -1071,7 +1071,7 @@
   - vol4-10 / 기본 대화 1
 - 상태: draft
 
-### lust | /lʊst/
+### Lust | /lʊst/
 - 품사: 명사
 - 뜻:
   1. 욕구, 기분

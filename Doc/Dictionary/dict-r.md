@@ -2,7 +2,7 @@
 
 단어 수: 111
 
-### rabatt | /ˈʁabaːt/
+### Rabatt | /ˈʁabaːt/
 - 품사: 명사
 - 뜻:
   1. 할인
@@ -12,7 +12,7 @@
   - vol6-09 / 응용 대화 1
 - 상태: draft
 
-### rahmen | /ˈʁaːmən/
+### Rahmen | /ˈʁaːmən/
 - 품사: 명사
 - 뜻:
   1. 범위, 틀
@@ -20,7 +20,7 @@
   - vol8-08 / 응용 대화 1
 - 상태: draft
 
-### rahmenbedingungen | /ˈʁaːmənbəˌdɪŋʊŋən/
+### Rahmenbedingungen | /ˈʁaːmənbəˌdɪŋʊŋən/
 - 품사: 명사
 - 뜻:
   1. 기본 조건
@@ -28,7 +28,7 @@
   - vol6-15 / 기본 대화 1
 - 상태: draft
 
-### rahmenvertrag | /ˈʁaːmənfɛɐ̯ˌtʁaːk/
+### Rahmenvertrag | /ˈʁaːmənfɛɐ̯ˌtʁaːk/
 - 품사: 명사
 - 뜻:
   1. 기본 계약
@@ -38,7 +38,7 @@
   - vol7-17 / 기본 대화 1
 - 상태: draft
 
-### rate | /ˈʁaːtə/
+### Rate | /ˈʁaːtə/
 - 품사: 명사
 - 뜻:
   1. 할부금, 회차
@@ -46,7 +46,7 @@
   - vol6-11 / 응용 대화 1
 - 상태: draft
 
-### raten | /ˈʁaːtn̩/
+### Raten | /ˈʁaːtn̩/
 - 품사: 명사
 - 뜻:
   1. 분할금(복수)
@@ -55,7 +55,7 @@
   - vol6-11 / 응용 대화 1
 - 상태: draft
 
-### ratenzahlung | /ˈʁaːtn̩ˌtsaːlʊŋ/
+### Ratenzahlung | /ˈʁaːtn̩ˌtsaːlʊŋ/
 - 품사: 명사
 - 뜻:
   1. 분할 납부
@@ -63,7 +63,7 @@
   - vol6-11 / 응용 대화 1
 - 상태: draft
 
-### rathaus | /ˈʁaːthaʊs/
+### Rathaus | /ˈʁaːthaʊs/
 - 품사: 명사
 - 뜻:
   1. 시청
@@ -88,7 +88,7 @@
   - vol4-04 / 응용 대화 1
 - 상태: draft
 
-### reaktionszeit | /ʁeakˈtsi̯oːnsˌtsaɪ̯t/
+### Reaktionszeit | /ʁeakˈtsi̯oːnsˌtsaɪ̯t/
 - 품사: 명사
 - 뜻:
   1. 응답 시간
@@ -96,7 +96,7 @@
   - vol6-14 / 응용 대화 1
 - 상태: draft
 
-### reaktionszeiten | /ʁeakˈtsi̯oːnsˌtsaɪ̯tn̩/
+### Reaktionszeiten | /ʁeakˈtsi̯oːnsˌtsaɪ̯tn̩/
 - 품사: 명사
 - 뜻:
   1. 응답 시간(복수)
@@ -129,7 +129,7 @@
   - vol6-15 / 응용 대화 1
 - 상태: draft
 
-### rechnung | /ˈʁɛçnʊŋ/
+### Rechnung | /ˈʁɛçnʊŋ/
 - 품사: 명사
 - 뜻:
   1. 청구서
@@ -144,7 +144,7 @@
   - vol6-19 / 기본 대화 1
 - 상태: draft
 
-### rechnungen | /ˈʁɛçnʊŋən/
+### Rechnungen | /ˈʁɛçnʊŋən/
 - 품사: 명사
 - 뜻:
   1. 청구서(복수)
@@ -152,7 +152,7 @@
   - vol5-01 / 응용 대화 1
 - 상태: draft
 
-### rechnungsbetrag | /ˈʁɛçnʊŋsbəˌtʁaːk/
+### Rechnungsbetrag | /ˈʁɛçnʊŋsbəˌtʁaːk/
 - 품사: 명사
 - 뜻:
   1. 청구 금액
@@ -207,7 +207,7 @@
   - vol1-03 / 묶음 단어 1
 - 상태: draft
 
-### rechtsabteilung | /ˈʁɛçtsʔapˌtaɪ̯lʊŋ/
+### Rechtsabteilung | /ˈʁɛçtsʔapˌtaɪ̯lʊŋ/
 - 품사: 명사
 - 뜻:
   1. 법무팀
@@ -215,7 +215,7 @@
   - vol6-15 / 기본 대화 1
 - 상태: draft
 
-### rechtsabteilungen | /ˈʁɛçtsʔapˌtaɪ̯lʊŋən/
+### Rechtsabteilungen | /ˈʁɛçtsʔapˌtaɪ̯lʊŋən/
 - 품사: 명사
 - 뜻:
   1. 법무팀(복수)
@@ -254,7 +254,7 @@
   - vol8-12 / 응용 대화 1
 - 상태: draft
 
-### redezeit | /ˈʁeːdəˌtsaɪ̯t/
+### Redezeit | /ˈʁeːdəˌtsaɪ̯t/
 - 품사: 명사
 - 뜻:
   1. 발언 시간
@@ -262,7 +262,7 @@
   - vol8-12 / 응용 대화 1
 - 상태: draft
 
-### reduktion | /ʁedʊkˈtsi̯oːn/
+### Reduktion | /ʁedʊkˈtsi̯oːn/
 - 품사: 명사
 - 뜻:
   1. 감축, 단축
@@ -278,7 +278,7 @@
   - vol4-12 / 기본 대화 1
 - 상태: draft
 
-### referenzen | /ʁefəˈʁɛntsn̩/
+### Referenzen | /ʁefəˈʁɛntsn̩/
 - 품사: 명사
 - 뜻:
   1. 참고 사례
@@ -286,7 +286,7 @@
   - vol6-14 / 기본 대화 1
 - 상태: draft
 
-### referenzliste | /ʁefəˈʁɛntsˌlɪstə/
+### Referenzliste | /ʁefəˈʁɛntsˌlɪstə/
 - 품사: 명사
 - 뜻:
   1. 참고 사례 목록
@@ -294,7 +294,7 @@
   - vol6-14 / 기본 대화 1
 - 상태: draft
 
-### regel | /ˈʁeːɡl̩/
+### Regel | /ˈʁeːɡl̩/
 - 품사: 명사
 - 뜻:
   1. 규칙
@@ -323,7 +323,7 @@
   - vol3-05 / 기본 대화 1
 - 상태: draft
 
-### regeln | /ˈʁeːɡl̩n/
+### Regeln | /ˈʁeːɡl̩n/
 - 품사: 명사
 - 뜻:
   1. 규칙(복수)
@@ -334,7 +334,7 @@
   - vol8-12 / 응용 대화 1
 - 상태: draft
 
-### regelung | /ˈʁeːɡəlʊŋ/
+### Regelung | /ˈʁeːɡəlʊŋ/
 - 품사: 명사
 - 뜻:
   1. 규정, 규칙
@@ -342,7 +342,7 @@
   - vol5-11 / 응용 대화 1
 - 상태: draft
 
-### regen | /ˈʁeːɡn̩/
+### Regen | /ˈʁeːɡn̩/
 - 품사: 명사
 - 뜻:
   1. 비
@@ -350,7 +350,7 @@
   - vol1-11 / 응용 대화 1
 - 상태: draft
 
-### region | /ʁeˈɡi̯oːn/
+### Region | /ʁeˈɡi̯oːn/
 - 품사: 명사
 - 뜻:
   1. 지역
@@ -358,7 +358,7 @@
   - vol6-14 / 기본 대화 1
 - 상태: draft
 
-### regionen | /ʁeˈɡi̯oːnən/
+### Regionen | /ʁeˈɡi̯oːnən/
 - 품사: 명사
 - 뜻:
   1. 지역(복수)
@@ -392,7 +392,7 @@
   - vol7-07 / 응용 대화 1
 - 상태: draft
 
-### reichweite | /ˈʁaɪ̯çˌvaɪ̯tə/
+### Reichweite | /ˈʁaɪ̯çˌvaɪ̯tə/
 - 품사: 명사
 - 뜻:
   1. 도달 범위
@@ -400,7 +400,7 @@
   - vol6-16 / 응용 대화 1
 - 상태: draft
 
-### reihe | /ˈʁaɪ̯ə/
+### Reihe | /ˈʁaɪ̯ə/
 - 품사: 명사
 - 뜻:
   1. 줄, 열
@@ -410,7 +410,7 @@
   - vol8-12 / 기본 대화 1
 - 상태: draft
 
-### reihenfolge | /ˈʁaɪ̯ənˌfɔlɡə/
+### Reihenfolge | /ˈʁaɪ̯ənˌfɔlɡə/
 - 품사: 명사
 - 뜻:
   1. 순서
@@ -431,7 +431,7 @@
   - vol3-12 / 주요 단어
 - 상태: draft
 
-### reinigung | /ˈʁaɪ̯nɪɡʊŋ/
+### Reinigung | /ˈʁaɪ̯nɪɡʊŋ/
 - 품사: 명사
 - 뜻:
   1. 세탁
@@ -439,7 +439,7 @@
   - vol3-12 / 응용 대화 1
 - 상태: draft
 
-### reise | /ˈʁaɪ̯zə/
+### Reise | /ˈʁaɪ̯zə/
 - 품사: 명사
 - 뜻:
   1. 여행
@@ -449,7 +449,7 @@
   - vol4-17 / 응용 대화 1
 - 상태: draft
 
-### reisepass | /ˈʁaɪ̯zəˌpas/
+### Reisepass | /ˈʁaɪ̯zəˌpas/
 - 품사: 명사
 - 뜻:
   1. 여권
@@ -466,7 +466,7 @@
   - vol6-06 / 묶음 단어 2
 - 상태: draft
 
-### reparatur | /ʁepaʁaˈtuːɐ̯/
+### Reparatur | /ʁepaʁaˈtuːɐ̯/
 - 품사: 명사
 - 뜻:
   1. 수리
@@ -486,7 +486,7 @@
   - vol3-09 / 주요 단어
 - 상태: draft
 
-### reporting | /ʁiˈpɔːɐ̯tɪŋ/
+### Reporting | /ʁiˈpɔːɐ̯tɪŋ/
 - 품사: 명사
 - 뜻:
   1. 보고, 리포팅
@@ -529,7 +529,7 @@
   - vol2-12 / 응용 대화 1
 - 상태: draft
 
-### reservierung | /ʁezɛʁˈviːʁʊŋ/
+### Reservierung | /ʁezɛʁˈviːʁʊŋ/
 - 품사: 명사
 - 뜻:
   1. 예약
@@ -562,7 +562,7 @@
   - vol7-17 / 묶음 단어 1
 - 상태: draft
 
-### ressourcen | /ʁeˈsʊʁsn̩/
+### Ressourcen | /ʁeˈsʊʁsn̩/
 - 품사: 명사
 - 뜻:
   1. 자원
@@ -570,7 +570,7 @@
   - vol8-04 / 기본 대화 1
 - 상태: draft
 
-### rest | /ʁɛst/
+### Rest | /ʁɛst/
 - 품사: 명사
 - 뜻:
   1. 나머지
@@ -585,7 +585,7 @@
   - vol7-16 / 기본 대화 1
 - 상태: draft
 
-### restaurant | /ʁɛstoˈʁɑ̃ː/
+### Restaurant | /ʁɛstoˈʁɑ̃ː/
 - 품사: 명사
 - 뜻:
   1. 식당
@@ -593,7 +593,7 @@
   - vol1-02 / 기본 대화 1
 - 상태: draft
 
-### restrisiken | /ˈʁɛstˌʁiːzikən/
+### Restrisiken | /ˈʁɛstˌʁiːzikən/
 - 품사: 명사
 - 뜻:
   1. 잔여 리스크
@@ -618,7 +618,7 @@
   - vol8-13 / 묶음 단어 2
 - 상태: draft
 
-### retrospektive | /ʁetʁospɛkˈtiːvə/
+### Retrospektive | /ʁetʁospɛkˈtiːvə/
 - 품사: 명사
 - 뜻:
   1. 회고
@@ -626,7 +626,7 @@
   - vol4-19 / 기본 대화 1
 - 상태: draft
 
-### review | /ʁiˈvjuː/
+### Review | /ʁiˈvjuː/
 - 품사: 명사
 - 뜻:
   1. 검토
@@ -634,7 +634,7 @@
   - vol5-10 / 응용 대화 1
 - 상태: draft
 
-### rezept | /ʁeˈtsɛpt/
+### Rezept | /ʁeˈtsɛpt/
 - 품사: 명사
 - 뜻:
   1. 처방전
@@ -652,7 +652,7 @@
   - vol2-19 / 묶음 단어 2
 - 상태: draft
 
-### rezeption | /ʁetsɛpˈtsi̯oːn/
+### Rezeption | /ʁetsɛpˈtsi̯oːn/
 - 품사: 명사
 - 뜻:
   1. 프런트, 접수처
@@ -718,7 +718,7 @@
   - vol7-02 / 묶음 단어 2
 - 상태: draft
 
-### richtung | /ˈʁɪçtʊŋ/
+### Richtung | /ˈʁɪçtʊŋ/
 - 품사: 명사
 - 뜻:
   1. 방향, 방면
@@ -727,7 +727,7 @@
   - vol2-11 / 응용 대화 1
 - 상태: draft
 
-### risiken | /ˈʁiːzikən/
+### Risiken | /ˈʁiːzikən/
 - 품사: 명사
 - 뜻:
   1. 리스크
@@ -735,7 +735,7 @@
   - vol6-18 / 기본 대화 1
 - 상태: draft
 
-### risiko | /ˈʁiːziko/
+### Risiko | /ˈʁiːziko/
 - 품사: 명사
 - 뜻:
   1. 리스크, 위험
@@ -744,7 +744,7 @@
   - vol8-07 / 응용 대화 1
 - 상태: draft
 
-### risikoteilung | /ˈʁiːzikoˌtaɪ̯lʊŋ/
+### Risikoteilung | /ˈʁiːzikoˌtaɪ̯lʊŋ/
 - 품사: 명사
 - 뜻:
   1. 리스크 분담
@@ -752,7 +752,7 @@
   - vol6-18 / 기본 대화 1
 - 상태: draft
 
-### risikoverteilung | /ˈʁiːzikofɛɐ̯ˌtaɪ̯lʊŋ/
+### Risikoverteilung | /ˈʁiːzikofɛɐ̯ˌtaɪ̯lʊŋ/
 - 품사: 명사
 - 뜻:
   1. 리스크 분배
@@ -760,7 +760,7 @@
   - vol6-18 / 기본 대화 1
 - 상태: draft
 
-### ritter | /ˈʁɪtɐ/
+### Ritter | /ˈʁɪtɐ/
 - 품사: 명사
 - 뜻:
   1. 리터(성씨)
@@ -769,7 +769,7 @@
   - vol6-12 / 응용 대화 1
 - 상태: draft
 
-### rohdaten | /ˈʁoːˌdaːtn̩/
+### Rohdaten | /ˈʁoːˌdaːtn̩/
 - 품사: 명사
 - 뜻:
   1. 원본 데이터
@@ -778,7 +778,7 @@
   - vol4-08 / 응용 대화 1
 - 상태: draft
 
-### rohrbruch | /ˈʁoːɐ̯ˌbʁʊx/
+### Rohrbruch | /ˈʁoːɐ̯ˌbʁʊx/
 - 품사: 명사
 - 뜻:
   1. 배관 파손
@@ -786,7 +786,7 @@
   - vol3-08 / 응용 대화 1
 - 상태: draft
 
-### rohstoffpreise | /ˈʁoːʃtɔfˌpʁaɪ̯zə/
+### Rohstoffpreise | /ˈʁoːʃtɔfˌpʁaɪ̯zə/
 - 품사: 명사
 - 뜻:
   1. 원자재 가격
@@ -812,7 +812,7 @@
   - vol8-04 / 응용 대화 1
 - 상태: draft
 
-### roth | /ʁoːt/
+### Roth | /ʁoːt/
 - 품사: 명사
 - 뜻:
   1. 로트(성씨)
@@ -823,7 +823,7 @@
   - vol7-09 / 응용 대화 1
 - 상태: draft
 
-### route | /ˈʁuːtə/
+### Route | /ˈʁuːtə/
 - 품사: 명사
 - 뜻:
   1. 길, 경로
@@ -831,7 +831,7 @@
   - vol2-10 / 응용 대화 1
 - 상태: draft
 
-### router | /ˈʁuːtɐ/
+### Router | /ˈʁuːtɐ/
 - 품사: 명사
 - 뜻:
   1. 공유기
@@ -839,7 +839,7 @@
   - vol3-03 / 응용 대화 1
 - 상태: draft
 
-### rückerstattung | /ˈʁʏkʔɛɐ̯ˌʃtatʊŋ/
+### Rückerstattung | /ˈʁʏkʔɛɐ̯ˌʃtatʊŋ/
 - 품사: 명사
 - 뜻:
   1. 환불
@@ -847,7 +847,7 @@
   - vol1-17 / 응용 대화 1
 - 상태: draft
 
-### rückfahrkarte | /ˈʁʏkfaːɐ̯ˌkaʁtə/
+### Rückfahrkarte | /ˈʁʏkfaːɐ̯ˌkaʁtə/
 - 품사: 명사
 - 뜻:
   1. 왕복표
@@ -855,7 +855,7 @@
   - vol2-12 / 응용 대화 1
 - 상태: draft
 
-### rückfahrt | /ˈʁʏkfaːɐ̯t/
+### Rückfahrt | /ˈʁʏkfaːɐ̯t/
 - 품사: 명사
 - 뜻:
   1. 귀환편
@@ -863,7 +863,7 @@
   - vol4-17 / 응용 대화 1
 - 상태: draft
 
-### rückflugticket | /ˈʁʏkfluːkˌtɪkət/
+### Rückflugticket | /ˈʁʏkfluːkˌtɪkət/
 - 품사: 명사
 - 뜻:
   1. 귀국 항공권
@@ -871,7 +871,7 @@
   - vol2-04 / 기본 대화 1
 - 상태: draft
 
-### rückfragen | /ˈʁʏkˌfʁaːɡn̩/
+### Rückfragen | /ˈʁʏkˌfʁaːɡn̩/
 - 품사: 명사
 - 뜻:
   1. 문의
@@ -879,7 +879,7 @@
   - vol6-20 / 응용 대화 1
 - 상태: draft
 
-### rückgabe | /ˈʁʏkˌɡaːbə/
+### Rückgabe | /ˈʁʏkˌɡaːbə/
 - 품사: 명사
 - 뜻:
   1. 반납
@@ -887,7 +887,7 @@
   - vol2-13 / 응용 대화 1
 - 상태: draft
 
-### rückmeldung | /ˈʁʏkˌmɛldʊŋ/
+### Rückmeldung | /ˈʁʏkˌmɛldʊŋ/
 - 품사: 명사
 - 뜻:
   1. 회신, 의견
@@ -902,7 +902,7 @@
   - vol8-17 / 기본 대화 1
 - 상태: draft
 
-### rückmeldungen | /ˈʁʏkˌmɛldʊŋən/
+### Rückmeldungen | /ˈʁʏkˌmɛldʊŋən/
 - 품사: 명사
 - 뜻:
   1. 피드백
@@ -918,7 +918,7 @@
   - vol7-12 / 묶음 단어 2
 - 상태: draft
 
-### rückstand | /ˈʁʏkˌʃtant/
+### Rückstand | /ˈʁʏkˌʃtant/
 - 품사: 명사
 - 뜻:
   1. 잔여 업무, 밀린 일
@@ -938,7 +938,7 @@
   - vol7-15 / 응용 대화 1
 - 상태: draft
 
-### rufnummernmitnahme | /ˈʁuːfnʊmɐnˌmɪtnaːmə/
+### Rufnummernmitnahme | /ˈʁuːfnʊmɐnˌmɪtnaːmə/
 - 품사: 명사
 - 뜻:
   1. 번호 이동
@@ -954,7 +954,7 @@
   - vol3-17 / 기본 대화 1
 - 상태: draft
 
-### ruhe | /ˈʁuːə/
+### Ruhe | /ˈʁuːə/
 - 품사: 명사
 - 뜻:
   1. 고요, 차분함
@@ -1005,7 +1005,7 @@
   - vol7-19 / 응용 대화 1
 - 상태: draft
 
-### runde | /ˈʁʊndə/
+### Runde | /ˈʁʊndə/
 - 품사: 명사
 - 뜻:
   1. 한 바퀴
@@ -1022,7 +1022,7 @@
   - vol8-19 / 응용 대화 1
 - 상태: draft
 
-### rundgang | /ˈʁʊntˌɡaŋ/
+### Rundgang | /ˈʁʊntˌɡaŋ/
 - 품사: 명사
 - 뜻:
   1. 관람, 둘러보기

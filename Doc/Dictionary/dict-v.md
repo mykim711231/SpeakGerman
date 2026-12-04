@@ -2,7 +2,7 @@
 
 단어 수: 199
 
-### variante | /vaˈʁi̯antə/
+### Variante | /vaˈʁi̯antə/
 - 품사: 명사
 - 뜻:
   1. 대안, 변형
@@ -11,7 +11,7 @@
   - vol8-14 / 응용 대화 1
 - 상태: draft
 
-### varianten | /vaˈʁi̯antn̩/
+### Varianten | /vaˈʁi̯antn̩/
 - 품사: 명사
 - 뜻:
   1. 대안들, 변형들
@@ -43,7 +43,7 @@
   - vol8-03 / 주요 단어
 - 상태: draft
 
-### veranstaltung | /fɛɐ̯ˈʔanʃtaltʊŋ/
+### Veranstaltung | /fɛɐ̯ˈʔanʃtaltʊŋ/
 - 품사: 명사
 - 뜻:
   1. 행사, 이벤트
@@ -51,7 +51,7 @@
   - vol8-09 / 응용 대화 1
 - 상태: draft
 
-### verantwortung | /fɛɐ̯ˈʔantvɔʁtʊŋ/
+### Verantwortung | /fɛɐ̯ˈʔantvɔʁtʊŋ/
 - 품사: 명사
 - 뜻:
   1. 책임
@@ -61,7 +61,7 @@
   - vol8-15 / 응용 대화 1
 - 상태: draft
 
-### verantwortungsanteil | /fɛɐ̯ˈʔantvɔʁtʊŋsˌʔantaɪ̯l/
+### Verantwortungsanteil | /fɛɐ̯ˈʔantvɔʁtʊŋsˌʔantaɪ̯l/
 - 품사: 명사
 - 뜻:
   1. 책임 비율, 책임 분담분
@@ -69,7 +69,7 @@
   - vol6-18 / 응용 대화 1
 - 상태: draft
 
-### verantwortungsbereich | /fɛɐ̯ˈʔantvɔʁtʊŋsbəˌʁaɪ̯ç/
+### Verantwortungsbereich | /fɛɐ̯ˈʔantvɔʁtʊŋsbəˌʁaɪ̯ç/
 - 품사: 명사
 - 뜻:
   1. 책임 범위
@@ -114,7 +114,7 @@
   - vol8-19 / 주요 단어
 - 상태: draft
 
-### verbesserung | /fɛɐ̯ˈbɛsəʁʊŋ/
+### Verbesserung | /fɛɐ̯ˈbɛsəʁʊŋ/
 - 품사: 명사
 - 뜻:
   1. 개선
@@ -122,7 +122,7 @@
   - vol4-19 / 응용 대화 1
 - 상태: draft
 
-### verbesserungsbedarf | /fɛɐ̯ˈbɛsəʁʊŋsbəˌdaʁf/
+### Verbesserungsbedarf | /fɛɐ̯ˈbɛsəʁʊŋsbəˌdaʁf/
 - 품사: 명사
 - 뜻:
   1. 개선 필요성
@@ -189,7 +189,7 @@
   - vol6-09 / 기본 대화 1
 - 상태: draft
 
-### verbindung | /fɛɐ̯ˈbɪndʊŋ/
+### Verbindung | /fɛɐ̯ˈbɪndʊŋ/
 - 품사: 명사
 - 뜻:
   1. 연결, 교통편
@@ -268,7 +268,7 @@
   - vol7-01 / 응용 대화 1
 - 상태: draft
 
-### vereinbarung | /fɛɐ̯ˈʔaɪ̯nbaːʁʊŋ/
+### Vereinbarung | /fɛɐ̯ˈʔaɪ̯nbaːʁʊŋ/
 - 품사: 명사
 - 뜻:
   1. 합의, 협정
@@ -281,7 +281,7 @@
   - vol8-18 / 응용 대화 1
 - 상태: draft
 
-### vereinbarungen | /fɛɐ̯ˈʔaɪ̯nbaːʁʊŋən/
+### Vereinbarungen | /fɛɐ̯ˈʔaɪ̯nbaːʁʊŋən/
 - 품사: 명사
 - 뜻:
   1. 합의 사항들
@@ -326,7 +326,7 @@
   - vol4-13 / 주요 단어
 - 상태: draft
 
-### verfügbarkeit | /fɛɐ̯ˈfyːkbaːɐ̯kaɪ̯t/
+### Verfügbarkeit | /fɛɐ̯ˈfyːkbaːɐ̯kaɪ̯t/
 - 품사: 명사
 - 뜻:
   1. 가동률, 이용 가능성
@@ -334,7 +334,7 @@
   - vol6-14 / 기본 대화 1
 - 상태: draft
 
-### verfügung | /fɛɐ̯ˈfyːɡʊŋ/
+### Verfügung | /fɛɐ̯ˈfyːɡʊŋ/
 - 품사: 명사
 - 뜻:
   1. 제공, 이용
@@ -359,7 +359,7 @@
   - vol7-05 / 기본 대화 1
 - 상태: draft
 
-### vergleich | /fɛɐ̯ˈɡlaɪ̯ç/
+### Vergleich | /fɛɐ̯ˈɡlaɪ̯ç/
 - 품사: 명사
 - 뜻:
   1. 비교
@@ -412,7 +412,7 @@
   - vol7-16 / 기본 대화 1
 - 상태: draft
 
-### verhandlung | /fɛɐ̯ˈhandlʊŋ/
+### Verhandlung | /fɛɐ̯ˈhandlʊŋ/
 - 품사: 명사
 - 뜻:
   1. 협상
@@ -445,7 +445,7 @@
   - vol6-10 / 기본 대화 1
 - 상태: draft
 
-### verkaufszahlen | /fɛɐ̯ˈkaʊ̯fsˌtsaːlən/
+### Verkaufszahlen | /fɛɐ̯ˈkaʊ̯fsˌtsaːlən/
 - 품사: 명사
 - 뜻:
   1. 매출 수치, 판매량
@@ -453,7 +453,7 @@
   - vol8-03 / 기본 대화 1
 - 상태: draft
 
-### verkehr | /fɛɐ̯ˈkeːɐ̯/
+### Verkehr | /fɛɐ̯ˈkeːɐ̯/
 - 품사: 명사
 - 뜻:
   1. 교통
@@ -501,7 +501,7 @@
   - vol8-08 / 묶음 단어 1
 - 상태: draft
 
-### verlängerung | /fɛɐ̯ˈlɛŋəʁʊŋ/
+### Verlängerung | /fɛɐ̯ˈlɛŋəʁʊŋ/
 - 품사: 명사
 - 뜻:
   1. 연장, 갱신
@@ -511,7 +511,7 @@
   - vol6-19 / 기본 대화 1
 - 상태: draft
 
-### verlängerungsoption | /fɛɐ̯ˈlɛŋəʁʊŋsˌʔɔptsɪ̯oːn/
+### Verlängerungsoption | /fɛɐ̯ˈlɛŋəʁʊŋsˌʔɔptsɪ̯oːn/
 - 품사: 명사
 - 뜻:
   1. 갱신 옵션, 연장 선택권
@@ -549,7 +549,7 @@
   - vol7-19 / 응용 대화 1
 - 상태: draft
 
-### verlässlichkeit | /fɛɐ̯ˈlɛslɪçkaɪ̯t/
+### Verlässlichkeit | /fɛɐ̯ˈlɛslɪçkaɪ̯t/
 - 품사: 명사
 - 뜻:
   1. 신뢰성
@@ -629,7 +629,7 @@
   - vol6-16 / 기본 대화 1
 - 상태: draft
 
-### vermarktung | /fɛɐ̯ˈmaʁktʊŋ/
+### Vermarktung | /fɛɐ̯ˈmaʁktʊŋ/
 - 품사: 명사
 - 뜻:
   1. 마케팅, 판매
@@ -663,7 +663,7 @@
   - vol7-15 / 묶음 단어 1
 - 상태: draft
 
-### vermieter | /fɛɐ̯ˈmiːtɐ/
+### Vermieter | /fɛɐ̯ˈmiːtɐ/
 - 품사: 명사
 - 뜻:
   1. 임대인, 집주인
@@ -686,7 +686,7 @@
   - vol7-03 / 주요 단어
 - 상태: draft
 
-### verpackung | /fɛɐ̯ˈpakʊŋ/
+### Verpackung | /fɛɐ̯ˈpakʊŋ/
 - 품사: 명사
 - 뜻:
   1. 포장
@@ -694,7 +694,7 @@
   - vol5-03 / 응용 대화 1
 - 상태: draft
 
-### verpackungen | /fɛɐ̯ˈpakʊŋən/
+### Verpackungen | /fɛɐ̯ˈpakʊŋən/
 - 품사: 명사
 - 뜻:
   1. 포장재
@@ -710,7 +710,7 @@
   - vol4-14 / 응용 대화 1
 - 상태: draft
 
-### versäumnis | /fɛɐ̯ˈzɔɪ̯mnɪs/
+### Versäumnis | /fɛɐ̯ˈzɔɪ̯mnɪs/
 - 품사: 명사
 - 뜻:
   1. 소홀, 태만
@@ -789,7 +789,7 @@
   - vol3-17 / 기본 대화 1
 - 상태: draft
 
-### versichertenkarte | /fɛɐ̯ˈzɪçɐtn̩ˌkaʁtə/
+### Versichertenkarte | /fɛɐ̯ˈzɪçɐtn̩ˌkaʁtə/
 - 품사: 명사
 - 뜻:
   1. 보험증
@@ -800,7 +800,7 @@
   - vol3-17 / 기본 대화 1
 - 상태: draft
 
-### versicherung | /fɛɐ̯ˈzɪçəʁʊŋ/
+### Versicherung | /fɛɐ̯ˈzɪçəʁʊŋ/
 - 품사: 명사
 - 뜻:
   1. 보험
@@ -811,7 +811,7 @@
   - vol6-18 / 응용 대화 1
 - 상태: draft
 
-### versicherungsdeckung | /fɛɐ̯ˈzɪçəʁʊŋsˌdɛkʊŋ/
+### Versicherungsdeckung | /fɛɐ̯ˈzɪçəʁʊŋsˌdɛkʊŋ/
 - 품사: 명사
 - 뜻:
   1. 보험 보장 범위
@@ -819,7 +819,7 @@
   - vol6-18 / 응용 대화 1
 - 상태: draft
 
-### versicherungsnachweis | /fɛɐ̯ˈzɪçəʁʊŋsˌnaːxvaɪ̯s/
+### Versicherungsnachweis | /fɛɐ̯ˈzɪçəʁʊŋsˌnaːxvaɪ̯s/
 - 품사: 명사
 - 뜻:
   1. 보험 증빙
@@ -827,7 +827,7 @@
   - vol6-18 / 기본 대화 1
 - 상태: draft
 
-### version | /vɛʁˈzi̯oːn/
+### Version | /vɛʁˈzi̯oːn/
 - 품사: 명사
 - 뜻:
   1. 버전
@@ -844,7 +844,7 @@
   - vol6-19 / 기본 대화 1
 - 상태: draft
 
-### verspätung | /fɛɐ̯ˈʃpɛːtʊŋ/
+### Verspätung | /fɛɐ̯ˈʃpɛːtʊŋ/
 - 품사: 명사
 - 뜻:
   1. 지연, 연착
@@ -896,7 +896,7 @@
   - vol8-06 / 묶음 단어 1
 - 상태: draft
 
-### verständnis | /fɛɐ̯ˈʃtɛntnɪs/
+### Verständnis | /fɛɐ̯ˈʃtɛntnɪs/
 - 품사: 명사
 - 뜻:
   1. 이해
@@ -1024,7 +1024,7 @@
   - vol5-16 / 기본 대화 1
 - 상태: draft
 
-### verteilung | /fɛɐ̯ˈtaɪ̯lʊŋ/
+### Verteilung | /fɛɐ̯ˈtaɪ̯lʊŋ/
 - 품사: 명사
 - 뜻:
   1. 분배, 분담
@@ -1033,7 +1033,7 @@
   - vol6-17 / 기본 대화 1
 - 상태: draft
 
-### verteilungsschlüssel | /fɛɐ̯ˈtaɪ̯lʊŋsˌʃlʏsl̩/
+### Verteilungsschlüssel | /fɛɐ̯ˈtaɪ̯lʊŋsˌʃlʏsl̩/
 - 품사: 명사
 - 뜻:
   1. 배분 기준
@@ -1041,7 +1041,7 @@
   - vol6-17 / 기본 대화 1
 - 상태: draft
 
-### vertrag | /fɛɐ̯ˈtʁaːk/
+### Vertrag | /fɛɐ̯ˈtʁaːk/
 - 품사: 명사
 - 뜻:
   1. 계약, 계약서
@@ -1066,7 +1066,7 @@
   - vol6-08 / 응용 대화 1
 - 상태: draft
 
-### vertrags | /fɛɐ̯ˈtʁaːks/
+### Vertrags | /fɛɐ̯ˈtʁaːks/
 - 품사: 명사
 - 뜻:
   1. 계약의
@@ -1074,7 +1074,7 @@
   - vol6-15 / 응용 대화 1
 - 상태: draft
 
-### vertragsbedingungen | /fɛɐ̯ˈtʁaːksbəˌdɪŋʊŋən/
+### Vertragsbedingungen | /fɛɐ̯ˈtʁaːksbəˌdɪŋʊŋən/
 - 품사: 명사
 - 뜻:
   1. 계약 조건
@@ -1083,7 +1083,7 @@
   - vol6-19 / 기본 대화 1
 - 상태: draft
 
-### vertragsentwurf | /fɛɐ̯ˈtʁaːksʔɛntˌvʊʁf/
+### Vertragsentwurf | /fɛɐ̯ˈtʁaːksʔɛntˌvʊʁf/
 - 품사: 명사
 - 뜻:
   1. 계약서 초안
@@ -1091,7 +1091,7 @@
   - vol6-10 / 기본 대화 1
 - 상태: draft
 
-### vertragsstrafe | /fɛɐ̯ˈtʁaːksˌʃtʁaːfə/
+### Vertragsstrafe | /fɛɐ̯ˈtʁaːksˌʃtʁaːfə/
 - 품사: 명사
 - 뜻:
   1. 위약금
@@ -1101,7 +1101,7 @@
   - vol6-19 / 응용 대화 1
 - 상태: draft
 
-### vertragsstrafeklauseln | /fɛɐ̯ˈtʁaːksˌʃtʁaːfəˌklaʊ̯zl̩n/
+### Vertragsstrafeklauseln | /fɛɐ̯ˈtʁaːksˌʃtʁaːfəˌklaʊ̯zl̩n/
 - 품사: 명사
 - 뜻:
   1. 위약금 조항
@@ -1131,7 +1131,7 @@
   - vol7-20 / 응용 대화 1
 - 상태: draft
 
-### vertrauensaufbau | /fɛɐ̯ˈtʁaʊ̯ənsˌʔaʊ̯fbaʊ̯/
+### Vertrauensaufbau | /fɛɐ̯ˈtʁaʊ̯ənsˌʔaʊ̯fbaʊ̯/
 - 품사: 명사
 - 뜻:
   1. 신뢰 구축
@@ -1173,7 +1173,7 @@
   - vol6-10 / 기본 대화 1
 - 상태: draft
 
-### vertrieb | /fɛɐ̯ˈtʁiːp/
+### Vertrieb | /fɛɐ̯ˈtʁiːp/
 - 품사: 명사
 - 뜻:
   1. 영업, 판매
@@ -1182,7 +1182,7 @@
   - vol6-13 / 기본 대화 1
 - 상태: draft
 
-### vertriebs | /fɛɐ̯ˈtʁiːps/
+### Vertriebs | /fɛɐ̯ˈtʁiːps/
 - 품사: 명사
 - 뜻:
   1. 영업의, 유통의
@@ -1260,7 +1260,7 @@
   - vol8-06 / 응용 대화 1
 - 상태: draft
 
-### verzögerung | /fɛɐ̯ˈtsøːɡəʁʊŋ/
+### Verzögerung | /fɛɐ̯ˈtsøːɡəʁʊŋ/
 - 품사: 명사
 - 뜻:
   1. 지연
@@ -1272,7 +1272,7 @@
   - vol7-12 / 기본 대화 1
 - 상태: draft
 
-### verzug | /fɛɐ̯ˈtsuːk/
+### Verzug | /fɛɐ̯ˈtsuːk/
 - 품사: 명사
 - 뜻:
   1. 지연, 지체
@@ -1282,7 +1282,7 @@
   - vol6-12 / 기본 대화 1
 - 상태: draft
 
-### verzugszins | /fɛɐ̯ˈtsuːksˌtsɪns/
+### Verzugszins | /fɛɐ̯ˈtsuːksˌtsɪns/
 - 품사: 명사
 - 뜻:
   1. 지연 이자, 연체 이자
@@ -1290,7 +1290,7 @@
   - vol6-12 / 응용 대화 1
 - 상태: draft
 
-### verzugszinsen | /fɛɐ̯ˈtsuːksˌtsɪnzn̩/
+### Verzugszinsen | /fɛɐ̯ˈtsuːksˌtsɪnzn̩/
 - 품사: 명사
 - 뜻:
   1. 연체 이자
@@ -1298,7 +1298,7 @@
   - vol6-19 / 기본 대화 1
 - 상태: draft
 
-### videokonferenz | /ˈviːdeoˌkɔnfeʁɛnts/
+### Videokonferenz | /ˈviːdeoˌkɔnfeʁɛnts/
 - 품사: 명사
 - 뜻:
   1. 화상회의
@@ -1526,7 +1526,7 @@
   - vol6-16 / 응용 대화 1
 - 상태: draft
 
-### visum | /ˈviːzʊm/
+### Visum | /ˈviːzʊm/
 - 품사: 명사
 - 뜻:
   1. 비자
@@ -1534,7 +1534,7 @@
   - vol2-04 / 응용 대화 1
 - 상태: draft
 
-### vogel | /ˈfoːɡl̩/
+### Vogel | /ˈfoːɡl̩/
 - 품사: 명사
 - 뜻:
   1. 새
@@ -1548,7 +1548,7 @@
   - vol7-03 / 기본 대화 1
 - 상태: draft
 
-### vogt | /foːkt/
+### Vogt | /foːkt/
 - 품사: 명사
 - 뜻:
   1. 영주 관리관
@@ -1589,7 +1589,7 @@
   - vol8-11 / 기본 대화 1
 - 상태: draft
 
-### vollkaskoversicherung | /ˈfɔlkaskoˌfɛɐ̯zɪçəʁʊŋ/
+### Vollkaskoversicherung | /ˈfɔlkaskoˌfɛɐ̯zɪçəʁʊŋ/
 - 품사: 명사
 - 뜻:
   1. 종합보험
@@ -1615,7 +1615,7 @@
   - vol4-03 / 응용 대화 1
 - 상태: draft
 
-### volumen | /voˈluːmən/
+### Volumen | /voˈluːmən/
 - 품사: 명사
 - 뜻:
   1. 물량, 규모
@@ -1817,7 +1817,7 @@
   - vol8-14 / 응용 대화 1
 - 상태: draft
 
-### vordergrund | /ˈfɔʁdɐˌɡʁʊnt/
+### Vordergrund | /ˈfɔʁdɐˌɡʁʊnt/
 - 품사: 명사
 - 뜻:
   1. 전면, 관심의 초점
@@ -1834,7 +1834,7 @@
   - vol4-01 / 묶음 단어 1
 - 상태: draft
 
-### vorfall | /ˈfoːɐ̯fal/
+### Vorfall | /ˈfoːɐ̯fal/
 - 품사: 명사
 - 뜻:
   1. 사건, 일
@@ -1842,7 +1842,7 @@
   - vol7-08 / 기본 대화 1
 - 상태: draft
 
-### vorfeld | /ˈfoːɐ̯fɛlt/
+### Vorfeld | /ˈfoːɐ̯fɛlt/
 - 품사: 명사
 - 뜻:
   1. 사전 단계
@@ -1851,7 +1851,7 @@
   - vol7-13 / 기본 대화 1
 - 상태: draft
 
-### vorgaben | /ˈfoːɐ̯ˌɡaːbn̩/
+### Vorgaben | /ˈfoːɐ̯ˌɡaːbn̩/
 - 품사: 명사
 - 뜻:
   1. 요구 사항, 지침
@@ -1859,7 +1859,7 @@
   - vol4-05 / 기본 대화 1
 - 상태: draft
 
-### vorgänge | /ˈfoːɐ̯ˌɡɛŋə/
+### Vorgänge | /ˈfoːɐ̯ˌɡɛŋə/
 - 품사: 명사
 - 뜻:
   1. 사안, 진행 상황
@@ -1876,7 +1876,7 @@
   - vol5-19 / 기본 대화 1
 - 상태: draft
 
-### vorgehensweise | /ˈfoːɐ̯ɡeːənsˌvaɪ̯zə/
+### Vorgehensweise | /ˈfoːɐ̯ɡeːənsˌvaɪ̯zə/
 - 품사: 명사
 - 뜻:
   1. 처리 방식, 접근법
@@ -1943,7 +1943,7 @@
   - vol7-10 / 응용 대화 1
 - 상태: draft
 
-### vormittag | /ˈfoːɐ̯mɪˌtaːk/
+### Vormittag | /ˈfoːɐ̯mɪˌtaːk/
 - 품사: 명사
 - 뜻:
   1. 오전
@@ -1970,7 +1970,7 @@
   - vol3-15 / 응용 대화 1
 - 상태: draft
 
-### vorrang | /ˈfoːɐ̯ˌʁaŋ/
+### Vorrang | /ˈfoːɐ̯ˌʁaŋ/
 - 품사: 명사
 - 뜻:
   1. 우선순위, 우선권
@@ -1995,7 +1995,7 @@
   - vol1-15 / 응용 대화 1
 - 상태: draft
 
-### vorschlag | /ˈfoːɐ̯ˌʃlaːk/
+### Vorschlag | /ˈfoːɐ̯ˌʃlaːk/
 - 품사: 명사
 - 뜻:
   1. 제안
@@ -2008,7 +2008,7 @@
   - vol8-11 / 응용 대화 1
 - 상태: draft
 
-### vorschläge | /ˈfoːɐ̯ˌʃlɛːɡə/
+### Vorschläge | /ˈfoːɐ̯ˌʃlɛːɡə/
 - 품사: 명사
 - 뜻:
   1. 제안들
@@ -2048,7 +2048,7 @@
   - vol7-04 / 묶음 단어 2
 - 상태: draft
 
-### vorstand | /ˈfoːɐ̯ˌʃtant/
+### Vorstand | /ˈfoːɐ̯ˌʃtant/
 - 품사: 명사
 - 뜻:
   1. 경영진, 이사회
@@ -2070,7 +2070,7 @@
   - vol8-01 / 주요 단어
 - 상태: draft
 
-### vorstellung | /ˈfoːɐ̯ˌʃtɛlʊŋ/
+### Vorstellung | /ˈfoːɐ̯ˌʃtɛlʊŋ/
 - 품사: 명사
 - 뜻:
   1. 상영, 공연
@@ -2078,7 +2078,7 @@
   - vol1-13 / 기본 대화 1
 - 상태: draft
 
-### vorteil | /ˈfɔʁˌtaɪ̯l/
+### Vorteil | /ˈfɔʁˌtaɪ̯l/
 - 품사: 명사
 - 뜻:
   1. 장점, 이점
@@ -2086,7 +2086,7 @@
   - vol6-14 / 기본 대화 1
 - 상태: draft
 
-### vortrag | /ˈfoːɐ̯ˌtʁaːk/
+### Vortrag | /ˈfoːɐ̯ˌtʁaːk/
 - 품사: 명사
 - 뜻:
   1. 발표, 강연
@@ -2099,7 +2099,7 @@
   - vol8-20 / 응용 대화 1
 - 상태: draft
 
-### vortrags | /ˈfoːɐ̯ˌtʁaːks/
+### Vortrags | /ˈfoːɐ̯ˌtʁaːks/
 - 품사: 명사
 - 뜻:
   1. 발표의
@@ -2134,7 +2134,7 @@
   - vol5-17 / 응용 대화 1
 - 상태: draft
 
-### vorwurf | /ˈfoːɐ̯ˌvʊʁf/
+### Vorwurf | /ˈfoːɐ̯ˌvʊʁf/
 - 품사: 명사
 - 뜻:
   1. 비난, 질책

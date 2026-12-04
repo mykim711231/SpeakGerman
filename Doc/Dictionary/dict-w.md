@@ -2,7 +2,7 @@
 
 단어 수: 200
 
-### waage | /ˈvaːɡə/
+### Waage | /ˈvaːɡə/
 - 품사: 명사
 - 뜻:
   1. 저울
@@ -10,7 +10,7 @@
   - vol2-01 / 응용 대화 1
 - 상태: draft
 
-### wachstum | /ˈvakstuːm/
+### Wachstum | /ˈvakstuːm/
 - 품사: 명사
 - 뜻:
   1. 성장
@@ -26,7 +26,7 @@
   - vol6-04 / 응용 대화 1
 - 상태: draft
 
-### wagen | /ˈvaːɡn̩/
+### Wagen | /ˈvaːɡn̩/
 - 품사: 명사
 - 뜻:
   1. (열차) 객차, 차량
@@ -34,7 +34,7 @@
   - vol2-12 / 응용 대화 1
 - 상태: draft
 
-### wagner | /ˈvaːɡnɐ/
+### Wagner | /ˈvaːɡnɐ/
 - 품사: 고유명사
 - 뜻:
   1. 바그너 (성)
@@ -44,7 +44,7 @@
   - vol7-01 / 응용 대화 1
 - 상태: draft
 
-### wahl | /vaːl/
+### Wahl | /vaːl/
 - 품사: 명사
 - 뜻:
   1. 선택
@@ -79,7 +79,7 @@
   - vol2-18 / 기본 대화 1
 - 상태: draft
 
-### wand | /vant/
+### Wand | /vant/
 - 품사: 명사
 - 뜻:
   1. 벽
@@ -194,7 +194,7 @@
   - vol8-19 / 응용 대화 1
 - 상태: draft
 
-### ware | /ˈvaːʁə/
+### Ware | /ˈvaːʁə/
 - 품사: 명사
 - 뜻:
   1. 상품, 물품
@@ -295,7 +295,7 @@
   - vol1-11 / 기본 대화 1
 - 상태: draft
 
-### warnung | /ˈvaʁnʊŋ/
+### Warnung | /ˈvaʁnʊŋ/
 - 품사: 명사
 - 뜻:
   1. 경고
@@ -327,7 +327,7 @@
   - vol7-15 / 응용 대화 1
 - 상태: draft
 
-### wartenummer | /ˈvaʁtəˌnʊmɐ/
+### Wartenummer | /ˈvaʁtəˌnʊmɐ/
 - 품사: 명사
 - 뜻:
   1. 대기번호
@@ -335,7 +335,7 @@
   - vol3-06 / 기본 대화 1
 - 상태: draft
 
-### wartezeit | /ˈvaʁtəˌtsaɪt/
+### Wartezeit | /ˈvaʁtəˌtsaɪt/
 - 품사: 명사
 - 뜻:
   1. 대기 시간
@@ -343,7 +343,7 @@
   - vol2-18 / 기본 대화 1
 - 상태: draft
 
-### wartezimmer | /ˈvaʁtəˌtsɪmɐ/
+### Wartezimmer | /ˈvaʁtəˌtsɪmɐ/
 - 품사: 명사
 - 뜻:
   1. 대기실
@@ -351,7 +351,7 @@
   - vol3-17 / 기본 대화 1
 - 상태: draft
 
-### wartungspauschale | /ˈvaʁtʊŋsˌpaʊʃaːlə/
+### Wartungspauschale | /ˈvaʁtʊŋsˌpaʊʃaːlə/
 - 품사: 명사
 - 뜻:
   1. 유지보수 정액료
@@ -503,7 +503,7 @@
   - vol4-19 / 묶음 단어 2
 - 상태: draft
 
-### waschbecken | /ˈvaʃˌbɛkn̩/
+### Waschbecken | /ˈvaʃˌbɛkn̩/
 - 품사: 명사
 - 뜻:
   1. 세면대
@@ -511,7 +511,7 @@
   - vol3-08 / 기본 대화 1
 - 상태: draft
 
-### wäscheservice | /ˈvɛʃəˌzɛʁvɪs/
+### Wäscheservice | /ˈvɛʃəˌzɛʁvɪs/
 - 품사: 명사
 - 뜻:
   1. 세탁 서비스
@@ -519,7 +519,7 @@
   - vol2-08 / 응용 대화 1
 - 상태: draft
 
-### waschmaschine | /ˈvaʃmaˌʃiːnə/
+### Waschmaschine | /ˈvaʃmaˌʃiːnə/
 - 품사: 명사
 - 뜻:
   1. 세탁기
@@ -527,7 +527,7 @@
   - vol1-15 / 응용 대화 1
 - 상태: draft
 
-### wasser | /ˈvasɐ/
+### Wasser | /ˈvasɐ/
 - 품사: 명사
 - 뜻:
   1. 물
@@ -536,7 +536,7 @@
   - vol3-08 / 기본 대화 1
 - 상태: draft
 
-### weber | /ˈveːbɐ/
+### Weber | /ˈveːbɐ/
 - 품사: 고유명사
 - 뜻:
   1. 베버 (성)
@@ -561,7 +561,7 @@
   - vol7-13 / 기본 대화 1
 - 상태: draft
 
-### wechsel | /ˈvɛksl̩/
+### Wechsel | /ˈvɛksl̩/
 - 품사: 명사
 - 뜻:
   1. 변경, 교체
@@ -581,7 +581,7 @@
   - vol4-13 / 기본 대화 1
 - 상태: draft
 
-### wecker | /ˈvɛkɐ/
+### Wecker | /ˈvɛkɐ/
 - 품사: 명사
 - 뜻:
   1. 자명종, 알람
@@ -589,7 +589,7 @@
   - vol2-07 / 응용 대화 1
 - 상태: draft
 
-### weg | /veːk/
+### Weg | /veːk/
 - 품사: 명사
 - 뜻:
   1. 길
@@ -604,7 +604,7 @@
   - vol7-17 / 기본 대화 1
 - 상태: draft
 
-### wege | /ˈveːɡə/
+### Wege | /ˈveːɡə/
 - 품사: 명사
 - 뜻:
   1. 방식, 방법 (복수)
@@ -902,7 +902,7 @@
   - vol4-20 / 묶음 단어 2
 - 상태: draft
 
-### welt | /vɛlt/
+### Welt | /vɛlt/
 - 품사: 명사
 - 뜻:
   1. 세계
@@ -1035,7 +1035,7 @@
   - vol1-09 / 응용 대화 1
 - 상태: draft
 
-### werktage | /ˈvɛʁkˌtaːɡə/
+### Werktage | /ˈvɛʁkˌtaːɡə/
 - 품사: 명사
 - 뜻:
   1. 영업일
@@ -1043,7 +1043,7 @@
   - vol1-17 / 응용 대화 1
 - 상태: draft
 
-### werktagen | /ˈvɛʁkˌtaːɡn̩/
+### Werktagen | /ˈvɛʁkˌtaːɡn̩/
 - 품사: 명사
 - 뜻:
   1. 영업일 (복수 3격)
@@ -1052,7 +1052,7 @@
   - vol6-07 / 기본 대화 1
 - 상태: draft
 
-### werkzeug | /ˈvɛʁkˌtsɔɪk/
+### Werkzeug | /ˈvɛʁkˌtsɔɪk/
 - 품사: 명사
 - 뜻:
   1. 공구, 도구
@@ -1061,7 +1061,7 @@
   - vol8-09 / 기본 대화 1
 - 상태: draft
 
-### wert | /veːɐ̯t/
+### Wert | /veːɐ̯t/
 - 품사: 명사
 - 뜻:
   1. 가치
@@ -1069,7 +1069,7 @@
   - vol8-13 / 기본 대화 1
 - 상태: draft
 
-### werte | /ˈveːɐ̯tə/
+### Werte | /ˈveːɐ̯tə/
 - 품사: 명사
 - 뜻:
   1. 수치, 값
@@ -1093,7 +1093,7 @@
   - vol8-04 / 묶음 단어 1
 - 상태: draft
 
-### wesentliche | /ˈveːzəntlɪçə/
+### Wesentliche | /ˈveːzəntlɪçə/
 - 품사: 명사
 - 뜻:
   1. 핵심적인 것
@@ -1101,7 +1101,7 @@
   - vol8-04 / 기본 대화 1
 - 상태: draft
 
-### wettbewerb | /ˈvɛtbəˌvɛʁp/
+### Wettbewerb | /ˈvɛtbəˌvɛʁp/
 - 품사: 명사
 - 뜻:
   1. 경쟁
@@ -1109,7 +1109,7 @@
   - vol6-03 / 기본 대화 1
 - 상태: draft
 
-### wettbewerber | /ˈvɛtbəˌvɛʁbɐ/
+### Wettbewerber | /ˈvɛtbəˌvɛʁbɐ/
 - 품사: 명사
 - 뜻:
   1. 경쟁사, 경쟁자
@@ -1118,7 +1118,7 @@
   - vol6-10 / 응용 대화 1
 - 상태: draft
 
-### wettbewerbern | /ˈvɛtbəˌvɛʁbɐn/
+### Wettbewerbern | /ˈvɛtbəˌvɛʁbɐn/
 - 품사: 명사
 - 뜻:
   1. 경쟁사들 (3격)
@@ -1126,7 +1126,7 @@
   - vol6-14 / 기본 대화 1
 - 상태: draft
 
-### wetter | /ˈvɛtɐ/
+### Wetter | /ˈvɛtɐ/
 - 품사: 명사
 - 뜻:
   1. 날씨
@@ -1228,7 +1228,7 @@
   - vol8-11 / 묶음 단어 1
 - 상태: draft
 
-### widerspruch | /ˈviːdɐˌʃpʁʊx/
+### Widerspruch | /ˈviːdɐˌʃpʁʊx/
 - 품사: 명사
 - 뜻:
   1. 모순, 반대
@@ -1510,7 +1510,7 @@
   - vol7-08 / 주요 단어
 - 상태: draft
 
-### wiederherstellung | /ˌviːdɐˈhɛʁʃtɛlʊŋ/
+### Wiederherstellung | /ˌviːdɐˈhɛʁʃtɛlʊŋ/
 - 품사: 명사
 - 뜻:
   1. 복구
@@ -1536,7 +1536,7 @@
   - vol2-01 / 응용 대화 1
 - 상태: draft
 
-### wien | /viːn/
+### Wien | /viːn/
 - 품사: 고유명사
 - 뜻:
   1. 빈 (오스트리아 수도)
@@ -1547,7 +1547,7 @@
   - vol2-03 / 기본 대화 1
 - 상태: draft
 
-### wiki | /ˈvɪki/
+### Wiki | /ˈvɪki/
 - 품사: 명사
 - 뜻:
   1. 위키
@@ -1580,7 +1580,7 @@
   - vol8-01 / 응용 대화 1
 - 상태: draft
 
-### wind | /vɪnt/
+### Wind | /vɪnt/
 - 품사: 명사
 - 뜻:
   1. 바람
@@ -1596,7 +1596,7 @@
   - vol1-11 / 묶음 단어 1
 - 상태: draft
 
-### winter | /ˈvɪntɐ/
+### Winter | /ˈvɪntɐ/
 - 품사: 명사
 - 뜻:
   1. 겨울
@@ -1943,7 +1943,7 @@
   - vol8-19 / 응용 대화 1
 - 상태: draft
 
-### wirkung | /ˈvɪʁkʊŋ/
+### Wirkung | /ˈvɪʁkʊŋ/
 - 품사: 명사
 - 뜻:
   1. 효과
@@ -1963,7 +1963,7 @@
   - vol7-08 / 기본 대화 1
 - 상태: draft
 
-### wlan | /ˈveːlaːn/
+### Wlan | /ˈveːlaːn/
 - 품사: 명사
 - 뜻:
   1. 와이파이
@@ -2071,7 +2071,7 @@
   - vol1-18 / 기본 대화 1
 - 상태: draft
 
-### woche | /ˈvɔxə/
+### Woche | /ˈvɔxə/
 - 품사: 명사
 - 뜻:
   1. 주, 일주일
@@ -2107,7 +2107,7 @@
   - vol8-18 / 기본 대화 1
 - 상태: draft
 
-### wochen | /ˈvɔxn̩/
+### Wochen | /ˈvɔxn̩/
 - 품사: 명사
 - 뜻:
   1. 주 (복수)
@@ -2126,7 +2126,7 @@
   - vol8-20 / 응용 대화 1
 - 상태: draft
 
-### wochenende | /ˈvɔxn̩ˌʔɛndə/
+### Wochenende | /ˈvɔxn̩ˌʔɛndə/
 - 품사: 명사
 - 뜻:
   1. 주말
@@ -2216,7 +2216,7 @@
   - vol3-10 / 묶음 단어 2
 - 상태: draft
 
-### wohnsitz | /ˈvoːnˌzɪts/
+### Wohnsitz | /ˈvoːnˌzɪts/
 - 품사: 명사
 - 뜻:
   1. 주소지, 거주지
@@ -2233,7 +2233,7 @@
   - vol3-10 / 응용 대화 1
 - 상태: draft
 
-### wohnung | /ˈvoːnʊŋ/
+### Wohnung | /ˈvoːnʊŋ/
 - 품사: 명사
 - 뜻:
   1. 집, 아파트
@@ -2244,7 +2244,7 @@
   - vol3-09 / 기본 대화 1
 - 상태: draft
 
-### wohnungsgeberbestätigung | /ˈvoːnʊŋsˌɡeːbɐbəˌʃtɛːtɪɡʊŋ/
+### Wohnungsgeberbestätigung | /ˈvoːnʊŋsˌɡeːbɐbəˌʃtɛːtɪɡʊŋ/
 - 품사: 명사
 - 뜻:
   1. 임대인 확인서
@@ -2252,7 +2252,7 @@
   - vol3-06 / 기본 대화 1
 - 상태: draft
 
-### wohnzimmer | /ˈvoːnˌtsɪmɐ/
+### Wohnzimmer | /ˈvoːnˌtsɪmɐ/
 - 품사: 명사
 - 뜻:
   1. 거실
@@ -2260,7 +2260,7 @@
   - vol3-02 / 기본 대화 1
 - 상태: draft
 
-### wolle | /ˈvɔlə/
+### Wolle | /ˈvɔlə/
 - 품사: 명사
 - 뜻:
   1. 울, 양모
@@ -2361,7 +2361,7 @@
   - vol8-14 / 응용 대화 1
 - 상태: draft
 
-### wort | /vɔʁt/
+### Wort | /vɔʁt/
 - 품사: 명사
 - 뜻:
   1. 말, 발언
@@ -2369,7 +2369,7 @@
   - vol5-19 / 기본 대화 1
 - 상태: draft
 
-### wortmeldungen | /ˈvɔʁtˌmɛldʊŋən/
+### Wortmeldungen | /ˈvɔʁtˌmɛldʊŋən/
 - 품사: 명사
 - 뜻:
   1. 발언 신청
@@ -2401,7 +2401,7 @@
   - vol2-07 / 응용 대화 1
 - 상태: draft
 
-### wunsch | /vʊnʃ/
+### Wunsch | /vʊnʃ/
 - 품사: 명사
 - 뜻:
   1. 소원, 요청

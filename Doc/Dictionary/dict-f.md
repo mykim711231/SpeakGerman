@@ -2,7 +2,7 @@
 
 단어 수: 173
 
-### fachportale | /ˈfaxpɔʁˌtaːlə/
+### Fachportale | /ˈfaxpɔʁˌtaːlə/
 - 품사: 명사
 - 뜻:
   1. 전문 포털
@@ -10,7 +10,7 @@
   - vol6-16 / 기본 대화 1
 - 상태: draft
 
-### faden | /ˈfaːdn̩/
+### Faden | /ˈfaːdn̩/
 - 품사: 명사
 - 뜻:
   1. 실; (roter Faden) 전체 흐름
@@ -18,7 +18,7 @@
   - vol8-04 / 응용 대화 1
 - 상태: draft
 
-### fähigkeiten | /ˈfɛːɪçkaɪ̯tn̩/
+### Fähigkeiten | /ˈfɛːɪçkaɪ̯tn̩/
 - 품사: 명사
 - 뜻:
   1. 능력, 역량
@@ -47,7 +47,7 @@
   - vol6-02 / 응용 대화 1
 - 상태: draft
 
-### fahrer | /ˈfaːʁɐ/
+### Fahrer | /ˈfaːʁɐ/
 - 품사: 명사
 - 뜻:
   1. 운전자, 기사
@@ -55,7 +55,7 @@
   - vol2-20 / 기본 대화 1
 - 상태: draft
 
-### fahrerin | /ˈfaːʁəʁɪn/
+### Fahrerin | /ˈfaːʁəʁɪn/
 - 품사: 명사
 - 뜻:
   1. 여성 운전자
@@ -63,7 +63,7 @@
   - vol2-13 / 응용 대화 1
 - 상태: draft
 
-### fahrkarte | /ˈfaːɐ̯ˌkaʁtə/
+### Fahrkarte | /ˈfaːɐ̯ˌkaʁtə/
 - 품사: 명사
 - 뜻:
   1. 승차권, 표
@@ -73,7 +73,7 @@
   - vol2-12 / 기본 대화 1
 - 상태: draft
 
-### fahrlässigkeit | /ˈfaːɐ̯lɛsɪçkaɪ̯t/
+### Fahrlässigkeit | /ˈfaːɐ̯lɛsɪçkaɪ̯t/
 - 품사: 명사
 - 뜻:
   1. 과실
@@ -81,7 +81,7 @@
   - vol6-18 / 기본 대화 1
 - 상태: draft
 
-### fahrrad | /ˈfaːɐ̯ˌʁaːt/
+### Fahrrad | /ˈfaːɐ̯ˌʁaːt/
 - 품사: 명사
 - 뜻:
   1. 자전거
@@ -97,7 +97,7 @@
   - vol1-10 / 묶음 단어 1
 - 상태: draft
 
-### fahrt | /faːɐ̯t/
+### Fahrt | /faːɐ̯t/
 - 품사: 명사
 - 뜻:
   1. 주행, 이동
@@ -131,7 +131,7 @@
   - vol2-06 / 묶음 단어 2
 - 상태: draft
 
-### fahrzeugklasse | /ˈfaːɐ̯tsɔʏ̯kˌklasə/
+### Fahrzeugklasse | /ˈfaːɐ̯tsɔʏ̯kˌklasə/
 - 품사: 명사
 - 뜻:
   1. 차종 등급
@@ -194,7 +194,7 @@
   - vol7-17 / 응용 대화 1
 - 상태: draft
 
-### fall | /fal/
+### Fall | /fal/
 - 품사: 명사
 - 뜻:
   1. 경우, 사례
@@ -204,7 +204,7 @@
   - vol8-07 / 기본 대화 1
 - 상태: draft
 
-### fälle | /ˈfɛlə/
+### Fälle | /ˈfɛlə/
 - 품사: 명사
 - 뜻:
   1. 경우들, 사례들
@@ -291,7 +291,7 @@
   - vol4-02 / 묶음 단어 2
 - 상태: draft
 
-### farbe | /ˈfaʁbə/
+### Farbe | /ˈfaʁbə/
 - 품사: 명사
 - 뜻:
   1. 색, 색상
@@ -345,7 +345,7 @@
   - vol8-18 / 기본 대화 1
 - 상태: draft
 
-### fassung | /ˈfasʊŋ/
+### Fassung | /ˈfasʊŋ/
 - 품사: 명사
 - 뜻:
   1. 문안, 판, 초안
@@ -376,7 +376,7 @@
   - vol6-19 / 기본 대화 1
 - 상태: draft
 
-### fazit | /ˈfaːtsɪt/
+### Fazit | /ˈfaːtsɪt/
 - 품사: 명사
 - 뜻:
   1. 결론
@@ -387,7 +387,7 @@
   - vol8-16 / 응용 대화 1
 - 상태: draft
 
-### feedback | /ˈfiːdbɛk/
+### Feedback | /ˈfiːdbɛk/
 - 품사: 명사
 - 뜻:
   1. 피드백, 의견
@@ -424,7 +424,7 @@
   - vol5-08 / 기본 대화 1
 - 상태: draft
 
-### fehler | /ˈfeːlɐ/
+### Fehler | /ˈfeːlɐ/
 - 품사: 명사
 - 뜻:
   1. 실수, 결함
@@ -443,7 +443,7 @@
   - vol6-06 / 응용 대화 1
 - 상태: draft
 
-### fehlerklasse | /ˈfeːlɐˌklasə/
+### Fehlerklasse | /ˈfeːlɐˌklasə/
 - 품사: 명사
 - 뜻:
   1. 결함 등급
@@ -451,7 +451,7 @@
   - vol6-05 / 기본 대화 1
 - 상태: draft
 
-### fehlern | /ˈfeːlɐn/
+### Fehlern | /ˈfeːlɐn/
 - 품사: 명사
 - 뜻:
   1. 오류들, 결함들
@@ -496,7 +496,7 @@
   - vol3-15 / 주요 단어
 - 상태: draft
 
-### fenster | /ˈfɛnstɐ/
+### Fenster | /ˈfɛnstɐ/
 - 품사: 명사
 - 뜻:
   1. 창, 창문; 창가
@@ -505,7 +505,7 @@
   - vol3-09 / 기본 대화 1
 - 상태: draft
 
-### fensterplatz | /ˈfɛnstɐˌplats/
+### Fensterplatz | /ˈfɛnstɐˌplats/
 - 품사: 명사
 - 뜻:
   1. 창가 좌석
@@ -551,7 +551,7 @@
   - vol5-15 / 기본 대화 1
 - 상태: draft
 
-### fertigstellung | /ˈfɛʁtɪçˌʃtɛlʊŋ/
+### Fertigstellung | /ˈfɛʁtɪçˌʃtɛlʊŋ/
 - 품사: 명사
 - 뜻:
   1. 완료, 완성
@@ -559,7 +559,7 @@
   - vol7-07 / 기본 대화 1
 - 상태: draft
 
-### fest | /fɛst/
+### Fest | /fɛst/
 - 품사: 명사
 - 뜻:
   1. 축제
@@ -756,7 +756,7 @@
   - vol5-10 / 응용 대화 1
 - 상태: draft
 
-### fieber | /ˈfiːbɐ/
+### Fieber | /ˈfiːbɐ/
 - 품사: 명사
 - 뜻:
   1. 열
@@ -767,7 +767,7 @@
   - vol3-17 / 응용 대화 1
 - 상태: draft
 
-### film | /fɪlm/
+### Film | /fɪlm/
 - 품사: 명사
 - 뜻:
   1. 영화
@@ -832,7 +832,7 @@
   - vol7-16 / 응용 대화 1
 - 상태: draft
 
-### firma | /ˈfɪʁma/
+### Firma | /ˈfɪʁma/
 - 품사: 명사
 - 뜻:
   1. 회사
@@ -840,7 +840,7 @@
   - vol7-11 / 기본 대화 1
 - 상태: draft
 
-### fitnessstudio | /ˈfɪtnəsˌʃtuːdi̯o/
+### Fitnessstudio | /ˈfɪtnəsˌʃtuːdi̯o/
 - 품사: 명사
 - 뜻:
   1. 피트니스 센터, 헬스장
@@ -848,7 +848,7 @@
   - vol2-08 / 기본 대화 1
 - 상태: draft
 
-### flaschen | /ˈflaʃn̩/
+### Flaschen | /ˈflaʃn̩/
 - 품사: 명사
 - 뜻:
   1. 병들
@@ -856,7 +856,7 @@
   - vol1-14 / 응용 대화 1
 - 상태: draft
 
-### fleck | /flɛk/
+### Fleck | /flɛk/
 - 품사: 명사
 - 뜻:
   1. 얼룩
@@ -865,7 +865,7 @@
   - vol3-12 / 응용 대화 1
 - 상태: draft
 
-### flecken | /ˈflɛkn̩/
+### Flecken | /ˈflɛkn̩/
 - 품사: 명사
 - 뜻:
   1. 얼룩들
@@ -913,7 +913,7 @@
   - vol5-18 / 응용 대화 1
 - 상태: draft
 
-### flug | /fluːk/
+### Flug | /fluːk/
 - 품사: 명사
 - 뜻:
   1. 비행, 항공편
@@ -928,7 +928,7 @@
   - vol4-17 / 기본 대화 1
 - 상태: draft
 
-### flughafen | /ˈfluːkˌhaːfn̩/
+### Flughafen | /ˈfluːkˌhaːfn̩/
 - 품사: 명사
 - 뜻:
   1. 공항
@@ -936,7 +936,7 @@
   - vol2-20 / 기본 대화 1
 - 상태: draft
 
-### flur | /fluːɐ̯/
+### Flur | /fluːɐ̯/
 - 품사: 명사
 - 뜻:
   1. 복도, 현관
@@ -944,7 +944,7 @@
   - vol3-08 / 기본 대화 1
 - 상태: draft
 
-### flüssigkeiten | /ˈflʏsɪçkaɪ̯tn̩/
+### Flüssigkeiten | /ˈflʏsɪçkaɪ̯tn̩/
 - 품사: 명사
 - 뜻:
   1. 액체류
@@ -962,7 +962,7 @@
   - vol3-13 / 주요 단어
 - 상태: draft
 
-### fokus | /ˈfoːkʊs/
+### Fokus | /ˈfoːkʊs/
 - 품사: 명사
 - 뜻:
   1. 중점, 초점
@@ -970,7 +970,7 @@
   - vol4-20 / 응용 대화 1
 - 상태: draft
 
-### folgeinvestition | /ˈfɔlɡəʔɪnvɛstiˌtsi̯oːn/
+### Folgeinvestition | /ˈfɔlɡəʔɪnvɛstiˌtsi̯oːn/
 - 품사: 명사
 - 뜻:
   1. 후속 투자
@@ -978,7 +978,7 @@
   - vol7-17 / 응용 대화 1
 - 상태: draft
 
-### folgemonats | /ˈfɔlɡəmoːnaːts/
+### Folgemonats | /ˈfɔlɡəmoːnaːts/
 - 품사: 명사
 - 뜻:
   1. 다음 달
@@ -1028,7 +1028,7 @@
   - vol8-15 / 기본 대화 1
 - 상태: draft
 
-### folie | /ˈfoːli̯ə/
+### Folie | /ˈfoːli̯ə/
 - 품사: 명사
 - 뜻:
   1. 슬라이드, 포일
@@ -1036,7 +1036,7 @@
   - vol8-19 / 응용 대화 1
 - 상태: draft
 
-### folien | /ˈfoːli̯ən/
+### Folien | /ˈfoːli̯ən/
 - 품사: 명사
 - 뜻:
   1. 슬라이드들
@@ -1050,7 +1050,7 @@
   - vol8-20 / 응용 대화 1
 - 상태: draft
 
-### formeln | /ˈfɔʁml̩n/
+### Formeln | /ˈfɔʁml̩n/
 - 품사: 명사
 - 뜻:
   1. 공식들, 수식들
@@ -1058,7 +1058,7 @@
   - vol4-08 / 응용 대화 1
 - 상태: draft
 
-### formular | /fɔʁmuˈlaːɐ̯/
+### Formular | /fɔʁmuˈlaːɐ̯/
 - 품사: 명사
 - 뜻:
   1. 양식, 서식
@@ -1095,7 +1095,7 @@
   - vol7-02 / 응용 대화 1
 - 상태: draft
 
-### fortschritt | /ˈfɔʁtʃʁɪt/
+### Fortschritt | /ˈfɔʁtʃʁɪt/
 - 품사: 명사
 - 뜻:
   1. 진전, 발전
@@ -1104,7 +1104,7 @@
   - vol7-08 / 기본 대화 1
 - 상태: draft
 
-### fortschritte | /ˈfɔʁtʃʁɪtə/
+### Fortschritte | /ˈfɔʁtʃʁɪtə/
 - 품사: 명사
 - 뜻:
   1. 진전들, 발전
@@ -1121,7 +1121,7 @@
   - vol8-08 / 묶음 단어 2
 - 상태: draft
 
-### fortsetzung | /ˈfɔʁtˌzɛtsʊŋ/
+### Fortsetzung | /ˈfɔʁtˌzɛtsʊŋ/
 - 품사: 명사
 - 뜻:
   1. 지속, 연속
@@ -1137,7 +1137,7 @@
   - vol1-10 / 묶음 단어 1
 - 상태: draft
 
-### frage | /ˈfʁaːɡə/
+### Frage | /ˈfʁaːɡə/
 - 품사: 명사
 - 뜻:
   1. 질문
@@ -1197,7 +1197,7 @@
   - vol7-13 / 기본 대화 1
 - 상태: draft
 
-### franken | /ˈfʁaŋkn̩/
+### Franken | /ˈfʁaŋkn̩/
 - 품사: 명사
 - 뜻:
   1. 프랑 (스위스 화폐)
@@ -1205,7 +1205,7 @@
   - vol1-08 / 기본 대화 1
 - 상태: draft
 
-### frankfurt | /ˈfʁaŋkfʊʁt/
+### Frankfurt | /ˈfʁaŋkfʊʁt/
 - 품사: 명사
 - 뜻:
   1. 프랑크푸르트
@@ -1215,7 +1215,7 @@
   - vol2-18 / 응용 대화 1
 - 상태: draft
 
-### frau | /fʁaʊ̯/
+### Frau | /fʁaʊ̯/
 - 품사: 명사
 - 뜻:
   1. 여성, 아내
@@ -1343,7 +1343,7 @@
   - vol5-05 / 응용 대화 1
 - 상태: draft
 
-### freigabe | /ˈfʁaɪ̯ˌɡaːbə/
+### Freigabe | /ˈfʁaɪ̯ˌɡaːbə/
 - 품사: 명사
 - 뜻:
   1. 승인, 결재
@@ -1359,7 +1359,7 @@
   - vol7-03 / 기본 대화 1
 - 상태: draft
 
-### freigabeprozess | /ˈfʁaɪ̯ɡaːbəpʁoˌtsɛs/
+### Freigabeprozess | /ˈfʁaɪ̯ɡaːbəpʁoˌtsɛs/
 - 품사: 명사
 - 뜻:
   1. 결재 절차
@@ -1367,7 +1367,7 @@
   - vol5-02 / 기본 대화 1
 - 상태: draft
 
-### freigabeschritt | /ˈfʁaɪ̯ɡaːbəˌʃʁɪt/
+### Freigabeschritt | /ˈfʁaɪ̯ɡaːbəˌʃʁɪt/
 - 품사: 명사
 - 뜻:
   1. 결재 단계
@@ -1404,7 +1404,7 @@
   - vol6-18 / 묶음 단어 2
 - 상태: draft
 
-### freistellung | /ˈfʁaɪ̯ˌʃtɛlʊŋ/
+### Freistellung | /ˈfʁaɪ̯ˌʃtɛlʊŋ/
 - 품사: 명사
 - 뜻:
   1. 면책, 책임 면제
@@ -1413,7 +1413,7 @@
   - vol6-18 / 응용 대화 1
 - 상태: draft
 
-### freitag | /ˈfʁaɪ̯taːk/
+### Freitag | /ˈfʁaɪ̯taːk/
 - 품사: 명사
 - 뜻:
   1. 금요일
@@ -1446,7 +1446,7 @@
   - vol8-18 / 기본 대화 1
 - 상태: draft
 
-### freitagmittag | /ˈfʁaɪ̯taːkˌmɪtaːk/
+### Freitagmittag | /ˈfʁaɪ̯taːkˌmɪtaːk/
 - 품사: 명사
 - 뜻:
   1. 금요일 정오
@@ -1454,7 +1454,7 @@
   - vol4-09 / 응용 대화 1
 - 상태: draft
 
-### freitagnachmittag | /ˈfʁaɪ̯taːkˌnaːxmɪtaːk/
+### Freitagnachmittag | /ˈfʁaɪ̯taːkˌnaːxmɪtaːk/
 - 품사: 명사
 - 뜻:
   1. 금요일 오후
@@ -1462,7 +1462,7 @@
   - vol5-05 / 기본 대화 1
 - 상태: draft
 
-### freizeit | /ˈfʁaɪ̯ˌtsaɪ̯t/
+### Freizeit | /ˈfʁaɪ̯ˌtsaɪ̯t/
 - 품사: 명사
 - 뜻:
   1. 여가 시간
@@ -1470,7 +1470,7 @@
   - vol1-10 / 기본 대화 1
 - 상태: draft
 
-### freude | /ˈfʁɔʏ̯də/
+### Freude | /ˈfʁɔʏ̯də/
 - 품사: 명사
 - 뜻:
   1. 기쁨, 즐거움
@@ -1498,7 +1498,7 @@
   - vol5-14 / 기본 대화 1
 - 상태: draft
 
-### freundin | /ˈfʁɔʏ̯ndɪn/
+### Freundin | /ˈfʁɔʏ̯ndɪn/
 - 품사: 명사
 - 뜻:
   1. 여자 친구
@@ -1541,7 +1541,7 @@
   - vol1-09 / 묶음 단어 2
 - 상태: draft
 
-### friedrichstraße | /ˈfʁiːdʁɪçˌʃtʁaːsə/
+### Friedrichstraße | /ˈfʁiːdʁɪçˌʃtʁaːsə/
 - 품사: 명사
 - 뜻:
   1. 프리드리히 거리
@@ -1557,7 +1557,7 @@
   - vol3-11 / 기본 대화 1
 - 상태: draft
 
-### frist | /fʁɪst/
+### Frist | /fʁɪst/
 - 품사: 명사
 - 뜻:
   1. 기한, 기일
@@ -1569,7 +1569,7 @@
   - vol8-18 / 응용 대화 1
 - 상태: draft
 
-### fristen | /ˈfʁɪstn̩/
+### Fristen | /ˈfʁɪstn̩/
 - 품사: 명사
 - 뜻:
   1. 기한들
@@ -1630,7 +1630,7 @@
   - vol2-07 / 응용 대화 1
 - 상태: draft
 
-### frühjahr | /ˈfʁyːˌjaːɐ̯/
+### Frühjahr | /ˈfʁyːˌjaːɐ̯/
 - 품사: 명사
 - 뜻:
   1. 봄
@@ -1638,7 +1638,7 @@
   - vol4-12 / 응용 대화 1
 - 상태: draft
 
-### frühstück | /ˈfʁyːˌʃtʏk/
+### Frühstück | /ˈfʁyːˌʃtʏk/
 - 품사: 명사
 - 뜻:
   1. 아침 식사
@@ -1656,7 +1656,7 @@
   - vol2-08 / 응용 대화 1
 - 상태: draft
 
-### frühstückszimmer | /ˈfʁyːʃtʏksˌtsɪmɐ/
+### Frühstückszimmer | /ˈfʁyːʃtʏksˌtsɪmɐ/
 - 품사: 명사
 - 뜻:
   1. 조식당
@@ -1715,7 +1715,7 @@
   - vol1-03 / 응용 대화 1
 - 상태: draft
 
-### führung | /ˈfyːʁʊŋ/
+### Führung | /ˈfyːʁʊŋ/
 - 품사: 명사
 - 뜻:
   1. 안내 투어, 안내
@@ -1723,7 +1723,7 @@
   - vol2-15 / 응용 대화 1
 - 상태: draft
 
-### führungsrolle | /ˈfyːʁʊŋsˌʁɔlə/
+### Führungsrolle | /ˈfyːʁʊŋsˌʁɔlə/
 - 품사: 명사
 - 뜻:
   1. 관리자 역할, 리더 역할
@@ -1740,7 +1740,7 @@
   - vol3-06 / 응용 대화 1
 - 상태: draft
 
-### fundbüro | /ˈfʊntbyˌʁoː/
+### Fundbüro | /ˈfʊntbyˌʁoː/
 - 품사: 명사
 - 뜻:
   1. 분실물 센터
@@ -1850,7 +1850,7 @@
   - vol6-10 / 기본 대화 1
 - 상태: draft
 
-### funktionen | /fʊŋkˈtsi̯oːnən/
+### Funktionen | /fʊŋkˈtsi̯oːnən/
 - 품사: 명사
 - 뜻:
   1. 기능들
@@ -2039,7 +2039,7 @@
   - vol8-20 / 응용 대화 1
 - 상태: draft
 
-### fuß | /fuːs/
+### Fuß | /fuːs/
 - 품사: 명사
 - 뜻:
   1. 발; (zu Fuß) 걸어서

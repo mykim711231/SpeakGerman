@@ -111,7 +111,7 @@
   - vol7-18 / 기본 대화 1
 - 상태: draft
 
-### damen | /ˈdaːmən/
+### Damen | /ˈdaːmən/
 - 품사: 명사
 - 뜻:
   1. 숙녀들, 여성들 (Dame의 복수)
@@ -2587,7 +2587,7 @@
   - vol8-15 / 기본 대화 1
 - 상태: draft
 
-### datei | /daˈtaɪ/
+### Datei | /daˈtaɪ/
 - 품사: 명사
 - 뜻:
   1. 파일
@@ -2595,7 +2595,7 @@
   - vol5-12 / 기본 대화 1
 - 상태: draft
 
-### daten | /ˈdaːtn̩/
+### Daten | /ˈdaːtn̩/
 - 품사: 명사
 - 뜻:
   1. 데이터, 자료
@@ -2606,7 +2606,7 @@
   - vol8-18 / 기본 대화 1
 - 상태: draft
 
-### datenbank | /ˈdaːtn̩baŋk/
+### Datenbank | /ˈdaːtn̩baŋk/
 - 품사: 명사
 - 뜻:
   1. 데이터베이스
@@ -2614,7 +2614,7 @@
   - vol4-15 / 응용 대화 1
 - 상태: draft
 
-### datenvolumen | /ˈdaːtn̩voluːmən/
+### Datenvolumen | /ˈdaːtn̩voluːmən/
 - 품사: 명사
 - 뜻:
   1. 데이터 용량
@@ -2622,7 +2622,7 @@
   - vol3-04 / 기본 대화 1
 - 상태: draft
 
-### datum | /ˈdaːtʊm/
+### Datum | /ˈdaːtʊm/
 - 품사: 명사
 - 뜻:
   1. 날짜
@@ -2630,7 +2630,7 @@
   - vol4-07 / 기본 대화 1
 - 상태: draft
 
-### dauer | /ˈdaʊ̯ɐ/
+### Dauer | /ˈdaʊ̯ɐ/
 - 품사: 명사
 - 뜻:
   1. 지속, 기간
@@ -2722,7 +2722,7 @@
   - vol7-15 / 기본 대화 1
 - 상태: draft
 
-### deckungssumme | /ˈdɛkʊŋszʊmə/
+### Deckungssumme | /ˈdɛkʊŋszʊmə/
 - 품사: 명사
 - 뜻:
   1. 보험 보상 한도
@@ -2754,7 +2754,7 @@
   - vol1-10 / 기본 대화 1
 - 상태: draft
 
-### delegation | /deleɡaˈtsi̯oːn/
+### Delegation | /deleɡaˈtsi̯oːn/
 - 품사: 명사
 - 뜻:
   1. 대표단, 위임
@@ -6861,7 +6861,7 @@
   - vol8-11 / 기본 대화 1
 - 상태: draft
 
-### detail | /deˈtaɪ/
+### Detail | /deˈtaɪ/
 - 품사: 명사
 - 뜻:
   1. 세부, 세부 사항
@@ -6870,7 +6870,7 @@
   - vol6-16 / 기본 대화 1
 - 상태: draft
 
-### details | /deˈtaɪs/
+### Details | /deˈtaɪs/
 - 품사: 명사
 - 뜻:
   1. 세부 사항
@@ -6957,7 +6957,7 @@
   - vol6-19 / 응용 대화 1
 - 상태: draft
 
-### deutschkurs | /ˈdɔɪ̯tʃkʊʁs/
+### Deutschkurs | /ˈdɔɪ̯tʃkʊʁs/
 - 품사: 명사
 - 뜻:
   1. 독일어 강좌
@@ -6965,7 +6965,7 @@
   - vol3-16 / 기본 대화 1
 - 상태: draft
 
-### deutschland | /ˈdɔɪ̯tʃlant/
+### Deutschland | /ˈdɔɪ̯tʃlant/
 - 품사: 명사
 - 뜻:
   1. 독일
@@ -6974,7 +6974,7 @@
   - vol6-10 / 기본 대화 1
 - 상태: draft
 
-### dezember | /deˈtsɛmbɐ/
+### Dezember | /deˈtsɛmbɐ/
 - 품사: 명사
 - 뜻:
   1. 12월
@@ -6982,7 +6982,7 @@
   - vol3-20 / 응용 대화 1
 - 상태: draft
 
-### diagramm | /diaˈɡʁam/
+### Diagramm | /diaˈɡʁam/
 - 품사: 명사
 - 뜻:
   1. 도표, 그림
@@ -12602,7 +12602,7 @@
   - vol8-06 / 묶음 단어 1
 - 상태: draft
 
-### diebstahl | /ˈdiːpʃtaːl/
+### Diebstahl | /ˈdiːpʃtaːl/
 - 품사: 명사
 - 뜻:
   1. 절도, 도난
@@ -12610,7 +12610,7 @@
   - vol2-17 / 기본 대화 1
 - 상태: draft
 
-### dienstag | /ˈdiːnstaːk/
+### Dienstag | /ˈdiːnstaːk/
 - 품사: 명사
 - 뜻:
   1. 화요일
@@ -12626,7 +12626,7 @@
   - vol7-15 / 기본 대화 1
 - 상태: draft
 
-### dienstagmittag | /ˈdiːnstaːkˌmɪtaːk/
+### Dienstagmittag | /ˈdiːnstaːkˌmɪtaːk/
 - 품사: 명사
 - 뜻:
   1. 화요일 정오
@@ -12634,7 +12634,7 @@
   - vol4-05 / 기본 대화 1
 - 상태: draft
 
-### dienstagnachmittag | /ˈdiːnstaːkˌnaːxmɪtaːk/
+### Dienstagnachmittag | /ˈdiːnstaːkˌnaːxmɪtaːk/
 - 품사: 명사
 - 뜻:
   1. 화요일 오후
@@ -12642,7 +12642,7 @@
   - vol3-16 / 기본 대화 1
 - 상태: draft
 
-### dienstagvormittag | /ˈdiːnstaːkˌfoːɐ̯mɪtaːk/
+### Dienstagvormittag | /ˈdiːnstaːkˌfoːɐ̯mɪtaːk/
 - 품사: 명사
 - 뜻:
   1. 화요일 오전
@@ -12651,7 +12651,7 @@
   - vol5-05 / 응용 대화 1
 - 상태: draft
 
-### dienstleister | /ˈdiːnstlaɪstɐ/
+### Dienstleister | /ˈdiːnstlaɪstɐ/
 - 품사: 명사
 - 뜻:
   1. 서비스 제공업체
@@ -12775,7 +12775,7 @@
   - vol8-20 / 기본 대화 1
 - 상태: draft
 
-### differenz | /dɪfəˈʁɛnts/
+### Differenz | /dɪfəˈʁɛnts/
 - 품사: 명사
 - 뜻:
   1. 차액, 차이
@@ -12836,7 +12836,7 @@
   - vol8-03 / 응용 대화 1
 - 상태: draft
 
-### direktverbindung | /diˈʁɛktfɛɐ̯bɪndʊŋ/
+### Direktverbindung | /diˈʁɛktfɛɐ̯bɪndʊŋ/
 - 품사: 명사
 - 뜻:
   1. 직통 연결, 직행편
@@ -12852,7 +12852,7 @@
   - vol7-04 / 묶음 단어 1
 - 상태: draft
 
-### diskretion | /dɪskʁeˈtsi̯oːn/
+### Diskretion | /dɪskʁeˈtsi̯oːn/
 - 품사: 명사
 - 뜻:
   1. 비밀 엄수, 신중
@@ -12860,7 +12860,7 @@
   - vol7-11 / 응용 대화 1
 - 상태: draft
 
-### diskussion | /dɪskʊˈsi̯oːn/
+### Diskussion | /dɪskʊˈsi̯oːn/
 - 품사: 명사
 - 뜻:
   1. 논의, 토론
@@ -12899,7 +12899,7 @@
   - vol8-17 / 응용 대화 1
 - 상태: draft
 
-### dokument | /dokuˈmɛnt/
+### Dokument | /dokuˈmɛnt/
 - 품사: 명사
 - 뜻:
   1. 문서, 서류
@@ -12907,7 +12907,7 @@
   - vol4-09 / 응용 대화 1
 - 상태: draft
 
-### dokumentation | /dokumɛntaˈtsi̯oːn/
+### Dokumentation | /dokumɛntaˈtsi̯oːn/
 - 품사: 명사
 - 뜻:
   1. 문서화, 기록
@@ -12916,7 +12916,7 @@
   - vol7-14 / 기본 대화 1
 - 상태: draft
 
-### dokumente | /dokuˈmɛntə/
+### Dokumente | /dokuˈmɛntə/
 - 품사: 명사
 - 뜻:
   1. 서류들, 문서들
@@ -12937,7 +12937,7 @@
   - vol6-20 / 묶음 단어 2
 - 상태: draft
 
-### döner | /ˈdøːnɐ/
+### Döner | /ˈdøːnɐ/
 - 품사: 명사
 - 뜻:
   1. 도너 케밥
@@ -12945,7 +12945,7 @@
   - vol1-14 / 기본 대화 1
 - 상태: draft
 
-### donnerstag | /ˈdɔnɐstaːk/
+### Donnerstag | /ˈdɔnɐstaːk/
 - 품사: 명사
 - 뜻:
   1. 목요일
@@ -12966,7 +12966,7 @@
   - vol7-03 / 기본 대화 1
 - 상태: draft
 
-### donnerstagmittag | /ˈdɔnɐstaːkˌmɪtaːk/
+### Donnerstagmittag | /ˈdɔnɐstaːkˌmɪtaːk/
 - 품사: 명사
 - 뜻:
   1. 목요일 정오
@@ -12974,7 +12974,7 @@
   - vol4-06 / 기본 대화 1
 - 상태: draft
 
-### donnerstagmorgen | /ˈdɔnɐstaːkˌmɔʁɡən/
+### Donnerstagmorgen | /ˈdɔnɐstaːkˌmɔʁɡən/
 - 품사: 명사
 - 뜻:
   1. 목요일 아침
@@ -13228,7 +13228,7 @@
   - vol1-04 / 기본 대화 1
 - 상태: draft
 
-### druck | /dʁʊk/
+### Druck | /dʁʊk/
 - 품사: 명사
 - 뜻:
   1. 압력; 인쇄

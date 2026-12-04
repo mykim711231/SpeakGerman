@@ -20,7 +20,7 @@
   - vol8-16 / 응용 대화 1
 - 상태: draft
 
-### qualitätsprobleme | /kvaliˈtɛːtspʁoˌbleːmə/
+### Qualitätsprobleme | /kvaliˈtɛːtspʁoˌbleːmə/
 - 품사: 명사
 - 뜻:
   1. 품질 문제
@@ -65,7 +65,7 @@
   - vol6-17 / 응용 대화 1
 - 상태: draft
 
-### quartalsziele | /kvaʁˈtaːlsˌtsiːlə/
+### Quartalsziele | /kvaʁˈtaːlsˌtsiːlə/
 - 품사: 명사
 - 뜻:
   1. 분기 목표

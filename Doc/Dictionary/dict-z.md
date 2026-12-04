@@ -2,7 +2,7 @@
 
 단어 수: 127
 
-### zahl | /tsaːl/
+### Zahl | /tsaːl/
 - 품사: 명사
 - 뜻:
   1. 수, 숫자
@@ -60,7 +60,7 @@
   - vol8-20 / 응용 대화 1
 - 상태: draft
 
-### zahlenprüfung | /ˈtsaːlənˌpʁyːfʊŋ/
+### Zahlenprüfung | /ˈtsaːlənˌpʁyːfʊŋ/
 - 품사: 명사
 - 뜻:
   1. 수치 검토
@@ -78,7 +78,7 @@
   - vol6-12 / 응용 대화 1
 - 상태: draft
 
-### zahlung | /ˈtsaːlʊŋ/
+### Zahlung | /ˈtsaːlʊŋ/
 - 품사: 명사
 - 뜻:
   1. 결제, 지불
@@ -91,7 +91,7 @@
   - vol6-20 / 기본 대화 1
 - 상태: draft
 
-### zahlungsbedingungen | /ˈtsaːlʊŋsbəˌdɪŋʊŋən/
+### Zahlungsbedingungen | /ˈtsaːlʊŋsbəˌdɪŋʊŋən/
 - 품사: 명사
 - 뜻:
   1. 결제 조건
@@ -100,7 +100,7 @@
   - vol6-11 / 응용 대화 1
 - 상태: draft
 
-### zahlungsfrist | /ˈtsaːlʊŋsˌfʁɪst/
+### Zahlungsfrist | /ˈtsaːlʊŋsˌfʁɪst/
 - 품사: 명사
 - 뜻:
   1. 지급 기한
@@ -109,7 +109,7 @@
   - vol6-19 / 기본 대화 1
 - 상태: draft
 
-### zahlungsweise | /ˈtsaːlʊŋsˌvaɪzə/
+### Zahlungsweise | /ˈtsaːlʊŋsˌvaɪzə/
 - 품사: 명사
 - 뜻:
   1. 지급 방식
@@ -117,7 +117,7 @@
   - vol6-17 / 응용 대화 1
 - 상태: draft
 
-### zahlungsziel | /ˈtsaːlʊŋsˌtsiːl/
+### Zahlungsziel | /ˈtsaːlʊŋsˌtsiːl/
 - 품사: 명사
 - 뜻:
   1. 결제 기한
@@ -167,7 +167,7 @@
   - vol6-12 / 응용 대화 1
 - 상태: draft
 
-### zehnern | /ˈtseːnɐn/
+### Zehnern | /ˈtseːnɐn/
 - 품사: 명사
 - 뜻:
   1. 10유로권
@@ -183,7 +183,7 @@
   - vol6-09 / 기본 대화 1
 - 상태: draft
 
-### zehnten | /ˈtseːntn̩/
+### Zehnten | /ˈtseːntn̩/
 - 품사: 명사
 - 뜻:
   1. 10일
@@ -191,7 +191,7 @@
   - vol8-20 / 응용 대화 1
 - 상태: draft
 
-### zeichen | /ˈtsaɪçn̩/
+### Zeichen | /ˈtsaɪçn̩/
 - 품사: 명사
 - 뜻:
   1. 신호
@@ -266,7 +266,7 @@
   - vol8-19 / 응용 대화 1
 - 상태: draft
 
-### zeit | /tsaɪt/
+### Zeit | /tsaɪt/
 - 품사: 명사
 - 뜻:
   1. 시간
@@ -339,7 +339,7 @@
   - vol8-16 / 응용 대화 1
 - 상태: draft
 
-### zeitfenster | /ˈtsaɪtˌfɛnstɐ/
+### Zeitfenster | /ˈtsaɪtˌfɛnstɐ/
 - 품사: 명사
 - 뜻:
   1. 시간대
@@ -348,7 +348,7 @@
   - vol5-05 / 응용 대화 1
 - 상태: draft
 
-### zeitmanagement | /ˈtsaɪtˌmɛnɪdʒmənt/
+### Zeitmanagement | /ˈtsaɪtˌmɛnɪdʒmənt/
 - 품사: 명사
 - 뜻:
   1. 시간 관리
@@ -356,7 +356,7 @@
   - vol4-10 / 기본 대화 1
 - 상태: draft
 
-### zeitplan | /ˈtsaɪtˌplaːn/
+### Zeitplan | /ˈtsaɪtˌplaːn/
 - 품사: 명사
 - 뜻:
   1. 일정
@@ -376,7 +376,7 @@
   - vol8-20 / 기본 대화 1
 - 상태: draft
 
-### zeitpunkt | /ˈtsaɪtˌpʊŋkt/
+### Zeitpunkt | /ˈtsaɪtˌpʊŋkt/
 - 품사: 명사
 - 뜻:
   1. 시점
@@ -384,7 +384,7 @@
   - vol7-17 / 응용 대화 1
 - 상태: draft
 
-### zeitrahmen | /ˈtsaɪtˌʁaːmən/
+### Zeitrahmen | /ˈtsaɪtˌʁaːmən/
 - 품사: 명사
 - 뜻:
   1. 일정 범위
@@ -392,7 +392,7 @@
   - vol7-07 / 기본 대화 1
 - 상태: draft
 
-### zentimeter | /ˌtsɛntiˈmeːtɐ/
+### Zentimeter | /ˌtsɛntiˈmeːtɐ/
 - 품사: 명사
 - 뜻:
   1. 센티미터
@@ -400,7 +400,7 @@
   - vol3-13 / 응용 대화 1
 - 상태: draft
 
-### zentrum | /ˈtsɛntʁʊm/
+### Zentrum | /ˈtsɛntʁʊm/
 - 품사: 명사
 - 뜻:
   1. 중심가, 중심
@@ -445,7 +445,7 @@
   - vol8-15 / 기본 대화 1
 - 상태: draft
 
-### ziel | /tsiːl/
+### Ziel | /tsiːl/
 - 품사: 명사
 - 뜻:
   1. 목표
@@ -462,7 +462,7 @@
   - vol8-20 / 기본 대화 1
 - 상태: draft
 
-### ziele | /ˈtsiːlə/
+### Ziele | /ˈtsiːlə/
 - 품사: 명사
 - 뜻:
   1. 목표들
@@ -475,7 +475,7 @@
   - vol5-20 / 기본 대화 1
 - 상태: draft
 
-### zielen | /ˈtsiːlən/
+### Zielen | /ˈtsiːlən/
 - 품사: 명사
 - 뜻:
   1. 목표들
@@ -484,7 +484,7 @@
   - vol5-20 / 기본 대화 1
 - 상태: draft
 
-### zielgruppe | /ˈtsiːlˌɡʁʊpə/
+### Zielgruppe | /ˈtsiːlˌɡʁʊpə/
 - 품사: 명사
 - 뜻:
   1. 대상 고객
@@ -492,7 +492,7 @@
   - vol6-16 / 기본 대화 1
 - 상태: draft
 
-### zielrunde | /ˈtsiːlˌʁʊndə/
+### Zielrunde | /ˈtsiːlˌʁʊndə/
 - 품사: 명사
 - 뜻:
   1. 목표 회의
@@ -513,7 +513,7 @@
   - vol8-13 / 기본 대화 1
 - 상태: draft
 
-### zimmer | /ˈtsɪmɐ/
+### Zimmer | /ˈtsɪmɐ/
 - 품사: 명사
 - 뜻:
   1. 방, 객실
@@ -543,7 +543,7 @@
   - vol5-12 / 응용 대화 1
 - 상태: draft
 
-### zone | /ˈtsoːnə/
+### Zone | /ˈtsoːnə/
 - 품사: 명사
 - 뜻:
   1. 구역
@@ -551,7 +551,7 @@
   - vol1-04 / 기본 대화 1
 - 상태: draft
 
-### zoo | /tsoː/
+### Zoo | /tsoː/
 - 품사: 명사
 - 뜻:
   1. 동물원
@@ -729,7 +729,7 @@
   - vol6-15 / 기본 대화 1
 - 상태: draft
 
-### zug | /tsuːk/
+### Zug | /tsuːk/
 - 품사: 명사
 - 뜻:
   1. 기차
@@ -742,7 +742,7 @@
   - vol4-17 / 응용 대화 1
 - 상태: draft
 
-### zugang | /ˈtsuːɡaŋ/
+### Zugang | /ˈtsuːɡaŋ/
 - 품사: 명사
 - 뜻:
   1. 접근 권한
@@ -750,7 +750,7 @@
   - vol3-05 / 응용 대화 1
 - 상태: draft
 
-### zugänge | /ˈtsuːɡɛŋə/
+### Zugänge | /ˈtsuːɡɛŋə/
 - 품사: 명사
 - 뜻:
   1. 접근 권한, 계정
@@ -758,7 +758,7 @@
   - vol4-14 / 응용 대화 1
 - 상태: draft
 
-### zugangsdaten | /ˈtsuːɡaŋsˌdaːtn̩/
+### Zugangsdaten | /ˈtsuːɡaŋsˌdaːtn̩/
 - 품사: 명사
 - 뜻:
   1. 접속 정보
@@ -792,7 +792,7 @@
   - vol6-02 / 응용 대화 1
 - 상태: draft
 
-### zugtickets | /ˈtsuːkˌtɪkəts/
+### Zugtickets | /ˈtsuːkˌtɪkəts/
 - 품사: 명사
 - 뜻:
   1. 기차표
@@ -810,7 +810,7 @@
   - vol8-17 / 묶음 단어 1
 - 상태: draft
 
-### zulieferer | /ˈtsuːˌliːfəʁɐ/
+### Zulieferer | /ˈtsuːˌliːfəʁɐ/
 - 품사: 명사
 - 뜻:
   1. 협력업체, 납품업체
@@ -1097,7 +1097,7 @@
   - vol8-18 / 기본 대화 1
 - 상태: draft
 
-### zusammenarbeit | /tsuˈzamənˌaʁbaɪt/
+### Zusammenarbeit | /tsuˈzamənˌaʁbaɪt/
 - 품사: 명사
 - 뜻:
   1. 협업
@@ -1142,7 +1142,7 @@
   - vol8-18 / 묶음 단어 1
 - 상태: draft
 
-### zusammenfassung | /tsuˈzamənˌfasʊŋ/
+### Zusammenfassung | /tsuˈzamənˌfasʊŋ/
 - 품사: 명사
 - 뜻:
   1. 요약본
@@ -1193,7 +1193,7 @@
   - vol5-05 / 기본 대화 1
 - 상태: draft
 
-### zusatzaufgaben | /ˈtsuːzatsˌʔaʊfɡaːbn̩/
+### Zusatzaufgaben | /ˈtsuːzatsˌʔaʊfɡaːbn̩/
 - 품사: 명사
 - 뜻:
   1. 추가 업무
@@ -1281,7 +1281,7 @@
   - vol1-15 / 기본 대화 1
 - 상태: draft
 
-### zuständigkeit | /ˈtsuːʃtɛndɪçkaɪt/
+### Zuständigkeit | /ˈtsuːʃtɛndɪçkaɪt/
 - 품사: 명사
 - 뜻:
   1. 담당 범위
@@ -1290,7 +1290,7 @@
   - vol7-03 / 응용 대화 1
 - 상태: draft
 
-### zuständigkeiten | /ˈtsuːʃtɛndɪçkaɪtn̩/
+### Zuständigkeiten | /ˈtsuːʃtɛndɪçkaɪtn̩/
 - 품사: 명사
 - 뜻:
   1. 담당 업무
@@ -1321,7 +1321,7 @@
   - vol7-16 / 응용 대화 1
 - 상태: draft
 
-### zuverlässigkeit | /ˈtsuːfɛɐ̯ˌlɛsɪçkaɪt/
+### Zuverlässigkeit | /ˈtsuːfɛɐ̯ˌlɛsɪçkaɪt/
 - 품사: 명사
 - 뜻:
   1. 신뢰성
@@ -1359,7 +1359,7 @@
   - vol8-08 / 기본 대화 1
 - 상태: draft
 
-### zwanziger | /ˈtsvantsɪɡɐ/
+### Zwanziger | /ˈtsvantsɪɡɐ/
 - 품사: 명사
 - 뜻:
   1. 20유로권
@@ -1376,7 +1376,7 @@
   - vol6-09 / 응용 대화 1
 - 상태: draft
 
-### zweck | /tsvɛk/
+### Zweck | /tsvɛk/
 - 품사: 명사
 - 뜻:
   1. 목적
@@ -1466,7 +1466,7 @@
   - vol7-09 / 응용 대화 1
 - 상태: draft
 
-### zweischichtbetrieb | /ˈtsvaɪʃɪçtbəˌtʁiːp/
+### Zweischichtbetrieb | /ˈtsvaɪʃɪçtbəˌtʁiːp/
 - 품사: 명사
 - 뜻:
   1. 2교대 근무
@@ -1572,7 +1572,7 @@
   - vol7-20 / 응용 대화 1
 - 상태: draft
 
-### zwischenbericht | /ˈtsvɪʃn̩bəˌʁɪçt/
+### Zwischenbericht | /ˈtsvɪʃn̩bəˌʁɪçt/
 - 품사: 명사
 - 뜻:
   1. 중간보고서
@@ -1583,7 +1583,7 @@
   - vol7-17 / 응용 대화 1
 - 상태: draft
 
-### zwischenstand | /ˈtsvɪʃn̩ˌʃtant/
+### Zwischenstand | /ˈtsvɪʃn̩ˌʃtant/
 - 품사: 명사
 - 뜻:
   1. 중간 상황
@@ -1593,7 +1593,7 @@
   - vol7-15 / 기본 대화 1
 - 상태: draft
 
-### zwischenstände | /ˈtsvɪʃn̩ˌʃtɛndə/
+### Zwischenstände | /ˈtsvɪʃn̩ˌʃtɛndə/
 - 품사: 명사
 - 뜻:
   1. 중간 진행 상황

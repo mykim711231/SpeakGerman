@@ -2,7 +2,7 @@
 
 단어 수: 98
 
-### tabelle | /taˈbɛlə/
+### Tabelle | /taˈbɛlə/
 - 품사: 명사
 - 뜻:
   1. 표
@@ -12,7 +12,7 @@
   - vol8-03 / 응용 대화 1
 - 상태: draft
 
-### tablett | /taˈblɛt/
+### Tablett | /taˈblɛt/
 - 품사: 명사
 - 뜻:
   1. 쟁반, 바구니
@@ -20,7 +20,7 @@
   - vol2-02 / 응용 대화 1
 - 상태: draft
 
-### tabletten | /taˈblɛtn̩/
+### Tabletten | /taˈblɛtn̩/
 - 품사: 명사
 - 뜻:
   1. 정제, 알약
@@ -29,7 +29,7 @@
   - vol3-17 / 응용 대화 1
 - 상태: draft
 
-### tag | /taːk/
+### Tag | /taːk/
 - 품사: 명사
 - 뜻:
   1. 날, 하루
@@ -142,7 +142,7 @@
   - vol8-01 / 기본 대화 1
 - 상태: draft
 
-### tage | /ˈtaːɡə/
+### Tage | /ˈtaːɡə/
 - 품사: 명사
 - 뜻:
   1. 날들, 일수
@@ -159,7 +159,7 @@
   - vol6-12 / 응용 대화 1
 - 상태: draft
 
-### tagen | /ˈtaːɡn̩/
+### Tagen | /ˈtaːɡn̩/
 - 품사: 명사
 - 뜻:
   1. 날들
@@ -176,7 +176,7 @@
   - vol6-20 / 기본 대화 1
 - 상태: draft
 
-### tageskarte | /ˈtaːɡəsˌkaʁtə/
+### Tageskarte | /ˈtaːɡəsˌkaʁtə/
 - 품사: 명사
 - 뜻:
   1. 일일권
@@ -184,7 +184,7 @@
   - vol1-04 / 기본 대화 1
 - 상태: draft
 
-### tagesordnung | /ˈtaːɡəsˌɔʁdnʊŋ/
+### Tagesordnung | /ˈtaːɡəsˌɔʁdnʊŋ/
 - 품사: 명사
 - 뜻:
   1. 의제, 안건
@@ -193,7 +193,7 @@
   - vol7-18 / 기본 대화 1
 - 상태: draft
 
-### tagespreises | /ˈtaːɡəspʁaɪ̯zəs/
+### Tagespreises | /ˈtaːɡəspʁaɪ̯zəs/
 - 품사: 명사
 - 뜻:
   1. 일일 요금
@@ -237,7 +237,7 @@
   - vol3-15 / 묶음 단어 2
 - 상태: draft
 
-### tanzvorführung | /ˈtant͡sfoːɐ̯ˌfyːʁʊŋ/
+### Tanzvorführung | /ˈtant͡sfoːɐ̯ˌfyːʁʊŋ/
 - 품사: 명사
 - 뜻:
   1. 춤 공연
@@ -246,7 +246,7 @@
   - vol3-15 / 응용 대화 1
 - 상태: draft
 
-### tarek | /ˈtaːʁɛk/
+### Tarek | /ˈtaːʁɛk/
 - 품사: 고유명사
 - 뜻:
   1. 타레크(인명)
@@ -254,7 +254,7 @@
   - vol1-09 / 응용 대화 1
 - 상태: draft
 
-### tarif | /taˈʁiːf/
+### Tarif | /taˈʁiːf/
 - 품사: 명사
 - 뜻:
   1. 요금제
@@ -264,7 +264,7 @@
   - vol3-04 / 응용 대화 1
 - 상태: draft
 
-### tasche | /ˈtaʃə/
+### Tasche | /ˈtaʃə/
 - 품사: 명사
 - 뜻:
   1. 가방, 주머니
@@ -274,7 +274,7 @@
   - vol2-17 / 응용 대화 1
 - 상태: draft
 
-### taschen | /ˈtaʃn̩/
+### Taschen | /ˈtaʃn̩/
 - 품사: 명사
 - 뜻:
   1. 주머니들, 가방들
@@ -309,7 +309,7 @@
   - vol8-02 / 기본 대화 1
 - 상태: draft
 
-### taxameter | /taksaˈmeːtɐ/
+### Taxameter | /taksaˈmeːtɐ/
 - 품사: 명사
 - 뜻:
   1. 요금계기
@@ -317,7 +317,7 @@
   - vol2-10 / 기본 대화 1
 - 상태: draft
 
-### taxi | /ˈtaksi/
+### Taxi | /ˈtaksi/
 - 품사: 명사
 - 뜻:
   1. 택시
@@ -327,7 +327,7 @@
   - vol2-20 / 기본 대화 1
 - 상태: draft
 
-### taxis | /ˈtaksis/
+### Taxis | /ˈtaksis/
 - 품사: 명사
 - 뜻:
   1. 택시들
@@ -336,7 +336,7 @@
   - vol2-06 / 응용 대화 1
 - 상태: draft
 
-### taxistation | /ˈtaksistaˌt͡si̯oːn/
+### Taxistation | /ˈtaksistaˌt͡si̯oːn/
 - 품사: 명사
 - 뜻:
   1. 택시 승강장
@@ -344,7 +344,7 @@
   - vol1-03 / 응용 대화 1
 - 상태: draft
 
-### team | /tiːm/
+### Team | /tiːm/
 - 품사: 명사
 - 뜻:
   1. 팀
@@ -368,7 +368,7 @@
   - vol8-13 / 응용 대화 1
 - 상태: draft
 
-### teamleitung | /ˈtiːmˌlaɪ̯tʊŋ/
+### Teamleitung | /ˈtiːmˌlaɪ̯tʊŋ/
 - 품사: 명사
 - 뜻:
   1. 팀장, 팀 리더
@@ -376,7 +376,7 @@
   - vol4-14 / 응용 대화 1
 - 상태: draft
 
-### teams | /tiːms/
+### Teams | /tiːms/
 - 품사: 명사
 - 뜻:
   1. 팀들
@@ -386,7 +386,7 @@
   - vol8-15 / 응용 대화 1
 - 상태: draft
 
-### technik | /ˈtɛçnɪk/
+### Technik | /ˈtɛçnɪk/
 - 품사: 명사
 - 뜻:
   1. 기술
@@ -396,7 +396,7 @@
   - vol6-14 / 응용 대화 1
 - 상태: draft
 
-### techniker | /ˈtɛçnɪkɐ/
+### Techniker | /ˈtɛçnɪkɐ/
 - 품사: 명사
 - 뜻:
   1. 기술자
@@ -412,7 +412,7 @@
   - vol6-14 / 응용 대화 1
 - 상태: draft
 
-### teil | /taɪ̯l/
+### Teil | /taɪ̯l/
 - 품사: 명사
 - 뜻:
   1. 부분
@@ -426,7 +426,7 @@
   - vol7-02 / 응용 대화 1
 - 상태: draft
 
-### teile | /ˈtaɪ̯lə/
+### Teile | /ˈtaɪ̯lə/
 - 품사: 명사
 - 뜻:
   1. 부분들
@@ -454,7 +454,7 @@
   - vol8-11 / 기본 대화 1
 - 상태: draft
 
-### teillösung | /ˈtaɪ̯lˌløːzʊŋ/
+### Teillösung | /ˈtaɪ̯lˌløːzʊŋ/
 - 품사: 명사
 - 뜻:
   1. 부분적 해결책
@@ -472,7 +472,7 @@
   - vol8-09 / 묶음 단어 1
 - 상태: draft
 
-### teilnehmer | /ˈtaɪ̯lˌneːmɐ/
+### Teilnehmer | /ˈtaɪ̯lˌneːmɐ/
 - 품사: 명사
 - 뜻:
   1. 참가자
@@ -481,7 +481,7 @@
   - vol8-09 / 응용 대화 1
 - 상태: draft
 
-### teilnehmern | /ˈtaɪ̯lˌneːmɐn/
+### Teilnehmern | /ˈtaɪ̯lˌneːmɐn/
 - 품사: 명사
 - 뜻:
   1. 참가자들
@@ -499,7 +499,7 @@
   - vol8-11 / 응용 대화 1
 - 상태: draft
 
-### telefon | /teleˈfoːn/
+### Telefon | /teleˈfoːn/
 - 품사: 명사
 - 뜻:
   1. 전화
@@ -507,7 +507,7 @@
   - vol7-06 / 기본 대화 1
 - 상태: draft
 
-### telefonflatrate | /teleˈfoːnˌflatraːtə/
+### Telefonflatrate | /teleˈfoːnˌflatraːtə/
 - 품사: 명사
 - 뜻:
   1. 통화 정액 요금제
@@ -523,7 +523,7 @@
   - vol3-04 / 기본 대화 1
 - 상태: draft
 
-### tempo | /ˈtɛmpo/
+### Tempo | /ˈtɛmpo/
 - 품사: 명사
 - 뜻:
   1. 속도
@@ -532,7 +532,7 @@
   - vol8-16 / 기본 대화 1
 - 상태: draft
 
-### termin | /tɛʁˈmiːn/
+### Termin | /tɛʁˈmiːn/
 - 품사: 명사
 - 뜻:
   1. 예약, 일정
@@ -564,7 +564,7 @@
   - vol7-08 / 기본 대화 1
 - 상태: draft
 
-### terminal | /ˈtɛʁminl̩/
+### Terminal | /ˈtɛʁminl̩/
 - 품사: 명사
 - 뜻:
   1. 터미널
@@ -574,7 +574,7 @@
   - vol2-06 / 응용 대화 1
 - 상태: draft
 
-### termine | /tɛʁˈmiːnə/
+### Termine | /tɛʁˈmiːnə/
 - 품사: 명사
 - 뜻:
   1. 일정들, 예약들
@@ -596,7 +596,7 @@
   - vol5-07 / 묶음 단어 1
 - 상태: draft
 
-### test | /tɛst/
+### Test | /tɛst/
 - 품사: 명사
 - 뜻:
   1. 테스트, 시험
@@ -616,7 +616,7 @@
   - vol8-13 / 응용 대화 1
 - 상태: draft
 
-### testfenster | /ˈtɛstˌfɛnstɐ/
+### Testfenster | /ˈtɛstˌfɛnstɐ/
 - 품사: 명사
 - 뜻:
   1. 테스트 기간
@@ -624,7 +624,7 @@
   - vol6-03 / 응용 대화 1
 - 상태: draft
 
-### testlauf | /ˈtɛstˌlaʊ̯f/
+### Testlauf | /ˈtɛstˌlaʊ̯f/
 - 품사: 명사
 - 뜻:
   1. 시범 운영, 테스트 실행
@@ -633,7 +633,7 @@
   - vol8-07 / 응용 대화 1
 - 상태: draft
 
-### testphase | /ˈtɛstˌfaːzə/
+### Testphase | /ˈtɛstˌfaːzə/
 - 품사: 명사
 - 뜻:
   1. 시범 운영 기간
@@ -642,7 +642,7 @@
   - vol8-15 / 응용 대화 1
 - 상태: draft
 
-### tests | /tɛsts/
+### Tests | /tɛsts/
 - 품사: 명사
 - 뜻:
   1. 테스트들
@@ -668,7 +668,7 @@
   - vol6-02 / 기본 대화 1
 - 상태: draft
 
-### texte | /ˈtɛkstə/
+### Texte | /ˈtɛkstə/
 - 품사: 명사
 - 뜻:
   1. 글, 텍스트들
@@ -677,7 +677,7 @@
   - vol4-03 / 응용 대화 1
 - 상태: draft
 
-### thema | /ˈteːma/
+### Thema | /ˈteːma/
 - 품사: 명사
 - 뜻:
   1. 주제, 안건
@@ -685,7 +685,7 @@
   - vol7-17 / 응용 대화 1
 - 상태: draft
 
-### themen | /ˈteːmən/
+### Themen | /ˈteːmən/
 - 품사: 명사
 - 뜻:
   1. 주제들
@@ -695,7 +695,7 @@
   - vol7-08 / 응용 대화 1
 - 상태: draft
 
-### therapie | /teʁaˈpiː/
+### Therapie | /teʁaˈpiː/
 - 품사: 명사
 - 뜻:
   1. 치료
@@ -703,7 +703,7 @@
   - vol7-10 / 응용 대화 1
 - 상태: draft
 
-### these | /ˈteːzə/
+### These | /ˈteːzə/
 - 품사: 명사
 - 뜻:
   1. 주장, 논제
@@ -711,7 +711,7 @@
   - vol8-10 / 응용 대화 1
 - 상태: draft
 
-### ticket | /ˈtɪkət/
+### Ticket | /ˈtɪkət/
 - 품사: 명사
 - 뜻:
   1. 항공권, 티켓
@@ -719,7 +719,7 @@
   - vol2-04 / 기본 대화 1
 - 상태: draft
 
-### ticketsystem | /ˈtɪkətˌzʏsteːm/
+### Ticketsystem | /ˈtɪkətˌzʏsteːm/
 - 품사: 명사
 - 뜻:
   1. 티켓 시스템
@@ -735,7 +735,7 @@
   - vol7-13 / 기본 대화 1
 - 상태: draft
 
-### tipps | /tɪps/
+### Tipps | /tɪps/
 - 품사: 명사
 - 뜻:
   1. 조언, 팁
@@ -743,7 +743,7 @@
   - vol8-19 / 응용 대화 1
 - 상태: draft
 
-### tisch | /tɪʃ/
+### Tisch | /tɪʃ/
 - 품사: 명사
 - 뜻:
   1. 테이블, 식탁
@@ -754,7 +754,7 @@
   - vol7-17 / 응용 대화 1
 - 상태: draft
 
-### toaster | /ˈtoːstɐ/
+### Toaster | /ˈtoːstɐ/
 - 품사: 명사
 - 뜻:
   1. 토스터
@@ -762,7 +762,7 @@
   - vol1-17 / 응용 대화 1
 - 상태: draft
 
-### tobias | /toˈbiːas/
+### Tobias | /toˈbiːas/
 - 품사: 고유명사
 - 뜻:
   1. 토비아스(인명)
@@ -779,7 +779,7 @@
   - vol3-15 / 응용 대화 1
 - 상태: draft
 
-### ton | /toːn/
+### Ton | /toːn/
 - 품사: 명사
 - 뜻:
   1. 말투, 어조
@@ -787,7 +787,7 @@
   - vol7-18 / 응용 대화 1
 - 상태: draft
 
-### tonne | /ˈtɔnə/
+### Tonne | /ˈtɔnə/
 - 품사: 명사
 - 뜻:
   1. 통, 쓰레기통
@@ -795,7 +795,7 @@
   - vol3-07 / 기본 대화 1
 - 상태: draft
 
-### tool | /tuːl/
+### Tool | /tuːl/
 - 품사: 명사
 - 뜻:
   1. 도구
@@ -804,7 +804,7 @@
   - vol5-04 / 기본 대화 1
 - 상태: draft
 
-### tor | /toːɐ̯/
+### Tor | /toːɐ̯/
 - 품사: 명사
 - 뜻:
   1. 문(성문)
@@ -812,7 +812,7 @@
   - vol2-14 / 기본 대화 1
 - 상태: draft
 
-### tour | /tuːɐ̯/
+### Tour | /tuːɐ̯/
 - 품사: 명사
 - 뜻:
   1. 투어, 여행
@@ -821,7 +821,7 @@
   - vol2-16 / 응용 대화 1
 - 상태: draft
 
-### tourist | /tuˈʁɪst/
+### Tourist | /tuˈʁɪst/
 - 품사: 명사
 - 뜻:
   1. 관광객
@@ -872,7 +872,7 @@
   - vol3-14 / 주요 단어
 - 상태: draft
 
-### transaktion | /tʁanzakˈt͡si̯oːn/
+### Transaktion | /tʁanzakˈt͡si̯oːn/
 - 품사: 명사
 - 뜻:
   1. 거래
@@ -880,7 +880,7 @@
   - vol1-08 / 기본 대화 1
 - 상태: draft
 
-### transit | /tʁanˈziːt/
+### Transit | /tʁanˈziːt/
 - 품사: 명사
 - 뜻:
   1. 환승, 경유
@@ -888,7 +888,7 @@
   - vol2-03 / 기본 대화 1
 - 상태: draft
 
-### transitbereich | /tʁanˈziːtbəˌʁaɪ̯ç/
+### Transitbereich | /tʁanˈziːtbəˌʁaɪ̯ç/
 - 품사: 명사
 - 뜻:
   1. 환승 구역
@@ -912,7 +912,7 @@
   - vol6-17 / 응용 대화 1
 - 상태: draft
 
-### transport | /tʁansˈpɔʁt/
+### Transport | /tʁansˈpɔʁt/
 - 품사: 명사
 - 뜻:
   1. 운송
@@ -943,7 +943,7 @@
   - vol7-18 / 기본 대화 1
 - 상태: draft
 
-### treffpunkt | /ˈtʁɛfˌpʊŋkt/
+### Treffpunkt | /ˈtʁɛfˌpʊŋkt/
 - 품사: 명사
 - 뜻:
   1. 집결지, 만남의 장소
@@ -959,7 +959,7 @@
   - vol3-07 / 묶음 단어 2
 - 상태: draft
 
-### treppe | /ˈtʁɛpə/
+### Treppe | /ˈtʁɛpə/
 - 품사: 명사
 - 뜻:
   1. 계단
@@ -1026,7 +1026,7 @@
   - vol7-13 / 응용 대화 1
 - 상태: draft
 
-### tür | /tyːɐ̯/
+### Tür | /tyːɐ̯/
 - 품사: 명사
 - 뜻:
   1. 문
@@ -1051,7 +1051,7 @@
   - vol7-18 / 기본 대화 1
 - 상태: draft
 
-### tüte | /ˈtyːtə/
+### Tüte | /ˈtyːtə/
 - 품사: 명사
 - 뜻:
   1. 봉투, 봉지

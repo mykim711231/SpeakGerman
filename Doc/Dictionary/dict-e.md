@@ -2,7 +2,7 @@
 
 단어 수: 232
 
-### e | /eː/
+### E | /eː/
 - 품사: 명사
 - 뜻:
   1. 이메일(E-Mail)의 E
@@ -25,7 +25,7 @@
   - vol1-11 / 응용 대화 1
 - 상태: draft
 
-### ecke | /ˈɛkə/
+### Ecke | /ˈɛkə/
 - 품사: 명사
 - 뜻:
   1. 모퉁이, 코너
@@ -35,7 +35,7 @@
   - vol3-10 / 응용 대화 1
 - 상태: draft
 
-### eckpunkte | /ˈɛkˌpʊŋktə/
+### Eckpunkte | /ˈɛkˌpʊŋktə/
 - 품사: 명사
 - 뜻:
   1. 핵심 사항, 요점
@@ -44,7 +44,7 @@
   - vol6-16 / 기본 대화 1
 - 상태: draft
 
-### ecowash | /ˈiːkoʊwɔʃ/
+### Ecowash | /ˈiːkoʊwɔʃ/
 - 품사: 명사
 - 뜻:
   1. 에코워시(세탁기 모델명)
@@ -68,7 +68,7 @@
   - vol7-18 / 묶음 단어 1
 - 상태: draft
 
-### eier | /ˈaɪɐ/
+### Eier | /ˈaɪɐ/
 - 품사: 명사
 - 뜻:
   1. 달걀들
@@ -212,7 +212,7 @@
   - vol7-09 / 응용 대화 1
 - 상태: draft
 
-### einarbeitung | /ˈaɪnʔaʁbaɪtʊŋ/
+### Einarbeitung | /ˈaɪnʔaʁbaɪtʊŋ/
 - 품사: 명사
 - 뜻:
   1. 업무 적응, 숙달
@@ -262,7 +262,7 @@
   - vol7-15 / 묶음 단어 2
 - 상태: draft
 
-### eindruck | /ˈaɪndʁʊk/
+### Eindruck | /ˈaɪndʁʊk/
 - 품사: 명사
 - 뜻:
   1. 인상, 느낌
@@ -655,7 +655,7 @@
   - vol5-04 / 주요 단어
 - 상태: draft
 
-### einführung | /ˈaɪnfyːʁʊŋ/
+### Einführung | /ˈaɪnfyːʁʊŋ/
 - 품사: 명사
 - 뜻:
   1. 도입, 교육
@@ -663,7 +663,7 @@
   - vol5-04 / 응용 대화 1
 - 상태: draft
 
-### eingang | /ˈaɪnɡaŋ/
+### Eingang | /ˈaɪnɡaŋ/
 - 품사: 명사
 - 뜻:
   1. 입구
@@ -779,7 +779,7 @@
   - vol8-18 / 묶음 단어 2
 - 상태: draft
 
-### einheiten | /ˈaɪnhaɪtn̩/
+### Einheiten | /ˈaɪnhaɪtn̩/
 - 품사: 명사
 - 뜻:
   1. 개, 단위
@@ -827,7 +827,7 @@
   - vol7-16 / 기본 대화 1
 - 상태: draft
 
-### einkauf | /ˈaɪnkaʊf/
+### Einkauf | /ˈaɪnkaʊf/
 - 품사: 명사
 - 뜻:
   1. 구매, 쇼핑
@@ -837,7 +837,7 @@
   - vol6-14 / 응용 대화 1
 - 상태: draft
 
-### einkäufe | /ˈaɪnkɔʏfə/
+### Einkäufe | /ˈaɪnkɔʏfə/
 - 품사: 명사
 - 뜻:
   1. 장본 물건들
@@ -854,7 +854,7 @@
   - vol8-09 / 묶음 단어 2
 - 상태: draft
 
-### einladung | /ˈaɪnlaːdʊŋ/
+### Einladung | /ˈaɪnlaːdʊŋ/
 - 품사: 명사
 - 뜻:
   1. 초대장, 초대
@@ -867,7 +867,7 @@
   - vol5-19 / 기본 대화 1
 - 상태: draft
 
-### einlass | /ˈaɪnlas/
+### Einlass | /ˈaɪnlas/
 - 품사: 명사
 - 뜻:
   1. 입장
@@ -875,7 +875,7 @@
   - vol2-15 / 응용 대화 1
 - 상태: draft
 
-### einleitung | /ˈaɪnlaɪtʊŋ/
+### Einleitung | /ˈaɪnlaɪtʊŋ/
 - 품사: 명사
 - 뜻:
   1. 서론, 도입부
@@ -908,7 +908,7 @@
   - vol8-19 / 응용 대화 1
 - 상태: draft
 
-### einnahmen | /ˈaɪnnaːmən/
+### Einnahmen | /ˈaɪnnaːmən/
 - 품사: 명사
 - 뜻:
   1. 수익, 매출
@@ -998,7 +998,7 @@
   - vol7-07 / 응용 대화 1
 - 상태: draft
 
-### einschätzung | /ˈaɪnʃɛtsʊŋ/
+### Einschätzung | /ˈaɪnʃɛtsʊŋ/
 - 품사: 명사
 - 뜻:
   1. 평가, 판단
@@ -1050,7 +1050,7 @@
   - vol7-07 / 기본 대화 1
 - 상태: draft
 
-### einstieg | /ˈaɪnʃtiːk/
+### Einstieg | /ˈaɪnʃtiːk/
 - 품사: 명사
 - 뜻:
   1. 도입부, 시작
@@ -1093,7 +1093,7 @@
   - vol2-16 / 응용 대화 1
 - 상태: draft
 
-### eintritt | /ˈaɪntʁɪt/
+### Eintritt | /ˈaɪntʁɪt/
 - 품사: 명사
 - 뜻:
   1. 입장, 입장료
@@ -1101,7 +1101,7 @@
   - vol2-16 / 기본 대화 1
 - 상태: draft
 
-### eintrittskarten | /ˈaɪntʁɪtskaʁtn̩/
+### Eintrittskarten | /ˈaɪntʁɪtskaʁtn̩/
 - 품사: 명사
 - 뜻:
   1. 입장권
@@ -1179,7 +1179,7 @@
   - vol4-20 / 묶음 단어 2
 - 상태: draft
 
-### einwand | /ˈaɪnvant/
+### Einwand | /ˈaɪnvant/
 - 품사: 명사
 - 뜻:
   1. 이의, 반대
@@ -1190,7 +1190,7 @@
   - vol8-11 / 응용 대화 1
 - 상태: draft
 
-### einwände | /ˈaɪnvɛndə/
+### Einwände | /ˈaɪnvɛndə/
 - 품사: 명사
 - 뜻:
   1. 반론들, 이의들
@@ -1198,7 +1198,7 @@
   - vol8-05 / 기본 대화 1
 - 상태: draft
 
-### einweisung | /ˈaɪnvaɪzʊŋ/
+### Einweisung | /ˈaɪnvaɪzʊŋ/
 - 품사: 명사
 - 뜻:
   1. 안내, 교육
@@ -1224,7 +1224,7 @@
   - vol3-05 / 주요 단어
 - 상태: draft
 
-### einzelfahrkarte | /ˈaɪntsl̩faːɐ̯kaʁtə/
+### Einzelfahrkarte | /ˈaɪntsl̩faːɐ̯kaʁtə/
 - 품사: 명사
 - 뜻:
   1. 편도 승차권, 단일권
@@ -1233,7 +1233,7 @@
   - vol2-06 / 기본 대화 1
 - 상태: draft
 
-### einzelgespräch | /ˈaɪntsl̩ɡəʃpʁɛːç/
+### Einzelgespräch | /ˈaɪntsl̩ɡəʃpʁɛːç/
 - 품사: 명사
 - 뜻:
   1. 일대일 면담
@@ -1319,7 +1319,7 @@
   - vol8-14 / 주요 단어
 - 상태: draft
 
-### ende | /ˈɛndə/
+### Ende | /ˈɛndə/
 - 품사: 명사
 - 뜻:
   1. 끝, 말
@@ -1337,7 +1337,7 @@
   - vol8-20 / 기본 대화 1
 - 상태: draft
 
-### endfassung | /ˈɛntfasʊŋ/
+### Endfassung | /ˈɛntfasʊŋ/
 - 품사: 명사
 - 뜻:
   1. 최종본
@@ -1371,7 +1371,7 @@
   - vol5-19 / 기본 대화 1
 - 상태: draft
 
-### endziel | /ˈɛnttsiːl/
+### Endziel | /ˈɛnttsiːl/
 - 품사: 명사
 - 뜻:
   1. 최종 목적지
@@ -1387,7 +1387,7 @@
   - vol6-02 / 기본 대화 1
 - 상태: draft
 
-### engagement | /ɑ̃ɡaʒˈmɑ̃ː/
+### Engagement | /ɑ̃ɡaʒˈmɑ̃ː/
 - 품사: 명사
 - 뜻:
   1. 열의, 헌신
@@ -1411,7 +1411,7 @@
   - vol7-19 / 응용 대화 1
 - 상태: draft
 
-### englisch | /ˈɛŋlɪʃ/
+### Englisch | /ˈɛŋlɪʃ/
 - 품사: 명사
 - 뜻:
   1. 영어
@@ -1562,7 +1562,7 @@
   - vol8-15 / 응용 대화 1
 - 상태: draft
 
-### entscheidung | /ɛntˈʃaɪdʊŋ/
+### Entscheidung | /ɛntˈʃaɪdʊŋ/
 - 품사: 명사
 - 뜻:
   1. 결정
@@ -1572,7 +1572,7 @@
   - vol7-13 / 기본 대화 1
 - 상태: draft
 
-### entscheidungen | /ɛntˈʃaɪdʊŋən/
+### Entscheidungen | /ɛntˈʃaɪdʊŋən/
 - 품사: 명사
 - 뜻:
   1. 결정들
@@ -1604,7 +1604,7 @@
   - vol7-18 / 응용 대화 1
 - 상태: draft
 
-### entschuldigung | /ɛntˈʃʊldɪɡʊŋ/
+### Entschuldigung | /ɛntˈʃʊldɪɡʊŋ/
 - 품사: 명사
 - 뜻:
   1. 실례합니다, 죄송합니다
@@ -1657,7 +1657,7 @@
   - vol3-07 / 주요 단어
 - 상태: draft
 
-### entsorgungsamt | /ɛntˈzɔʁɡʊŋsʔamt/
+### Entsorgungsamt | /ɛntˈzɔʁɡʊŋsʔamt/
 - 품사: 명사
 - 뜻:
   1. 폐기물 처리과
@@ -1717,7 +1717,7 @@
   - vol7-06 / 묶음 단어 1
 - 상태: draft
 
-### entwickler | /ɛntˈvɪklɐ/
+### Entwickler | /ɛntˈvɪklɐ/
 - 품사: 명사
 - 뜻:
   1. 개발자
@@ -1726,7 +1726,7 @@
   - vol5-14 / 응용 대화 1
 - 상태: draft
 
-### entwicklung | /ɛntˈvɪklʊŋ/
+### Entwicklung | /ɛntˈvɪklʊŋ/
 - 품사: 명사
 - 뜻:
   1. 변화, 발전, 개발
@@ -1735,7 +1735,7 @@
   - vol8-03 / 응용 대화 1
 - 상태: draft
 
-### entwurf | /ɛntˈvʊʁf/
+### Entwurf | /ɛntˈvʊʁf/
 - 품사: 명사
 - 뜻:
   1. 초안
@@ -1757,7 +1757,7 @@
   - vol6-19 / 기본 대화 1
 - 상태: draft
 
-### entwurfs | /ɛntˈvʊʁfs/
+### Entwurfs | /ɛntˈvʊʁfs/
 - 품사: 명사
 - 뜻:
   1. 초안의
@@ -1781,7 +1781,7 @@
   - vol7-03 / 기본 대화 1
 - 상태: draft
 
-### erdgeschoss | /ˈeːɐ̯tɡəʃɔs/
+### Erdgeschoss | /ˈeːɐ̯tɡəʃɔs/
 - 품사: 명사
 - 뜻:
   1. 1층, 지상층
@@ -1806,7 +1806,7 @@
   - vol1-10 / 묶음 단어 2
 - 상태: draft
 
-### erfolg | /ɛɐ̯ˈfɔlk/
+### Erfolg | /ɛɐ̯ˈfɔlk/
 - 품사: 명사
 - 뜻:
   1. 성공, 행운
@@ -1871,7 +1871,7 @@
   - vol5-10 / 응용 대화 1
 - 상태: draft
 
-### ergebnis | /ɛɐ̯ˈɡeːpnɪs/
+### Ergebnis | /ɛɐ̯ˈɡeːpnɪs/
 - 품사: 명사
 - 뜻:
   1. 결과
@@ -1888,7 +1888,7 @@
   - vol8-16 / 기본 대화 1
 - 상태: draft
 
-### ergebnisprotokoll | /ɛɐ̯ˈɡeːpnɪspʁotokɔl/
+### Ergebnisprotokoll | /ɛɐ̯ˈɡeːpnɪspʁotokɔl/
 - 품사: 명사
 - 뜻:
   1. 결과 기록, 회의록
@@ -1896,7 +1896,7 @@
   - vol6-20 / 응용 대화 1
 - 상태: draft
 
-### ergebnisse | /ɛɐ̯ˈɡeːpnɪsə/
+### Ergebnisse | /ɛɐ̯ˈɡeːpnɪsə/
 - 품사: 명사
 - 뜻:
   1. 결과들, 성과
@@ -1943,7 +1943,7 @@
   - vol7-19 / 묶음 단어 1
 - 상태: draft
 
-### erhebung | /ɛɐ̯ˈheːbʊŋ/
+### Erhebung | /ɛɐ̯ˈheːbʊŋ/
 - 품사: 명사
 - 뜻:
   1. 조사
@@ -1984,7 +1984,7 @@
   - vol7-12 / 묶음 단어 1
 - 상태: draft
 
-### erkältung | /ɛɐ̯ˈkɛltʊŋ/
+### Erkältung | /ɛɐ̯ˈkɛltʊŋ/
 - 품사: 명사
 - 뜻:
   1. 감기
@@ -2084,7 +2084,7 @@
   - vol7-18 / 기본 대화 1
 - 상태: draft
 
-### erleichterung | /ɛɐ̯ˈlaɪçtəʁʊŋ/
+### Erleichterung | /ɛɐ̯ˈlaɪçtəʁʊŋ/
 - 품사: 명사
 - 뜻:
   1. 안도
@@ -2092,7 +2092,7 @@
   - vol7-02 / 응용 대화 1
 - 상태: draft
 
-### erlösverteilung | /ɛɐ̯ˈløːsfɛɐ̯taɪlʊŋ/
+### Erlösverteilung | /ɛɐ̯ˈløːsfɛɐ̯taɪlʊŋ/
 - 품사: 명사
 - 뜻:
   1. 수익 배분
@@ -2218,7 +2218,7 @@
   - vol8-08 / 기본 대화 1
 - 상태: draft
 
-### ersatz | /ɛɐ̯ˈzats/
+### Ersatz | /ɛɐ̯ˈzats/
 - 품사: 명사
 - 뜻:
   1. 교체품, 대체
@@ -2226,7 +2226,7 @@
   - vol6-06 / 응용 대화 1
 - 상태: draft
 
-### ersatzlieferung | /ɛɐ̯ˈzatsliːfəʁʊŋ/
+### Ersatzlieferung | /ɛɐ̯ˈzatsliːfəʁʊŋ/
 - 품사: 명사
 - 뜻:
   1. 대체 납품
@@ -2234,7 +2234,7 @@
   - vol6-06 / 기본 대화 1
 - 상태: draft
 
-### ersatzteile | /ɛɐ̯ˈzatstaɪlə/
+### Ersatzteile | /ɛɐ̯ˈzatstaɪlə/
 - 품사: 명사
 - 뜻:
   1. 교체 부품
@@ -2370,7 +2370,7 @@
   - vol8-07 / 기본 대화 1
 - 상태: draft
 
-### erwartung | /ɛɐ̯ˈvaʁtʊŋ/
+### Erwartung | /ɛɐ̯ˈvaʁtʊŋ/
 - 품사: 명사
 - 뜻:
   1. 기대
@@ -2379,7 +2379,7 @@
   - vol7-07 / 응용 대화 1
 - 상태: draft
 
-### erwartungen | /ɛɐ̯ˈvaʁtʊŋən/
+### Erwartungen | /ɛɐ̯ˈvaʁtʊŋən/
 - 품사: 명사
 - 뜻:
   1. 기대들
@@ -2585,7 +2585,7 @@
   - vol7-03 / 묶음 단어 1
 - 상태: draft
 
-### essen | /ˈɛsn̩/
+### Essen | /ˈɛsn̩/
 - 품사: 명사
 - 뜻:
   1. 식사, 음식
@@ -2597,7 +2597,7 @@
   - vol7-05 / 기본 대화 1
 - 상태: draft
 
-### essensgutschein | /ˈɛsn̩sɡuːtʃaɪn/
+### Essensgutschein | /ˈɛsn̩sɡuːtʃaɪn/
 - 품사: 명사
 - 뜻:
   1. 식사 바우처, 식권
@@ -2605,7 +2605,7 @@
   - vol2-18 / 기본 대화 1
 - 상태: draft
 
-### essensstände | /ˈɛsn̩sʃtɛndə/
+### Essensstände | /ˈɛsn̩sʃtɛndə/
 - 품사: 명사
 - 뜻:
   1. 음식 부스
@@ -2613,7 +2613,7 @@
   - vol3-15 / 기본 대화 1
 - 상태: draft
 
-### etat | /eˈtaː/
+### Etat | /eˈtaː/
 - 품사: 명사
 - 뜻:
   1. 예산
@@ -2720,7 +2720,7 @@
   - vol1-09 / 응용 대화 1
 - 상태: draft
 
-### euro | /ˈɔʏʁo/
+### Euro | /ˈɔʏʁo/
 - 품사: 명사
 - 뜻:
   1. 유로
@@ -2758,7 +2758,7 @@
   - vol6-20 / 기본 대화 1
 - 상태: draft
 
-### exemplare | /ɛksɛmˈplaːʁə/
+### Exemplare | /ɛksɛmˈplaːʁə/
 - 품사: 명사
 - 뜻:
   1. 부, 사본
@@ -2782,7 +2782,7 @@
   - vol7-17 / 기본 대화 1
 - 상태: draft
 
-### exklusivität | /ɛkskluziviˈtɛːt/
+### Exklusivität | /ɛkskluziviˈtɛːt/
 - 품사: 명사
 - 뜻:
   1. 독점성, 독점권
@@ -2791,7 +2791,7 @@
   - vol7-17 / 기본 대화 1
 - 상태: draft
 
-### exklusivvertrag | /ɛkskluˈziːffɛɐ̯tʁaːk/
+### Exklusivvertrag | /ɛkskluˈziːffɛɐ̯tʁaːk/
 - 품사: 명사
 - 뜻:
   1. 독점 계약
@@ -2799,7 +2799,7 @@
   - vol6-10 / 응용 대화 1
 - 상태: draft
 
-### expressversand | /ɛksˈpʁɛsfɛɐ̯zant/
+### Expressversand | /ɛksˈpʁɛsfɛɐ̯zant/
 - 품사: 명사
 - 뜻:
   1. 익스프레스 배송

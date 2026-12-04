@@ -165,7 +165,7 @@
   - vol8-18 / 기본 대화 1
 - 상태: draft
 
-### jacke | /ˈjakə/
+### Jacke | /ˈjakə/
 - 품사: 명사
 - 뜻:
   1. 재킷
@@ -175,7 +175,7 @@
   - vol1-11 / 기본 대화 1
 - 상태: draft
 
-### jahr | /jaːɐ̯/
+### Jahr | /jaːɐ̯/
 - 품사: 명사
 - 뜻:
   1. 해, 년
@@ -196,7 +196,7 @@
   - vol8-10 / 응용 대화 1
 - 상태: draft
 
-### jahre | /ˈjaːʁə/
+### Jahre | /ˈjaːʁə/
 - 품사: 명사
 - 뜻:
   1. 년들, 해(복수)
@@ -212,7 +212,7 @@
   - vol6-15 / 응용 대화 1
 - 상태: draft
 
-### jahren | /ˈjaːʁən/
+### Jahren | /ˈjaːʁən/
 - 품사: 명사
 - 뜻:
   1. 년(복수 여격)
@@ -228,7 +228,7 @@
   - vol7-19 / 기본 대화 1
 - 상태: draft
 
-### jahres | /ˈjaːʁəs/
+### Jahres | /ˈjaːʁəs/
 - 품사: 명사
 - 뜻:
   1. 해의(속격)
@@ -236,7 +236,7 @@
   - vol4-18 / 기본 대화 1
 - 상태: draft
 
-### jahresbeginn | /ˈjaːʁəsbəˌɡɪn/
+### Jahresbeginn | /ˈjaːʁəsbəˌɡɪn/
 - 품사: 명사
 - 뜻:
   1. 연초
@@ -244,7 +244,7 @@
   - vol8-03 / 응용 대화 1
 - 상태: draft
 
-### jahresgehalt | /ˈjaːʁəsɡəˌhalt/
+### Jahresgehalt | /ˈjaːʁəsɡəˌhalt/
 - 품사: 명사
 - 뜻:
   1. 연봉
@@ -252,7 +252,7 @@
   - vol4-13 / 응용 대화 1
 - 상태: draft
 
-### jahresvertrag | /ˈjaːʁəsfɛɐ̯ˌtʁaːk/
+### Jahresvertrag | /ˈjaːʁəsfɛɐ̯ˌtʁaːk/
 - 품사: 명사
 - 뜻:
   1. 연간 계약
@@ -416,7 +416,7 @@
   - vol1-10 / 기본 대화 1
 - 상태: draft
 
-### jonas | /ˈjoːnas/
+### Jonas | /ˈjoːnas/
 - 품사: 고유명사
 - 뜻:
   1. 요나스(이름)
@@ -434,7 +434,7 @@
   - vol6-16 / 기본 대화 1
 - 상태: draft
 
-### juni | /ˈjuːni/
+### Juni | /ˈjuːni/
 - 품사: 명사
 - 뜻:
   1. 6월

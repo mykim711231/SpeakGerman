@@ -2,7 +2,7 @@
 
 단어 수: 109
 
-### i | /iː/
+### I | /iː/
 - 품사: 명사
 - 뜻:
   1. 알파벳 I(아이)
@@ -654,7 +654,7 @@
   - vol3-14 / 응용 대화 1
 - 상태: draft
 
-### idee | /iˈdeː/
+### Idee | /iˈdeː/
 - 품사: 명사
 - 뜻:
   1. 생각, 아이디어
@@ -678,7 +678,7 @@
   - vol8-20 / 기본 대화 1
 - 상태: draft
 
-### ideen | /iˈdeːən/
+### Ideen | /iˈdeːən/
 - 품사: 명사
 - 뜻:
   1. 생각들, 아이디어들
@@ -1024,7 +1024,7 @@
   - vol2-04 / 기본 대화 1
 - 상태: draft
 
-### ii | /t͡svaɪ̯/
+### Ii | /t͡svaɪ̯/
 - 품사: 명사
 - 뜻:
   1. 로마숫자 II(2)
@@ -1270,7 +1270,7 @@
   - vol3-01 / 묶음 단어 2
 - 상태: draft
 
-### information | /ɪnfɔʁmaˈt͡si̯oːn/
+### Information | /ɪnfɔʁmaˈt͡si̯oːn/
 - 품사: 명사
 - 뜻:
   1. 정보
@@ -1280,7 +1280,7 @@
   - vol7-13 / 기본 대화 1
 - 상태: draft
 
-### informationen | /ɪnfɔʁmaˈt͡si̯oːnən/
+### Informationen | /ɪnfɔʁmaˈt͡si̯oːnən/
 - 품사: 명사
 - 뜻:
   1. 정보들
@@ -1288,7 +1288,7 @@
   - vol5-11 / 기본 대화 1
 - 상태: draft
 
-### informationskanäle | /ɪnfɔʁmaˈt͡si̯oːnskanɛːlə/
+### Informationskanäle | /ɪnfɔʁmaˈt͡si̯oːnskanɛːlə/
 - 품사: 명사
 - 뜻:
   1. 정보 채널들
@@ -1317,7 +1317,7 @@
   - vol8-06 / 응용 대화 1
 - 상태: draft
 
-### inhalte | /ˈɪnhaltə/
+### Inhalte | /ˈɪnhaltə/
 - 품사: 명사
 - 뜻:
   1. 내용들, 콘텐츠
@@ -1354,7 +1354,7 @@
   - vol4-05 / 기본 대화 1
 - 상태: draft
 
-### innenstadt | /ˈɪnənʃtat/
+### Innenstadt | /ˈɪnənʃtat/
 - 품사: 명사
 - 뜻:
   1. 시내, 도심
@@ -1393,7 +1393,7 @@
   - vol7-14 / 응용 대화 1
 - 상태: draft
 
-### insalata | /insaˈlaːta/
+### Insalata | /insaˈlaːta/
 - 품사: 명사
 - 뜻:
   1. 샐러드(이탈리아어)
@@ -1421,7 +1421,7 @@
   - vol7-01 / 묶음 단어 2
 - 상태: draft
 
-### installation | /ɪnstalaˈt͡si̯oːn/
+### Installation | /ɪnstalaˈt͡si̯oːn/
 - 품사: 명사
 - 뜻:
   1. 설치
@@ -1429,7 +1429,7 @@
   - vol3-03 / 응용 대화 1
 - 상태: draft
 
-### integration | /ɪnteɡʁaˈt͡si̯oːn/
+### Integration | /ɪnteɡʁaˈt͡si̯oːn/
 - 품사: 명사
 - 뜻:
   1. 통합
@@ -1453,7 +1453,7 @@
   - vol6-14 / 기본 대화 1
 - 상태: draft
 
-### interesse | /ɪntəˈʁɛsə/
+### Interesse | /ɪntəˈʁɛsə/
 - 품사: 명사
 - 뜻:
   1. 관심
@@ -1529,7 +1529,7 @@
   - vol5-13 / 응용 대화 1
 - 상태: draft
 
-### internetanschluss | /ˈɪntɐnɛtˌanʃlʊs/
+### Internetanschluss | /ˈɪntɐnɛtˌanʃlʊs/
 - 품사: 명사
 - 뜻:
   1. 인터넷 연결
@@ -1537,7 +1537,7 @@
   - vol3-03 / 기본 대화 1
 - 상태: draft
 
-### intranet | /ˈɪntʁanɛt/
+### Intranet | /ˈɪntʁanɛt/
 - 품사: 명사
 - 뜻:
   1. 인트라넷
@@ -1545,7 +1545,7 @@
   - vol4-14 / 기본 대화 1
 - 상태: draft
 
-### investoren | /ɪnvɛsˈtoːʁən/
+### Investoren | /ɪnvɛsˈtoːʁən/
 - 품사: 명사
 - 뜻:
   1. 투자자들
@@ -1814,7 +1814,7 @@
   - vol2-07 / 묶음 단어 2
 - 상태: draft
 
-### it | /iːˈteː/
+### It | /iːˈteː/
 - 품사: 명사
 - 뜻:
   1. IT, 정보기술
@@ -1823,7 +1823,7 @@
   - vol5-07 / 기본 대화 1
 - 상태: draft
 
-### italiener | /itaˈli̯eːnɐ/
+### Italiener | /itaˈli̯eːnɐ/
 - 품사: 명사
 - 뜻:
   1. 이탈리아인, 이탈리아 식당

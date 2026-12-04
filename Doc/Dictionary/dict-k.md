@@ -2,7 +2,7 @@
 
 단어 수: 216
 
-### k | /kaː/
+### K | /kaː/
 - 품사: 명사
 - 뜻:
   1. 알파벳 K
@@ -11,7 +11,7 @@
   - vol2-01 / 기본 대화 1
 - 상태: draft
 
-### kaffee | /ˈkafe/
+### Kaffee | /ˈkafe/
 - 품사: 명사
 - 뜻:
   1. 커피
@@ -19,7 +19,7 @@
   - vol1-01 / 응용 대화 1
 - 상태: draft
 
-### kaffeefleck | /ˈkafeːflɛk/
+### Kaffeefleck | /ˈkafeːflɛk/
 - 품사: 명사
 - 뜻:
   1. 커피 얼룩
@@ -28,7 +28,7 @@
   - vol3-12 / 응용 대화 1
 - 상태: draft
 
-### kalender | /kaˈlɛndɐ/
+### Kalender | /kaˈlɛndɐ/
 - 품사: 명사
 - 뜻:
   1. 달력, 캘린더
@@ -70,7 +70,7 @@
   - vol4-19 / 응용 대화 1
 - 상태: draft
 
-### kampagne | /kamˈpaːnjə/
+### Kampagne | /kamˈpaːnjə/
 - 품사: 명사
 - 뜻:
   1. 캠페인
@@ -81,7 +81,7 @@
   - vol8-03 / 기본 대화 1
 - 상태: draft
 
-### kampagnenbericht | /kamˈpaːnjənbəʁɪçt/
+### Kampagnenbericht | /kamˈpaːnjənbəʁɪçt/
 - 품사: 명사
 - 뜻:
   1. 캠페인 보고서
@@ -89,7 +89,7 @@
   - vol4-08 / 기본 대화 1
 - 상태: draft
 
-### kanal | /kaˈnaːl/
+### Kanal | /kaˈnaːl/
 - 품사: 명사
 - 뜻:
   1. 채널, 수로
@@ -97,7 +97,7 @@
   - vol5-11 / 응용 대화 1
 - 상태: draft
 
-### kanäle | /kaˈnɛːlə/
+### Kanäle | /kaˈnɛːlə/
 - 품사: 명사
 - 뜻:
   1. 채널들
@@ -212,7 +212,7 @@
   - vol4-04 / 묶음 단어 2
 - 상태: draft
 
-### kantstraße | /ˈkantʃtʁaːsə/
+### Kantstraße | /ˈkantʃtʁaːsə/
 - 품사: 고유명사
 - 뜻:
   1. 칸트거리
@@ -220,7 +220,7 @@
   - vol2-10 / 응용 대화 1
 - 상태: draft
 
-### kapitel | /kaˈpɪtl̩/
+### Kapitel | /kaˈpɪtl̩/
 - 품사: 명사
 - 뜻:
   1. 장, 챕터
@@ -236,7 +236,7 @@
   - vol3-02 / 응용 대화 1
 - 상태: draft
 
-### karte | /ˈkaʁtə/
+### Karte | /ˈkaʁtə/
 - 품사: 명사
 - 뜻:
   1. 카드, 표
@@ -256,7 +256,7 @@
   - vol3-17 / 기본 대화 1
 - 상태: draft
 
-### karten | /ˈkaʁtn̩/
+### Karten | /ˈkaʁtn̩/
 - 품사: 명사
 - 뜻:
   1. 카드들, 표들
@@ -264,7 +264,7 @@
   - vol1-13 / 기본 대화 1
 - 상태: draft
 
-### kartons | /kaʁˈtɔ̃ːs/
+### Kartons | /kaʁˈtɔ̃ːs/
 - 품사: 명사
 - 뜻:
   1. 상자들
@@ -272,7 +272,7 @@
   - vol3-20 / 기본 대화 1
 - 상태: draft
 
-### kasse | /ˈkasə/
+### Kasse | /ˈkasə/
 - 품사: 명사
 - 뜻:
   1. 계산대
@@ -281,7 +281,7 @@
   - vol3-11 / 기본 대화 1
 - 상태: draft
 
-### kassenbon | /ˈkasənbɔ̃ː/
+### Kassenbon | /ˈkasənbɔ̃ː/
 - 품사: 명사
 - 뜻:
   1. 영수증
@@ -290,7 +290,7 @@
   - vol1-17 / 응용 대화 1
 - 상태: draft
 
-### kassenzettel | /ˈkasəntsɛtl̩/
+### Kassenzettel | /ˈkasəntsɛtl̩/
 - 품사: 명사
 - 뜻:
   1. 영수증
@@ -298,7 +298,7 @@
   - vol3-11 / 응용 대화 1
 - 상태: draft
 
-### kasten | /ˈkastn̩/
+### Kasten | /ˈkastn̩/
 - 품사: 명사
 - 뜻:
   1. 상자, 함
@@ -306,7 +306,7 @@
   - vol2-13 / 응용 대화 1
 - 상태: draft
 
-### katalog | /kataˈloːk/
+### Katalog | /kataˈloːk/
 - 품사: 명사
 - 뜻:
   1. 카탈로그
@@ -328,7 +328,7 @@
   - vol3-03 / 응용 대화 1
 - 상태: draft
 
-### kaufpreis | /ˈkaʊfpʁaɪ̯s/
+### Kaufpreis | /ˈkaʊfpʁaɪ̯s/
 - 품사: 명사
 - 뜻:
   1. 구매 가격
@@ -347,7 +347,7 @@
   - vol7-06 / 응용 대화 1
 - 상태: draft
 
-### kaution | /kaʊˈt͡si̯oːn/
+### Kaution | /kaʊˈt͡si̯oːn/
 - 품사: 명사
 - 뜻:
   1. 보증금
@@ -355,7 +355,7 @@
   - vol3-01 / 기본 대화 1
 - 상태: draft
 
-### kaya | /ˈkaːja/
+### Kaya | /ˈkaːja/
 - 품사: 고유명사
 - 뜻:
   1. 카야
@@ -416,7 +416,7 @@
   - vol7-17 / 응용 대화 1
 - 상태: draft
 
-### keller | /ˈkɛlɐ/
+### Keller | /ˈkɛlɐ/
 - 품사: 명사
 - 뜻:
   1. 지하실
@@ -473,7 +473,7 @@
   - vol3-10 / 응용 대화 1
 - 상태: draft
 
-### kennzahlen | /ˈkɛnt͡saːlən/
+### Kennzahlen | /ˈkɛnt͡saːlən/
 - 품사: 명사
 - 뜻:
   1. 핵심 지표, 주요 수치
@@ -483,7 +483,7 @@
   - vol6-16 / 응용 대화 1
 - 상태: draft
 
-### kern | /kɛʁn/
+### Kern | /kɛʁn/
 - 품사: 명사
 - 뜻:
   1. 핵심, 중심
@@ -492,7 +492,7 @@
   - vol8-16 / 응용 대화 1
 - 상태: draft
 
-### kernaussage | /ˈkɛʁnʔaʊ̯szaːɡə/
+### Kernaussage | /ˈkɛʁnʔaʊ̯szaːɡə/
 - 품사: 명사
 - 뜻:
   1. 핵심 메시지, 요지
@@ -501,7 +501,7 @@
   - vol8-16 / 응용 대화 1
 - 상태: draft
 
-### kernprodukte | /ˈkɛʁnpʁodʊktə/
+### Kernprodukte | /ˈkɛʁnpʁodʊktə/
 - 품사: 명사
 - 뜻:
   1. 핵심 제품
@@ -509,7 +509,7 @@
   - vol6-10 / 응용 대화 1
 - 상태: draft
 
-### kernprojekt | /ˈkɛʁnpʁojɛkt/
+### Kernprojekt | /ˈkɛʁnpʁojɛkt/
 - 품사: 명사
 - 뜻:
   1. 핵심 프로젝트
@@ -517,7 +517,7 @@
   - vol5-06 / 응용 대화 1
 - 상태: draft
 
-### kernpunkt | /ˈkɛʁnpʊŋkt/
+### Kernpunkt | /ˈkɛʁnpʊŋkt/
 - 품사: 명사
 - 뜻:
   1. 핵심 사항
@@ -525,7 +525,7 @@
   - vol8-04 / 기본 대화 1
 - 상태: draft
 
-### kernunterschied | /ˈkɛʁnʔʊntɐʃiːt/
+### Kernunterschied | /ˈkɛʁnʔʊntɐʃiːt/
 - 품사: 명사
 - 뜻:
   1. 핵심 차이
@@ -533,7 +533,7 @@
   - vol8-13 / 응용 대화 1
 - 상태: draft
 
-### kernzahl | /ˈkɛʁnt͡saːl/
+### Kernzahl | /ˈkɛʁnt͡saːl/
 - 품사: 명사
 - 뜻:
   1. 핵심 수치
@@ -541,7 +541,7 @@
   - vol8-03 / 응용 대화 1
 - 상태: draft
 
-### kick | /kɪk/
+### Kick | /kɪk/
 - 품사: 명사
 - 뜻:
   1. 킥오프, 착수 회의
@@ -549,7 +549,7 @@
   - vol5-20 / 응용 대화 1
 - 상태: draft
 
-### kilo | /ˈkiːlo/
+### Kilo | /ˈkiːlo/
 - 품사: 명사
 - 뜻:
   1. 킬로그램
@@ -557,7 +557,7 @@
   - vol2-01 / 응용 대화 1
 - 상태: draft
 
-### kilometer | /kiloˈmeːtɐ/
+### Kilometer | /kiloˈmeːtɐ/
 - 품사: 명사
 - 뜻:
   1. 킬로미터
@@ -565,7 +565,7 @@
   - vol2-13 / 응용 대화 1
 - 상태: draft
 
-### kilometerzahl | /kiloˈmeːtɐt͡saːl/
+### Kilometerzahl | /kiloˈmeːtɐt͡saːl/
 - 품사: 명사
 - 뜻:
   1. 주행거리
@@ -573,7 +573,7 @@
   - vol2-13 / 응용 대화 1
 - 상태: draft
 
-### kim | /kɪm/
+### Kim | /kɪm/
 - 품사: 고유명사
 - 뜻:
   1. 김
@@ -593,7 +593,7 @@
   - vol7-08 / 기본 대화 1
 - 상태: draft
 
-### kind | /kɪnt/
+### Kind | /kɪnt/
 - 품사: 명사
 - 뜻:
   1. 아이, 어린이
@@ -601,7 +601,7 @@
   - vol1-02 / 응용 대화 1
 - 상태: draft
 
-### kinder | /ˈkɪndɐ/
+### Kinder | /ˈkɪndɐ/
 - 품사: 명사
 - 뜻:
   1. 아이들
@@ -609,7 +609,7 @@
   - vol3-15 / 기본 대화 1
 - 상태: draft
 
-### kiste | /ˈkɪstə/
+### Kiste | /ˈkɪstə/
 - 품사: 명사
 - 뜻:
   1. 상자
@@ -617,7 +617,7 @@
   - vol3-02 / 응용 대화 1
 - 상태: draft
 
-### kisten | /ˈkɪstn̩/
+### Kisten | /ˈkɪstn̩/
 - 품사: 명사
 - 뜻:
   1. 상자들
@@ -748,7 +748,7 @@
   - vol8-04 / 기본 대화 1
 - 상태: draft
 
-### klarheit | /ˈklaːɐ̯haɪ̯t/
+### Klarheit | /ˈklaːɐ̯haɪ̯t/
 - 품사: 명사
 - 뜻:
   1. 명확성
@@ -768,7 +768,7 @@
   - vol8-13 / 묶음 단어 2
 - 상태: draft
 
-### klarstellung | /ˈklaːɐ̯ʃtɛlʊŋ/
+### Klarstellung | /ˈklaːɐ̯ʃtɛlʊŋ/
 - 품사: 명사
 - 뜻:
   1. 명확히 함, 해명
@@ -776,7 +776,7 @@
   - vol7-02 / 기본 대화 1
 - 상태: draft
 
-### klärung | /ˈklɛːʁʊŋ/
+### Klärung | /ˈklɛːʁʊŋ/
 - 품사: 명사
 - 뜻:
   1. 명확화, 해명
@@ -784,7 +784,7 @@
   - vol7-02 / 응용 대화 1
 - 상태: draft
 
-### klasse | /ˈklasə/
+### Klasse | /ˈklasə/
 - 품사: 명사
 - 뜻:
   1. 등급, 클래스
@@ -800,7 +800,7 @@
   - vol3-15 / 묶음 단어 2
 - 상태: draft
 
-### klausel | /ˈklaʊ̯zl̩/
+### Klausel | /ˈklaʊ̯zl̩/
 - 품사: 명사
 - 뜻:
   1. 조항
@@ -810,7 +810,7 @@
   - vol6-19 / 응용 대화 1
 - 상태: draft
 
-### klavier | /klaˈviːɐ̯/
+### Klavier | /klaˈviːɐ̯/
 - 품사: 명사
 - 뜻:
   1. 피아노
@@ -855,7 +855,7 @@
   - vol7-01 / 응용 대화 1
 - 상태: draft
 
-### kleinwagen | /ˈklaɪnvaːɡn̩/
+### Kleinwagen | /ˈklaɪnvaːɡn̩/
 - 품사: 명사
 - 뜻:
   1. 소형차
@@ -863,7 +863,7 @@
   - vol2-13 / 기본 대화 1
 - 상태: draft
 
-### klempner | /ˈklɛmpnɐ/
+### Klempner | /ˈklɛmpnɐ/
 - 품사: 명사
 - 뜻:
   1. 배관공
@@ -871,7 +871,7 @@
   - vol3-08 / 응용 대화 1
 - 상태: draft
 
-### klicks | /klɪks/
+### Klicks | /klɪks/
 - 품사: 명사
 - 뜻:
   1. 클릭 수
@@ -879,7 +879,7 @@
   - vol6-16 / 응용 대화 1
 - 상태: draft
 
-### klingel | /ˈklɪŋl̩/
+### Klingel | /ˈklɪŋl̩/
 - 품사: 명사
 - 뜻:
   1. 초인종, 벨
@@ -959,7 +959,7 @@
   - vol1-10 / 기본 대화 1
 - 상태: draft
 
-### koffer | /ˈkɔfɐ/
+### Koffer | /ˈkɔfɐ/
 - 품사: 명사
 - 뜻:
   1. 여행 가방, 캐리어
@@ -972,7 +972,7 @@
   - vol2-20 / 응용 대화 1
 - 상태: draft
 
-### kollegen | /kɔˈleːɡn̩/
+### Kollegen | /kɔˈleːɡn̩/
 - 품사: 명사
 - 뜻:
   1. 동료들
@@ -982,7 +982,7 @@
   - vol5-16 / 기본 대화 1
 - 상태: draft
 
-### kollegin | /kɔˈleːɡɪn/
+### Kollegin | /kɔˈleːɡɪn/
 - 품사: 명사
 - 뜻:
   1. 여성 동료
@@ -1078,7 +1078,7 @@
   - vol7-11 / 응용 대화 1
 - 상태: draft
 
-### kommentar | /kɔmɛnˈtaːɐ̯/
+### Kommentar | /kɔmɛnˈtaːɐ̯/
 - 품사: 명사
 - 뜻:
   1. 논평, 주석
@@ -1086,7 +1086,7 @@
   - vol4-10 / 응용 대화 1
 - 상태: draft
 
-### kommentaren | /kɔmɛnˈtaːʁən/
+### Kommentaren | /kɔmɛnˈtaːʁən/
 - 품사: 명사
 - 뜻:
   1. 주석들
@@ -1134,7 +1134,7 @@
   - vol4-05 / 묶음 단어 2
 - 상태: draft
 
-### kommunikation | /kɔmunikaˈt͡si̯oːn/
+### Kommunikation | /kɔmunikaˈt͡si̯oːn/
 - 품사: 명사
 - 뜻:
   1. 소통, 의사소통
@@ -1168,7 +1168,7 @@
   - vol6-01 / 응용 대화 1
 - 상태: draft
 
-### komponenten | /kɔmpoˈnɛntn̩/
+### Komponenten | /kɔmpoˈnɛntn̩/
 - 품사: 명사
 - 뜻:
   1. 부품들, 구성 요소들
@@ -1176,7 +1176,7 @@
   - vol6-09 / 기본 대화 1
 - 상태: draft
 
-### kompromiss | /kɔmpʁoˈmɪs/
+### Kompromiss | /kɔmpʁoˈmɪs/
 - 품사: 명사
 - 뜻:
   1. 타협
@@ -1185,7 +1185,7 @@
   - vol5-19 / 응용 대화 1
 - 상태: draft
 
-### konditionen | /kɔndiˈt͡si̯oːnən/
+### Konditionen | /kɔndiˈt͡si̯oːnən/
 - 품사: 명사
 - 뜻:
   1. 조건들
@@ -1194,7 +1194,7 @@
   - vol6-20 / 응용 대화 1
 - 상태: draft
 
-### konflikt | /kɔnˈflɪkt/
+### Konflikt | /kɔnˈflɪkt/
 - 품사: 명사
 - 뜻:
   1. 갈등, 분쟁
@@ -1231,7 +1231,7 @@
   - vol8-10 / 기본 대화 1
 - 상태: draft
 
-### konkurrenz | /kɔnkʊˈʁɛnt͡s/
+### Konkurrenz | /kɔnkʊˈʁɛnt͡s/
 - 품사: 명사
 - 뜻:
   1. 경쟁, 경쟁사
@@ -1239,7 +1239,7 @@
   - vol8-03 / 응용 대화 1
 - 상태: draft
 
-### konkurrenzklausel | /kɔnkʊˈʁɛnt͡sklaʊ̯zl̩/
+### Konkurrenzklausel | /kɔnkʊˈʁɛnt͡sklaʊ̯zl̩/
 - 품사: 명사
 - 뜻:
   1. 경쟁 제한 조항
@@ -1525,7 +1525,7 @@
   - vol6-20 / 응용 대화 1
 - 상태: draft
 
-### kontaktdaten | /ˈkɔntaktdatn̩/
+### Kontaktdaten | /ˈkɔntaktdatn̩/
 - 품사: 명사
 - 뜻:
   1. 연락처
@@ -1533,7 +1533,7 @@
   - vol5-09 / 응용 대화 1
 - 상태: draft
 
-### kontakte | /kɔnˈtaktə/
+### Kontakte | /kɔnˈtaktə/
 - 품사: 명사
 - 뜻:
   1. 연락처들, 접촉
@@ -1549,7 +1549,7 @@
   - vol1-08 / 묶음 단어 2
 - 상태: draft
 
-### konto | /ˈkɔnto/
+### Konto | /ˈkɔnto/
 - 품사: 명사
 - 뜻:
   1. 계좌
@@ -1558,7 +1558,7 @@
   - vol3-05 / 응용 대화 1
 - 상태: draft
 
-### kontoarten | /ˈkɔntoʔaʁtn̩/
+### Kontoarten | /ˈkɔntoʔaʁtn̩/
 - 품사: 명사
 - 뜻:
   1. 계좌 종류
@@ -1566,7 +1566,7 @@
   - vol3-05 / 기본 대화 1
 - 상태: draft
 
-### kontrolle | /kɔnˈtʁɔlə/
+### Kontrolle | /kɔnˈtʁɔlə/
 - 품사: 명사
 - 뜻:
   1. 검사, 점검
@@ -1606,7 +1606,7 @@
   - vol4-15 / 묶음 단어 2
 - 상태: draft
 
-### konzept | /kɔnˈt͡sɛpt/
+### Konzept | /kɔnˈt͡sɛpt/
 - 품사: 명사
 - 뜻:
   1. 개념, 구상
@@ -1616,7 +1616,7 @@
   - vol8-20 / 기본 대화 1
 - 상태: draft
 
-### kooperation | /koʔopəʁaˈt͡si̯oːn/
+### Kooperation | /koʔopəʁaˈt͡si̯oːn/
 - 품사: 명사
 - 뜻:
   1. 협력, 협업
@@ -1640,7 +1640,7 @@
   - vol5-20 / 묶음 단어 1
 - 상태: draft
 
-### kopfschmerzen | /ˈkɔpfʃmɛʁt͡sn̩/
+### Kopfschmerzen | /ˈkɔpfʃmɛʁt͡sn̩/
 - 품사: 명사
 - 뜻:
   1. 두통
@@ -1651,7 +1651,7 @@
   - vol3-17 / 응용 대화 1
 - 상태: draft
 
-### kopie | /koˈpiː/
+### Kopie | /koˈpiː/
 - 품사: 명사
 - 뜻:
   1. 사본
@@ -1659,7 +1659,7 @@
   - vol2-17 / 기본 대화 1
 - 상태: draft
 
-### kopien | /koˈpiːən/
+### Kopien | /koˈpiːən/
 - 품사: 명사
 - 뜻:
   1. 사본들
@@ -1667,7 +1667,7 @@
   - vol2-17 / 기본 대화 1
 - 상태: draft
 
-### korea | /koˈʁeːa/
+### Korea | /koˈʁeːa/
 - 품사: 고유명사
 - 뜻:
   1. 한국
@@ -1716,7 +1716,7 @@
   - vol8-16 / 기본 대화 1
 - 상태: draft
 
-### kostenaufstellung | /ˈkɔstn̩ʔaʊ̯fʃtɛlʊŋ/
+### Kostenaufstellung | /ˈkɔstn̩ʔaʊ̯fʃtɛlʊŋ/
 - 품사: 명사
 - 뜻:
   1. 비용 내역
@@ -1827,7 +1827,7 @@
   - vol7-04 / 기본 대화 1
 - 상태: draft
 
-### krankenkasse | /ˈkʁaŋkn̩kasə/
+### Krankenkasse | /ˈkʁaŋkn̩kasə/
 - 품사: 명사
 - 뜻:
   1. 건강보험
@@ -1835,7 +1835,7 @@
   - vol3-06 / 응용 대화 1
 - 상태: draft
 
-### kratzer | /ˈkʁat͡sɐ/
+### Kratzer | /ˈkʁat͡sɐ/
 - 품사: 명사
 - 뜻:
   1. 흠집, 긁힌 자국
@@ -1844,7 +1844,7 @@
   - vol6-06 / 기본 대화 1
 - 상태: draft
 
-### kraus | /kʁaʊ̯s/
+### Kraus | /kʁaʊ̯s/
 - 품사: 고유명사
 - 뜻:
   1. 크라우스
@@ -1852,7 +1852,7 @@
   - vol7-04 / 응용 대화 1
 - 상태: draft
 
-### kreuzung | /ˈkʁɔɪ̯t͡sʊŋ/
+### Kreuzung | /ˈkʁɔɪ̯t͡sʊŋ/
 - 품사: 명사
 - 뜻:
   1. 교차로
@@ -1861,7 +1861,7 @@
   - vol2-14 / 기본 대화 1
 - 상태: draft
 
-### krimi | /ˈkʁiːmi/
+### Krimi | /ˈkʁiːmi/
 - 품사: 명사
 - 뜻:
   1. 범죄 영화, 범죄 소설
@@ -1869,7 +1869,7 @@
   - vol1-13 / 기본 대화 1
 - 상태: draft
 
-### kritik | /kʁiˈtiːk/
+### Kritik | /kʁiˈtiːk/
 - 품사: 명사
 - 뜻:
   1. 비판
@@ -1904,7 +1904,7 @@
   - vol7-09 / 묶음 단어 1
 - 상태: draft
 
-### krüger | /ˈkʁyːɡɐ/
+### Krüger | /ˈkʁyːɡɐ/
 - 품사: 고유명사
 - 뜻:
   1. 크뤼거
@@ -1915,7 +1915,7 @@
   - vol7-02 / 기본 대화 1
 - 상태: draft
 
-### kubikmeter | /kuˈbiːkmeːtɐ/
+### Kubikmeter | /kuˈbiːkmeːtɐ/
 - 품사: 명사
 - 뜻:
   1. 세제곱미터
@@ -1923,7 +1923,7 @@
   - vol3-07 / 응용 대화 1
 - 상태: draft
 
-### küche | /ˈkʏçə/
+### Küche | /ˈkʏçə/
 - 품사: 명사
 - 뜻:
   1. 부엌
@@ -1932,7 +1932,7 @@
   - vol3-08 / 기본 대화 1
 - 상태: draft
 
-### kuchen | /ˈkuːxn̩/
+### Kuchen | /ˈkuːxn̩/
 - 품사: 명사
 - 뜻:
   1. 케이크
@@ -1940,7 +1940,7 @@
   - vol1-01 / 응용 대화 1
 - 상태: draft
 
-### kühlregal | /ˈkyːlʁeɡaːl/
+### Kühlregal | /ˈkyːlʁeɡaːl/
 - 품사: 명사
 - 뜻:
   1. 냉장 진열대
@@ -1948,7 +1948,7 @@
   - vol3-11 / 기본 대화 1
 - 상태: draft
 
-### kulanz | /kuˈlant͡s/
+### Kulanz | /kuˈlant͡s/
 - 품사: 명사
 - 뜻:
   1. 호의, 관대한 처리
@@ -1975,7 +1975,7 @@
   - vol7-04 / 기본 대화 1
 - 상태: draft
 
-### kunde | /ˈkʊndə/
+### Kunde | /ˈkʊndə/
 - 품사: 명사
 - 뜻:
   1. 고객
@@ -1986,7 +1986,7 @@
   - vol5-17 / 응용 대화 1
 - 상태: draft
 
-### kunden | /ˈkʊndn̩/
+### Kunden | /ˈkʊndn̩/
 - 품사: 명사
 - 뜻:
   1. 고객들
@@ -2000,7 +2000,7 @@
   - vol7-14 / 기본 대화 1
 - 상태: draft
 
-### kundenanfrage | /ˈkʊndn̩ʔanfʁaːɡə/
+### Kundenanfrage | /ˈkʊndn̩ʔanfʁaːɡə/
 - 품사: 명사
 - 뜻:
   1. 고객 문의
@@ -2008,7 +2008,7 @@
   - vol5-06 / 기본 대화 1
 - 상태: draft
 
-### kundengespräch | /ˈkʊndn̩ɡəʃpʁɛːç/
+### Kundengespräch | /ˈkʊndn̩ɡəʃpʁɛːç/
 - 품사: 명사
 - 뜻:
   1. 고객 미팅, 고객 상담
@@ -2018,7 +2018,7 @@
   - vol5-09 / 응용 대화 1
 - 상태: draft
 
-### kundenkarte | /ˈkʊndn̩kaʁtə/
+### Kundenkarte | /ˈkʊndn̩kaʁtə/
 - 품사: 명사
 - 뜻:
   1. 고객 카드
@@ -2026,7 +2026,7 @@
   - vol3-11 / 응용 대화 1
 - 상태: draft
 
-### kundenkommunikation | /ˈkʊndn̩kɔmunikat͡si̯oːn/
+### Kundenkommunikation | /ˈkʊndn̩kɔmunikat͡si̯oːn/
 - 품사: 명사
 - 뜻:
   1. 고객 소통
@@ -2034,7 +2034,7 @@
   - vol5-03 / 기본 대화 1
 - 상태: draft
 
-### kundenprojekten | /ˈkʊndn̩pʁojɛktn̩/
+### Kundenprojekten | /ˈkʊndn̩pʁojɛktn̩/
 - 품사: 명사
 - 뜻:
   1. 고객 프로젝트들
@@ -2042,7 +2042,7 @@
   - vol5-09 / 기본 대화 1
 - 상태: draft
 
-### kundenrückmeldung | /ˈkʊndn̩ʁʏkmɛldʊŋ/
+### Kundenrückmeldung | /ˈkʊndn̩ʁʏkmɛldʊŋ/
 - 품사: 명사
 - 뜻:
   1. 고객 회신, 고객 피드백
@@ -2050,7 +2050,7 @@
   - vol5-01 / 기본 대화 1
 - 상태: draft
 
-### kundenservice | /ˈkʊndn̩zɛʁvɪs/
+### Kundenservice | /ˈkʊndn̩zɛʁvɪs/
 - 품사: 명사
 - 뜻:
   1. 고객센터, 고객 서비스
@@ -2060,7 +2060,7 @@
   - vol7-13 / 응용 대화 1
 - 상태: draft
 
-### kundentermin | /ˈkʊndn̩tɛʁmiːn/
+### Kundentermin | /ˈkʊndn̩tɛʁmiːn/
 - 품사: 명사
 - 뜻:
   1. 고객 미팅 일정
@@ -2069,7 +2069,7 @@
   - vol4-17 / 기본 대화 1
 - 상태: draft
 
-### kundenzufriedenheit | /ˈkʊndn̩t͡suːfʁiːdn̩haɪ̯t/
+### Kundenzufriedenheit | /ˈkʊndn̩t͡suːfʁiːdn̩haɪ̯t/
 - 품사: 명사
 - 뜻:
   1. 고객 만족도
@@ -2095,7 +2095,7 @@
   - vol6-19 / 기본 대화 1
 - 상태: draft
 
-### kündigung | /ˈkʏndɪɡʊŋ/
+### Kündigung | /ˈkʏndɪɡʊŋ/
 - 품사: 명사
 - 뜻:
   1. 해지, 해고
@@ -2103,7 +2103,7 @@
   - vol6-19 / 기본 대화 1
 - 상태: draft
 
-### kündigungsfrist | /ˈkʏndɪɡʊŋsfʁɪst/
+### Kündigungsfrist | /ˈkʏndɪɡʊŋsfʁɪst/
 - 품사: 명사
 - 뜻:
   1. 해지 통보 기간
@@ -2129,7 +2129,7 @@
   - vol7-20 / 응용 대화 1
 - 상태: draft
 
-### kur | /kuːɐ̯/
+### Kur | /kuːɐ̯/
 - 품사: 명사
 - 뜻:
   1. 치료, 요양
@@ -2137,7 +2137,7 @@
   - vol3-13 / 응용 대화 1
 - 상태: draft
 
-### kurs | /kʊʁs/
+### Kurs | /kʊʁs/
 - 품사: 명사
 - 뜻:
   1. 환율, 강좌
@@ -2149,7 +2149,7 @@
   - vol3-16 / 응용 대화 1
 - 상태: draft
 
-### kurse | /ˈkʊʁzə/
+### Kurse | /ˈkʊʁzə/
 - 품사: 명사
 - 뜻:
   1. 강좌들
@@ -2157,7 +2157,7 @@
   - vol3-14 / 응용 대화 1
 - 상태: draft
 
-### kurve | /ˈkʊʁvə/
+### Kurve | /ˈkʊʁvə/
 - 품사: 명사
 - 뜻:
   1. 곡선
@@ -2211,7 +2211,7 @@
   - vol8-16 / 기본 대화 1
 - 상태: draft
 
-### kurzbericht | /ˈkʊʁt͡sbəʁɪçt/
+### Kurzbericht | /ˈkʊʁt͡sbəʁɪçt/
 - 품사: 명사
 - 뜻:
   1. 간단 보고서
@@ -2236,7 +2236,7 @@
   - vol8-09 / 응용 대화 1
 - 상태: draft
 
-### kürze | /ˈkʏʁt͡sə/
+### Kürze | /ˈkʏʁt͡sə/
 - 품사: 명사
 - 뜻:
   1. 짧음, 간결함

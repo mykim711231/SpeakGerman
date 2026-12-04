@@ -2,7 +2,7 @@
 
 단어 수: 150
 
-### m | /ɛm/
+### M | /ɛm/
 - 품사: 명사
 - 뜻:
   1. 알파벳 M(철자)
@@ -93,7 +93,7 @@
   - vol8-07 / 응용 대화 1
 - 상태: draft
 
-### mai | /maɪ̯/
+### Mai | /maɪ̯/
 - 품사: 명사
 - 뜻:
   1. 5월
@@ -106,7 +106,7 @@
   - vol8-20 / 기본 대화 1
 - 상태: draft
 
-### mail | /mɛɪ̯l/
+### Mail | /mɛɪ̯l/
 - 품사: 명사
 - 뜻:
   1. 이메일
@@ -163,7 +163,7 @@
   - vol4-19 / 응용 대화 1
 - 상태: draft
 
-### mängel | /ˈmɛŋl̩/
+### Mängel | /ˈmɛŋl̩/
 - 품사: 명사
 - 뜻:
   1. 결함, 하자
@@ -172,7 +172,7 @@
   - vol6-18 / 응용 대화 1
 - 상태: draft
 
-### mantel | /ˈmantl̩/
+### Mantel | /ˈmantl̩/
 - 품사: 명사
 - 뜻:
   1. 코트
@@ -181,7 +181,7 @@
   - vol3-12 / 응용 대화 1
 - 상태: draft
 
-### margherita | /marɡeˈriːta/
+### Margherita | /marɡeˈriːta/
 - 품사: 명사
 - 뜻:
   1. 마르게리타(피자)
@@ -189,7 +189,7 @@
   - vol1-14 / 응용 대화 1
 - 상태: draft
 
-### markensichtbarkeit | /ˈmarkn̩ˌzɪçtbaːɐ̯kaɪ̯t/
+### Markensichtbarkeit | /ˈmarkn̩ˌzɪçtbaːɐ̯kaɪ̯t/
 - 품사: 명사
 - 뜻:
   1. 브랜드 인지도
@@ -197,7 +197,7 @@
   - vol6-16 / 응용 대화 1
 - 상태: draft
 
-### marketingkosten | /ˈmarkətɪŋˌkɔstn̩/
+### Marketingkosten | /ˈmarkətɪŋˌkɔstn̩/
 - 품사: 명사
 - 뜻:
   1. 마케팅 비용
@@ -234,7 +234,7 @@
   - vol6-08 / 응용 대화 1
 - 상태: draft
 
-### markt | /markt/
+### Markt | /markt/
 - 품사: 명사
 - 뜻:
   1. 시장
@@ -242,7 +242,7 @@
   - vol6-10 / 기본 대화 1
 - 상태: draft
 
-### marktbericht | /ˈmarktbaˌʁɪçt/
+### Marktbericht | /ˈmarktbaˌʁɪçt/
 - 품사: 명사
 - 뜻:
   1. 시장 보고서
@@ -250,7 +250,7 @@
   - vol8-02 / 응용 대화 1
 - 상태: draft
 
-### marktpreise | /ˈmarktˌpʁaɪ̯zə/
+### Marktpreise | /ˈmarktˌpʁaɪ̯zə/
 - 품사: 명사
 - 뜻:
   1. 시장 가격
@@ -266,7 +266,7 @@
   - vol6-12 / 응용 대화 1
 - 상태: draft
 
-### märz | /mɛʁts/
+### März | /mɛʁts/
 - 품사: 명사
 - 뜻:
   1. 3월
@@ -281,7 +281,7 @@
   - vol8-03 / 기본 대화 1
 - 상태: draft
 
-### maßabweichungen | /ˈmaːsapˌvaɪ̯çʊŋən/
+### Maßabweichungen | /ˈmaːsapˌvaɪ̯çʊŋən/
 - 품사: 명사
 - 뜻:
   1. 치수 편차
@@ -289,7 +289,7 @@
   - vol6-06 / 기본 대화 1
 - 상태: draft
 
-### maßnahme | /ˈmaːsnaːmə/
+### Maßnahme | /ˈmaːsnaːmə/
 - 품사: 명사
 - 뜻:
   1. 조치, 방안
@@ -298,7 +298,7 @@
   - vol5-07 / 기본 대화 1
 - 상태: draft
 
-### maßnahmen | /ˈmaːsnaːmən/
+### Maßnahmen | /ˈmaːsnaːmən/
 - 품사: 명사
 - 뜻:
   1. 조치들, 후속 조치
@@ -308,7 +308,7 @@
   - vol8-04 / 응용 대화 1
 - 상태: draft
 
-### materialbudget | /mateˈʁi̯aːlbyˌdʒeː/
+### Materialbudget | /mateˈʁi̯aːlbyˌdʒeː/
 - 품사: 명사
 - 뜻:
   1. 자재 예산
@@ -316,7 +316,7 @@
   - vol4-12 / 응용 대화 1
 - 상태: draft
 
-### materialkosten | /mateˈʁi̯aːlkɔstn̩/
+### Materialkosten | /mateˈʁi̯aːlkɔstn̩/
 - 품사: 명사
 - 뜻:
   1. 자재 비용
@@ -324,7 +324,7 @@
   - vol6-07 / 기본 대화 1
 - 상태: draft
 
-### mediaplanung | /ˈmeːdi̯aˌplaːnʊŋ/
+### Mediaplanung | /ˈmeːdi̯aˌplaːnʊŋ/
 - 품사: 명사
 - 뜻:
   1. 미디어 플래닝
@@ -332,7 +332,7 @@
   - vol6-16 / 기본 대화 1
 - 상태: draft
 
-### medien | /ˈmeːdi̯ən/
+### Medien | /ˈmeːdi̯ən/
 - 품사: 명사
 - 뜻:
   1. 미디어, 매체
@@ -340,7 +340,7 @@
   - vol6-16 / 기본 대화 1
 - 상태: draft
 
-### medikament | /medikaˈmɛnt/
+### Medikament | /medikaˈmɛnt/
 - 품사: 명사
 - 뜻:
   1. 약
@@ -348,7 +348,7 @@
   - vol3-17 / 응용 대화 1
 - 상태: draft
 
-### meeting | /ˈmiːtɪŋ/
+### Meeting | /ˈmiːtɪŋ/
 - 품사: 명사
 - 뜻:
   1. 회의
@@ -357,7 +357,7 @@
   - vol7-09 / 응용 대화 1
 - 상태: draft
 
-### megabit | /ˈmeːɡabɪt/
+### Megabit | /ˈmeːɡabɪt/
 - 품사: 명사
 - 뜻:
   1. 메가비트
@@ -392,7 +392,7 @@
   - vol8-06 / 응용 대화 1
 - 상태: draft
 
-### meilenstein | /ˈmaɪ̯lənˌʃtaɪ̯n/
+### Meilenstein | /ˈmaɪ̯lənˌʃtaɪ̯n/
 - 품사: 명사
 - 뜻:
   1. 이정표, 마일스톤
@@ -402,7 +402,7 @@
   - vol5-14 / 응용 대화 1
 - 상태: draft
 
-### meilensteine | /ˈmaɪ̯lənˌʃtaɪ̯nə/
+### Meilensteine | /ˈmaɪ̯lənˌʃtaɪ̯nə/
 - 품사: 명사
 - 뜻:
   1. 이정표들, 마일스톤
@@ -544,7 +544,7 @@
   - vol7-14 / 기본 대화 1
 - 상태: draft
 
-### meinung | /ˈmaɪ̯nʊŋ/
+### Meinung | /ˈmaɪ̯nʊŋ/
 - 품사: 명사
 - 뜻:
   1. 의견
@@ -588,7 +588,7 @@
   - vol7-17 / 응용 대화 1
 - 상태: draft
 
-### meldebescheinigung | /ˈmɛldəbəˌʃaɪ̯nɪɡʊŋ/
+### Meldebescheinigung | /ˈmɛldəbəˌʃaɪ̯nɪɡʊŋ/
 - 품사: 명사
 - 뜻:
   1. 주민 등록 확인서
@@ -638,7 +638,7 @@
   - vol7-06 / 기본 대화 1
 - 상태: draft
 
-### meldung | /ˈmɛldʊŋ/
+### Meldung | /ˈmɛldʊŋ/
 - 품사: 명사
 - 뜻:
   1. 보고, 통보
@@ -646,7 +646,7 @@
   - vol7-15 / 응용 대화 1
 - 상태: draft
 
-### menge | /ˈmɛŋə/
+### Menge | /ˈmɛŋə/
 - 품사: 명사
 - 뜻:
   1. 양, 수량
@@ -658,7 +658,7 @@
   - vol6-14 / 응용 대화 1
 - 상태: draft
 
-### mengengarantie | /ˈmɛŋənɡaʁanˌtiː/
+### Mengengarantie | /ˈmɛŋənɡaʁanˌtiː/
 - 품사: 명사
 - 뜻:
   1. 물량 보장
@@ -666,7 +666,7 @@
   - vol6-07 / 응용 대화 1
 - 상태: draft
 
-### mengenrabatt | /ˈmɛŋənʁaˌbat/
+### Mengenrabatt | /ˈmɛŋənʁaˌbat/
 - 품사: 명사
 - 뜻:
   1. 물량 할인
@@ -709,7 +709,7 @@
   - vol5-10 / 기본 대화 1
 - 상태: draft
 
-### messe | /ˈmɛsə/
+### Messe | /ˈmɛsə/
 - 품사: 명사
 - 뜻:
   1. 박람회
@@ -727,7 +727,7 @@
   - vol6-16 / 응용 대화 1
 - 상태: draft
 
-### messgrößen | /ˈmɛsˌɡʁøːsn̩/
+### Messgrößen | /ˈmɛsˌɡʁøːsn̩/
 - 품사: 명사
 - 뜻:
   1. 측정 지표
@@ -735,7 +735,7 @@
   - vol4-20 / 응용 대화 1
 - 상태: draft
 
-### messung | /ˈmɛsʊŋ/
+### Messung | /ˈmɛsʊŋ/
 - 품사: 명사
 - 뜻:
   1. 측정
@@ -743,7 +743,7 @@
   - vol8-02 / 응용 대화 1
 - 상태: draft
 
-### meyer | /ˈmaɪ̯ɐ/
+### Meyer | /ˈmaɪ̯ɐ/
 - 품사: 명사
 - 뜻:
   1. 마이어(성)
@@ -816,7 +816,7 @@
   - vol8-17 / 응용 대화 1
 - 상태: draft
 
-### miete | /ˈmiːtə/
+### Miete | /ˈmiːtə/
 - 품사: 명사
 - 뜻:
   1. 월세, 임대료
@@ -833,7 +833,7 @@
   - vol2-13 / 기본 대화 1
 - 상태: draft
 
-### mietvertrag | /ˈmiːtfɛɐ̯ˌtʁaːk/
+### Mietvertrag | /ˈmiːtfɛɐ̯ˌtʁaːk/
 - 품사: 명사
 - 뜻:
   1. 임대 계약
@@ -841,7 +841,7 @@
   - vol3-20 / 응용 대화 1
 - 상태: draft
 
-### milch | /mɪlç/
+### Milch | /mɪlç/
 - 품사: 명사
 - 뜻:
   1. 우유
@@ -850,7 +850,7 @@
   - vol3-11 / 기본 대화 1
 - 상태: draft
 
-### milchprodukte | /ˈmɪlçpʁoˌdʊktə/
+### Milchprodukte | /ˈmɪlçpʁoˌdʊktə/
 - 품사: 명사
 - 뜻:
   1. 유제품
@@ -858,7 +858,7 @@
   - vol1-01 / 응용 대화 1
 - 상태: draft
 
-### mindestabnahme | /ˈmɪndəstˌapnaːmə/
+### Mindestabnahme | /ˈmɪndəstˌapnaːmə/
 - 품사: 명사
 - 뜻:
   1. 최소 인수량
@@ -879,7 +879,7 @@
   - vol6-07 / 응용 대화 1
 - 상태: draft
 
-### mindestgarantie | /ˈmɪndəstɡaʁanˌtiː/
+### Mindestgarantie | /ˈmɪndəstɡaʁanˌtiː/
 - 품사: 명사
 - 뜻:
   1. 최소 보장
@@ -887,7 +887,7 @@
   - vol6-17 / 응용 대화 1
 - 상태: draft
 
-### mindestlaufzeit | /ˈmɪndəstˌlaʊ̯ft͡saɪ̯t/
+### Mindestlaufzeit | /ˈmɪndəstˌlaʊ̯ft͡saɪ̯t/
 - 품사: 명사
 - 뜻:
   1. 최소 약정 기간
@@ -895,7 +895,7 @@
   - vol3-04 / 기본 대화 1
 - 상태: draft
 
-### mindestmietdauer | /ˈmɪndəstˌmiːtdaʊ̯ɐ/
+### Mindestmietdauer | /ˈmɪndəstˌmiːtdaʊ̯ɐ/
 - 품사: 명사
 - 뜻:
   1. 최소 임대 기간
@@ -903,7 +903,7 @@
   - vol3-01 / 응용 대화 1
 - 상태: draft
 
-### mindestvergütung | /ˈmɪndəstfɛɐ̯ˌɡyːtʊŋ/
+### Mindestvergütung | /ˈmɪndəstfɛɐ̯ˌɡyːtʊŋ/
 - 품사: 명사
 - 뜻:
   1. 최소 보장 보수
@@ -911,7 +911,7 @@
   - vol6-17 / 응용 대화 1
 - 상태: draft
 
-### mindestvolumen | /ˈmɪndəstvoˌluːmən/
+### Mindestvolumen | /ˈmɪndəstvoˌluːmən/
 - 품사: 명사
 - 뜻:
   1. 최소 물량
@@ -919,7 +919,7 @@
   - vol6-15 / 응용 대화 1
 - 상태: draft
 
-### minuten | /miˈnuːtn̩/
+### Minuten | /miˈnuːtn̩/
 - 품사: 명사
 - 뜻:
   1. 분(시간)
@@ -1042,7 +1042,7 @@
   - vol8-19 / 기본 대화 1
 - 상태: draft
 
-### mira | /ˈmiːʁa/
+### Mira | /ˈmiːʁa/
 - 품사: 명사
 - 뜻:
   1. 미라(이름)
@@ -1050,7 +1050,7 @@
   - vol1-09 / 기본 대화 1
 - 상태: draft
 
-### missverständnis | /ˈmɪsfɛɐ̯ˌʃtɛntnɪs/
+### Missverständnis | /ˈmɪsfɛɐ̯ˌʃtɛntnɪs/
 - 품사: 명사
 - 뜻:
   1. 오해
@@ -1060,7 +1060,7 @@
   - vol7-18 / 응용 대화 1
 - 상태: draft
 
-### missverständnisse | /ˈmɪsfɛɐ̯ˌʃtɛntnɪsə/
+### Missverständnisse | /ˈmɪsfɛɐ̯ˌʃtɛntnɪsə/
 - 품사: 명사
 - 뜻:
   1. 오해들
@@ -1069,7 +1069,7 @@
   - vol7-08 / 응용 대화 1
 - 상태: draft
 
-### mista | /ˈmɪsta/
+### Mista | /ˈmɪsta/
 - 품사: 명사
 - 뜻:
   1. 미스타(샐러드)
@@ -1203,7 +1203,7 @@
   - vol8-19 / 응용 대화 1
 - 상태: draft
 
-### mitarbeiter | /ˈmɪtʔaʁˌbaɪ̯tɐ/
+### Mitarbeiter | /ˈmɪtʔaʁˌbaɪ̯tɐ/
 - 품사: 명사
 - 뜻:
   1. 직원
@@ -1211,7 +1211,7 @@
   - vol5-14 / 기본 대화 1
 - 상태: draft
 
-### mitbewerber | /ˈmɪtbəˌvɛʁbɐ/
+### Mitbewerber | /ˈmɪtbəˌvɛʁbɐ/
 - 품사: 명사
 - 뜻:
   1. 경쟁사
@@ -1219,7 +1219,7 @@
   - vol8-03 / 응용 대화 1
 - 상태: draft
 
-### mitbewohner | /ˈmɪtbəˌvoːnɐ/
+### Mitbewohner | /ˈmɪtbəˌvoːnɐ/
 - 품사: 명사
 - 뜻:
   1. 룸메이트, 동거인
@@ -1263,7 +1263,7 @@
   - vol6-07 / 응용 대화 1
 - 상태: draft
 
-### mitgliedschaft | /ˈmɪtɡliːtʃaft/
+### Mitgliedschaft | /ˈmɪtɡliːtʃaft/
 - 품사: 명사
 - 뜻:
   1. 회원권, 회원 자격
@@ -1281,7 +1281,7 @@
   - vol3-04 / 응용 대화 1
 - 상태: draft
 
-### mittag | /ˈmɪtak/
+### Mittag | /ˈmɪtak/
 - 품사: 명사
 - 뜻:
   1. 정오, 점심
@@ -1298,7 +1298,7 @@
   - vol8-18 / 응용 대화 1
 - 상태: draft
 
-### mittagspause | /ˈmɪtakˌpaʊ̯zə/
+### Mittagspause | /ˈmɪtakˌpaʊ̯zə/
 - 품사: 명사
 - 뜻:
   1. 점심시간
@@ -1306,7 +1306,7 @@
   - vol4-04 / 기본 대화 1
 - 상태: draft
 
-### mitte | /ˈmɪtə/
+### Mitte | /ˈmɪtə/
 - 품사: 명사
 - 뜻:
   1. 가운데, 중앙
@@ -1329,7 +1329,7 @@
   - vol7-15 / 묶음 단어 1
 - 상태: draft
 
-### mitteilung | /ˈmɪtˌtaɪ̯lʊŋ/
+### Mitteilung | /ˈmɪtˌtaɪ̯lʊŋ/
 - 품사: 명사
 - 뜻:
   1. 통보, 공지
@@ -1337,7 +1337,7 @@
   - vol7-11 / 응용 대화 1
 - 상태: draft
 
-### mittel | /ˈmɪtl̩/
+### Mittel | /ˈmɪtl̩/
 - 품사: 명사
 - 뜻:
   1. 수단, 약
@@ -1346,7 +1346,7 @@
   - vol2-19 / 기본 대화 1
 - 상태: draft
 
-### mittelweg | /ˈmɪtl̩ˌveːk/
+### Mittelweg | /ˈmɪtl̩ˌveːk/
 - 품사: 명사
 - 뜻:
   1. 절충안
@@ -1354,7 +1354,7 @@
   - vol6-02 / 응용 대화 1
 - 상태: draft
 
-### mitternacht | /ˈmɪtɐˌnaxt/
+### Mitternacht | /ˈmɪtɐˌnaxt/
 - 품사: 명사
 - 뜻:
   1. 자정
@@ -1362,7 +1362,7 @@
   - vol2-11 / 응용 대화 1
 - 상태: draft
 
-### mittwoch | /ˈmɪtvɔx/
+### Mittwoch | /ˈmɪtvɔx/
 - 품사: 명사
 - 뜻:
   1. 수요일
@@ -1375,7 +1375,7 @@
   - vol7-09 / 기본 대화 1
 - 상태: draft
 
-### möbel | /ˈmøːbl̩/
+### Möbel | /ˈmøːbl̩/
 - 품사: 명사
 - 뜻:
   1. 가구
@@ -1544,7 +1544,7 @@
   - vol7-17 / 응용 대화 1
 - 상태: draft
 
-### modell | /moˈdɛl/
+### Modell | /moˈdɛl/
 - 품사: 명사
 - 뜻:
   1. 모델
@@ -1596,7 +1596,7 @@
   - vol8-05 / 기본 대화 1
 - 상태: draft
 
-### möglichkeit | /ˈmøːklɪçkaɪ̯t/
+### Möglichkeit | /ˈmøːklɪçkaɪ̯t/
 - 품사: 명사
 - 뜻:
   1. 가능성, 방법
@@ -1604,7 +1604,7 @@
   - vol7-01 / 기본 대화 1
 - 상태: draft
 
-### möglichkeiten | /ˈmøːklɪçkaɪ̯tn̩/
+### Möglichkeiten | /ˈmøːklɪçkaɪ̯tn̩/
 - 품사: 명사
 - 뜻:
   1. 가능성들
@@ -1612,7 +1612,7 @@
   - vol7-04 / 기본 대화 1
 - 상태: draft
 
-### moment | /moˈmɛnt/
+### Moment | /moˈmɛnt/
 - 품사: 명사
 - 뜻:
   1. 잠깐, 순간
@@ -1628,7 +1628,7 @@
   - vol7-20 / 기본 대화 1
 - 상태: draft
 
-### monat | /ˈmoːnat/
+### Monat | /ˈmoːnat/
 - 품사: 명사
 - 뜻:
   1. 달, 한 달
@@ -1639,7 +1639,7 @@
   - vol8-02 / 응용 대화 1
 - 상태: draft
 
-### monate | /ˈmoːnatə/
+### Monate | /ˈmoːnatə/
 - 품사: 명사
 - 뜻:
   1. 개월
@@ -1652,7 +1652,7 @@
   - vol7-20 / 응용 대화 1
 - 상태: draft
 
-### monaten | /ˈmoːnatn̩/
+### Monaten | /ˈmoːnatn̩/
 - 품사: 명사
 - 뜻:
   1. 개월
@@ -1694,7 +1694,7 @@
   - vol5-10 / 응용 대화 1
 - 상태: draft
 
-### monats | /ˈmoːnats/
+### Monats | /ˈmoːnats/
 - 품사: 명사
 - 뜻:
   1. 달의
@@ -1702,7 +1702,7 @@
   - vol5-20 / 응용 대화 1
 - 상태: draft
 
-### monatsende | /ˈmoːnatsˌʔɛndə/
+### Monatsende | /ˈmoːnatsˌʔɛndə/
 - 품사: 명사
 - 뜻:
   1. 월말
@@ -1710,7 +1710,7 @@
   - vol3-01 / 응용 대화 1
 - 상태: draft
 
-### monatsmieten | /ˈmoːnatsˌmiːtn̩/
+### Monatsmieten | /ˈmoːnatsˌmiːtn̩/
 - 품사: 명사
 - 뜻:
   1. 월세(두 달치)
@@ -1718,7 +1718,7 @@
   - vol3-01 / 기본 대화 1
 - 상태: draft
 
-### monatsmitte | /ˈmoːnatsˌmɪtə/
+### Monatsmitte | /ˈmoːnatsˌmɪtə/
 - 품사: 명사
 - 뜻:
   1. 월 중순
@@ -1726,7 +1726,7 @@
   - vol4-20 / 기본 대화 1
 - 상태: draft
 
-### montag | /ˈmoːntaːk/
+### Montag | /ˈmoːntaːk/
 - 품사: 명사
 - 뜻:
   1. 월요일
@@ -1745,7 +1745,7 @@
   - vol7-15 / 응용 대화 1
 - 상태: draft
 
-### montage | /mɔnˈtaːʒə/
+### Montage | /mɔnˈtaːʒə/
 - 품사: 명사
 - 뜻:
   1. 조립, 설치
@@ -1756,7 +1756,7 @@
   - vol6-08 / 응용 대화 1
 - 상태: draft
 
-### montagepauschale | /mɔnˈtaːʒəpaʊ̯ˌʃaːlə/
+### Montagepauschale | /mɔnˈtaːʒəpaʊ̯ˌʃaːlə/
 - 품사: 명사
 - 뜻:
   1. 정액 조립비
@@ -1764,7 +1764,7 @@
   - vol4-06 / 응용 대화 1
 - 상태: draft
 
-### montagmittag | /ˈmoːntaːkˌmɪtak/
+### Montagmittag | /ˈmoːntaːkˌmɪtak/
 - 품사: 명사
 - 뜻:
   1. 월요일 정오
@@ -1773,7 +1773,7 @@
   - vol5-12 / 응용 대화 1
 - 상태: draft
 
-### morgen | /ˈmɔʁɡn̩/
+### Morgen | /ˈmɔʁɡn̩/
 - 품사: 명사
 - 뜻:
   1. 아침
@@ -1844,7 +1844,7 @@
   - vol7-13 / 기본 대화 1
 - 상태: draft
 
-### motive | /moˈtiːvə/
+### Motive | /moˈtiːvə/
 - 품사: 명사
 - 뜻:
   1. 소재, 모티프
@@ -1852,7 +1852,7 @@
   - vol6-16 / 응용 대화 1
 - 상태: draft
 
-### müll | /mʏl/
+### Müll | /mʏl/
 - 품사: 명사
 - 뜻:
   1. 쓰레기
@@ -1860,7 +1860,7 @@
   - vol3-07 / 기본 대화 1
 - 상태: draft
 
-### mülltrennung | /ˈmʏlˌtʁɛnʊŋ/
+### Mülltrennung | /ˈmʏlˌtʁɛnʊŋ/
 - 품사: 명사
 - 뜻:
   1. 분리수거
@@ -1868,7 +1868,7 @@
   - vol3-07 / 기본 대화 1
 - 상태: draft
 
-### münchen | /ˈmʏnçn̩/
+### München | /ˈmʏnçn̩/
 - 품사: 명사
 - 뜻:
   1. 뮌헨
@@ -1879,7 +1879,7 @@
   - vol4-17 / 기본 대화 1
 - 상태: draft
 
-### museen | /muˈzeːən/
+### Museen | /muˈzeːən/
 - 품사: 명사
 - 뜻:
   1. 박물관들
@@ -1887,7 +1887,7 @@
   - vol2-16 / 기본 대화 1
 - 상태: draft
 
-### museum | /muˈzeːʊm/
+### Museum | /muˈzeːʊm/
 - 품사: 명사
 - 뜻:
   1. 박물관
@@ -1897,7 +1897,7 @@
   - vol2-15 / 기본 대화 1
 - 상태: draft
 
-### musik | /muˈziːk/
+### Musik | /muˈziːk/
 - 품사: 명사
 - 뜻:
   1. 음악
@@ -2025,7 +2025,7 @@
   - vol6-15 / 응용 대화 1
 - 상태: draft
 
-### mutter | /ˈmʊtɐ/
+### Mutter | /ˈmʊtɐ/
 - 품사: 명사
 - 뜻:
   1. 어머니

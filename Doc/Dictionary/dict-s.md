@@ -2,7 +2,7 @@
 
 단어 수: 368
 
-### s | /ɛs/
+### S | /ɛs/
 - 품사: 명사
 - 뜻:
   1. 에스반(S-Bahn)의 약자
@@ -11,7 +11,7 @@
   - vol2-06 / 응용 대화 1
 - 상태: draft
 
-### sache | /ˈzaxə/
+### Sache | /ˈzaxə/
 - 품사: 명사
 - 뜻:
   1. 일, 사안
@@ -24,7 +24,7 @@
   - vol8-11 / 응용 대화 1
 - 상태: draft
 
-### sachen | /ˈzaxən/
+### Sachen | /ˈzaxən/
 - 품사: 명사
 - 뜻:
   1. 물건들, 짐
@@ -57,7 +57,7 @@
   - vol5-19 / 응용 대화 1
 - 상태: draft
 
-### sack | /zak/
+### Sack | /zak/
 - 품사: 명사
 - 뜻:
   1. 봉투, 자루
@@ -65,7 +65,7 @@
   - vol3-07 / 기본 대화 1
 - 상태: draft
 
-### säcke | /ˈzɛkə/
+### Säcke | /ˈzɛkə/
 - 품사: 명사
 - 뜻:
   1. 봉투들, 자루들
@@ -123,7 +123,7 @@
   - vol8-12 / 응용 대화 1
 - 상태: draft
 
-### sahne | /ˈzaːnə/
+### Sahne | /ˈzaːnə/
 - 품사: 명사
 - 뜻:
   1. 크림
@@ -144,7 +144,7 @@
   - vol8-12 / 기본 대화 1
 - 상태: draft
 
-### samstag | /ˈzamstaːk/
+### Samstag | /ˈzamstaːk/
 - 품사: 명사
 - 뜻:
   1. 토요일
@@ -173,7 +173,7 @@
   - vol3-13 / 응용 대화 1
 - 상태: draft
 
-### sauna | /ˈzaʊna/
+### Sauna | /ˈzaʊna/
 - 품사: 명사
 - 뜻:
   1. 사우나
@@ -181,7 +181,7 @@
   - vol2-08 / 기본 대화 1
 - 상태: draft
 
-### scanner | /ˈskɛnɐ/
+### Scanner | /ˈskɛnɐ/
 - 품사: 명사
 - 뜻:
   1. 스캐너
@@ -200,7 +200,7 @@
   - vol7-07 / 기본 대화 1
 - 상태: draft
 
-### schäden | /ˈʃɛːdn̩/
+### Schäden | /ˈʃɛːdn̩/
 - 품사: 명사
 - 뜻:
   1. 손해들
@@ -209,7 +209,7 @@
   - vol6-18 / 응용 대화 1
 - 상태: draft
 
-### schadensfall | /ˈʃaːdn̩sfal/
+### Schadensfall | /ˈʃaːdn̩sfal/
 - 품사: 명사
 - 뜻:
   1. 손해 발생
@@ -217,7 +217,7 @@
   - vol6-18 / 기본 대화 1
 - 상태: draft
 
-### schadensminderung | /ˈʃaːdn̩smɪndəʁʊŋ/
+### Schadensminderung | /ˈʃaːdn̩smɪndəʁʊŋ/
 - 품사: 명사
 - 뜻:
   1. 손해 경감
@@ -260,7 +260,7 @@
   - vol4-04 / 묶음 단어 2
 - 상태: draft
 
-### schalter | /ˈʃaltɐ/
+### Schalter | /ˈʃaltɐ/
 - 품사: 명사
 - 뜻:
   1. 창구, 스위치
@@ -308,7 +308,7 @@
   - vol7-19 / 주요 단어
 - 상태: draft
 
-### schätzungen | /ˈʃɛtsʊŋən/
+### Schätzungen | /ˈʃɛtsʊŋən/
 - 품사: 명사
 - 뜻:
   1. 추정치
@@ -353,7 +353,7 @@
   - vol7-04 / 응용 대화 1
 - 상태: draft
 
-### schein | /ʃaɪn/
+### Schein | /ʃaɪn/
 - 품사: 명사
 - 뜻:
   1. 보관증, 증서
@@ -361,7 +361,7 @@
   - vol2-09 / 응용 대화 1
 - 상태: draft
 
-### scheinen | /ˈʃaɪnən/
+### Scheinen | /ˈʃaɪnən/
 - 품사: 명사
 - 뜻:
   1. 지폐들
@@ -463,7 +463,7 @@
   - vol7-03 / 응용 대화 1
 - 상태: draft
 
-### schilderung | /ˈʃɪldəʁʊŋ/
+### Schilderung | /ˈʃɪldəʁʊŋ/
 - 품사: 명사
 - 뜻:
   1. 설명, 묘사
@@ -575,7 +575,7 @@
   - vol3-09 / 기본 대화 1
 - 상태: draft
 
-### schluss | /ʃlʊs/
+### Schluss | /ʃlʊs/
 - 품사: 명사
 - 뜻:
   1. 마지막, 끝
@@ -587,7 +587,7 @@
   - vol8-16 / 기본 대화 1
 - 상태: draft
 
-### schlüssel | /ˈʃlʏsl̩/
+### Schlüssel | /ˈʃlʏsl̩/
 - 품사: 명사
 - 뜻:
   1. 열쇠
@@ -607,7 +607,7 @@
   - vol8-15 / 묶음 단어 1
 - 상태: draft
 
-### schlussfolgerung | /ˈʃlʊsfɔlɡəʁʊŋ/
+### Schlussfolgerung | /ˈʃlʊsfɔlɡəʁʊŋ/
 - 품사: 명사
 - 뜻:
   1. 결론
@@ -636,7 +636,7 @@
   - vol8-16 / 기본 대화 1
 - 상태: draft
 
-### schlussstrich | /ˈʃlʊsʃtʁɪç/
+### Schlussstrich | /ˈʃlʊsʃtʁɪç/
 - 품사: 명사
 - 뜻:
   1. 종지부, 마무리
@@ -644,7 +644,7 @@
   - vol7-18 / 응용 대화 1
 - 상태: draft
 
-### schmerzen | /ˈʃmɛʁtsn̩/
+### Schmerzen | /ˈʃmɛʁtsn̩/
 - 품사: 명사
 - 뜻:
   1. 통증
@@ -725,7 +725,7 @@
   - vol2-06 / 기본 대화 1
 - 상태: draft
 
-### schnitt | /ʃnɪt/
+### Schnitt | /ʃnɪt/
 - 품사: 명사
 - 뜻:
   1. 커트
@@ -733,7 +733,7 @@
   - vol3-13 / 응용 대화 1
 - 상태: draft
 
-### schnittstelle | /ˈʃnɪtʃtɛlə/
+### Schnittstelle | /ˈʃnɪtʃtɛlə/
 - 품사: 명사
 - 뜻:
   1. 접점, 인터페이스
@@ -741,7 +741,7 @@
   - vol5-03 / 기본 대화 1
 - 상태: draft
 
-### schokoladenkuchen | /ʃokoˈlaːdn̩kuːxn̩/
+### Schokoladenkuchen | /ʃokoˈlaːdn̩kuːxn̩/
 - 품사: 명사
 - 뜻:
   1. 초콜릿 케이크
@@ -805,7 +805,7 @@
   - vol8-01 / 응용 대화 1
 - 상태: draft
 
-### schrank | /ʃʁaŋk/
+### Schrank | /ʃʁaŋk/
 - 품사: 명사
 - 뜻:
   1. 옷장, 장롱
@@ -831,7 +831,7 @@
   - vol8-20 / 기본 대화 1
 - 상태: draft
 
-### schreibtisch | /ˈʃʁaɪptɪʃ/
+### Schreibtisch | /ˈʃʁaɪptɪʃ/
 - 품사: 명사
 - 뜻:
   1. 책상
@@ -839,7 +839,7 @@
   - vol4-14 / 기본 대화 1
 - 상태: draft
 
-### schreibtische | /ˈʃʁaɪptɪʃə/
+### Schreibtische | /ˈʃʁaɪptɪʃə/
 - 품사: 명사
 - 뜻:
   1. 책상들
@@ -906,7 +906,7 @@
   - vol4-06 / 기본 대화 1
 - 상태: draft
 
-### schritt | /ʃʁɪt/
+### Schritt | /ʃʁɪt/
 - 품사: 명사
 - 뜻:
   1. 걸음, 단계
@@ -915,7 +915,7 @@
   - vol7-10 / 응용 대화 1
 - 상태: draft
 
-### schritte | /ˈʃʁɪtə/
+### Schritte | /ˈʃʁɪtə/
 - 품사: 명사
 - 뜻:
   1. 단계들
@@ -938,7 +938,7 @@
   - vol6-17 / 기본 대화 1
 - 상태: draft
 
-### schuhe | /ˈʃuːə/
+### Schuhe | /ˈʃuːə/
 - 품사: 명사
 - 뜻:
   1. 신발
@@ -946,7 +946,7 @@
   - vol2-02 / 기본 대화 1
 - 상태: draft
 
-### schuld | /ʃʊlt/
+### Schuld | /ʃʊlt/
 - 품사: 명사
 - 뜻:
   1. 죄, 책임
@@ -964,7 +964,7 @@
   - vol6-19 / 응용 대화 1
 - 상태: draft
 
-### schuldzuweisung | /ˈʃʊlttsuːvaɪzʊŋ/
+### Schuldzuweisung | /ˈʃʊlttsuːvaɪzʊŋ/
 - 품사: 명사
 - 뜻:
   1. 책임 전가
@@ -972,7 +972,7 @@
   - vol7-09 / 기본 대화 1
 - 상태: draft
 
-### schulung | /ˈʃuːlʊŋ/
+### Schulung | /ˈʃuːlʊŋ/
 - 품사: 명사
 - 뜻:
   1. 교육, 연수
@@ -988,7 +988,7 @@
   - vol5-14 / 기본 대화 1
 - 상태: draft
 
-### schulungen | /ˈʃuːlʊŋən/
+### Schulungen | /ˈʃuːlʊŋən/
 - 품사: 명사
 - 뜻:
   1. 교육들
@@ -997,7 +997,7 @@
   - vol7-01 / 응용 대화 1
 - 상태: draft
 
-### schulungsanteil | /ˈʃuːlʊŋsʔantaɪl/
+### Schulungsanteil | /ˈʃuːlʊŋsʔantaɪl/
 - 품사: 명사
 - 뜻:
   1. 교육 비중
@@ -1005,7 +1005,7 @@
   - vol4-12 / 기본 대화 1
 - 상태: draft
 
-### schulungsleistung | /ˈʃuːlʊŋslaɪstʊŋ/
+### Schulungsleistung | /ˈʃuːlʊŋslaɪstʊŋ/
 - 품사: 명사
 - 뜻:
   1. 교육 서비스
@@ -1013,7 +1013,7 @@
   - vol6-20 / 응용 대화 1
 - 상태: draft
 
-### schulz | /ʃʊlts/
+### Schulz | /ʃʊlts/
 - 품사: 고유명사
 - 뜻:
   1. 슐츠
@@ -1022,7 +1022,7 @@
   - vol6-15 / 응용 대화 1
 - 상태: draft
 
-### schüttelfrost | /ˈʃʏtl̩fʁɔst/
+### Schüttelfrost | /ˈʃʏtl̩fʁɔst/
 - 품사: 명사
 - 뜻:
   1. 오한
@@ -1030,7 +1030,7 @@
   - vol1-07 / 기본 대화 1
 - 상태: draft
 
-### schutzmaßnahmen | /ˈʃʊtsmaːsnaːmən/
+### Schutzmaßnahmen | /ˈʃʊtsmaːsnaːmən/
 - 품사: 명사
 - 뜻:
   1. 보호 조치
@@ -1038,7 +1038,7 @@
   - vol6-18 / 응용 대화 1
 - 상태: draft
 
-### schwächen | /ˈʃvɛçn̩/
+### Schwächen | /ˈʃvɛçn̩/
 - 품사: 명사
 - 뜻:
   1. 약점들
@@ -1064,7 +1064,7 @@
   - vol2-05 / 기본 대화 1
 - 상태: draft
 
-### schweiz | /ʃvaɪts/
+### Schweiz | /ʃvaɪts/
 - 품사: 고유명사
 - 뜻:
   1. 스위스
@@ -1072,7 +1072,7 @@
   - vol6-10 / 응용 대화 1
 - 상태: draft
 
-### schweizer | /ˈʃvaɪtsɐ/
+### Schweizer | /ˈʃvaɪtsɐ/
 - 품사: 명사
 - 뜻:
   1. 스위스 프랑
@@ -1098,7 +1098,7 @@
   - vol3-02 / 기본 대화 1
 - 상태: draft
 
-### schwerpunkte | /ˈʃveːɐ̯pʊŋktə/
+### Schwerpunkte | /ˈʃveːɐ̯pʊŋktə/
 - 품사: 명사
 - 뜻:
   1. 중점들
@@ -1132,7 +1132,7 @@
   - vol8-07 / 기본 대화 1
 - 상태: draft
 
-### schwindel | /ˈʃvɪndl̩/
+### Schwindel | /ˈʃvɪndl̩/
 - 품사: 명사
 - 뜻:
   1. 어지럼증
@@ -1215,7 +1215,7 @@
   - vol6-10 / 응용 대화 1
 - 상태: draft
 
-### see | /zeː/
+### See | /zeː/
 - 품사: 명사
 - 뜻:
   1. 호수
@@ -1322,7 +1322,7 @@
   - vol8-16 / 응용 대화 1
 - 상태: draft
 
-### seidel | /ˈzaɪdl̩/
+### Seidel | /ˈzaɪdl̩/
 - 품사: 고유명사
 - 뜻:
   1. 자이델
@@ -1397,7 +1397,7 @@
   - vol8-03 / 응용 대화 1
 - 상태: draft
 
-### seite | /ˈzaɪtə/
+### Seite | /ˈzaɪtə/
 - 품사: 명사
 - 뜻:
   1. 쪽, 면
@@ -1408,7 +1408,7 @@
   - vol6-19 / 기본 대화 1
 - 상태: draft
 
-### seiten | /ˈzaɪtn̩/
+### Seiten | /ˈzaɪtn̩/
 - 품사: 명사
 - 뜻:
   1. 측면들, 양측
@@ -1423,7 +1423,7 @@
   - vol8-18 / 기본 대화 1
 - 상태: draft
 
-### sekunde | /zeˈkʊndə/
+### Sekunde | /zeˈkʊndə/
 - 품사: 명사
 - 뜻:
   1. 초
@@ -1448,7 +1448,7 @@
   - vol7-08 / 기본 대화 1
 - 상태: draft
 
-### selbstbeteiligung | /ˈzɛlpstbətaɪlɪɡʊŋ/
+### Selbstbeteiligung | /ˈzɛlpstbətaɪlɪɡʊŋ/
 - 품사: 명사
 - 뜻:
   1. 자기부담금
@@ -1456,7 +1456,7 @@
   - vol2-13 / 기본 대화 1
 - 상태: draft
 
-### selbstbewertungsformular | /ˈzɛlpstbəvɛʁtʊŋsfɔʁmuˌlaːɐ̯/
+### Selbstbewertungsformular | /ˈzɛlpstbəvɛʁtʊŋsfɔʁmuˌlaːɐ̯/
 - 품사: 명사
 - 뜻:
   1. 자기 평가서
@@ -1478,7 +1478,7 @@
   - vol8-06 / 기본 대화 1
 - 상태: draft
 
-### selbstverständlichkeit | /ˈzɛlpstfɛɐ̯ʃtɛntlɪçkaɪt/
+### Selbstverständlichkeit | /ˈzɛlpstfɛɐ̯ʃtɛntlɪçkaɪt/
 - 품사: 명사
 - 뜻:
   1. 당연한 일
@@ -1526,7 +1526,7 @@
   - vol7-04 / 묶음 단어 1
 - 상태: draft
 
-### seo | /sʌ/
+### Seo | /sʌ/
 - 품사: 고유명사
 - 뜻:
   1. 서
@@ -1536,7 +1536,7 @@
   - vol6-07 / 응용 대화 1
 - 상태: draft
 
-### seoul | /sʌul/
+### Seoul | /sʌul/
 - 품사: 고유명사
 - 뜻:
   1. 서울
@@ -1563,7 +1563,7 @@
   - vol7-01 / 응용 대화 1
 - 상태: draft
 
-### server | /ˈsɛʁvɐ/
+### Server | /ˈsɛʁvɐ/
 - 품사: 명사
 - 뜻:
   1. 서버
@@ -1571,7 +1571,7 @@
   - vol6-14 / 응용 대화 1
 - 상태: draft
 
-### serverprotokolle | /ˈsɛʁvɐpʁotoˌkɔlə/
+### Serverprotokolle | /ˈsɛʁvɐpʁotoˌkɔlə/
 - 품사: 명사
 - 뜻:
   1. 서버 로그
@@ -1579,7 +1579,7 @@
   - vol4-15 / 기본 대화 1
 - 상태: draft
 
-### serviceversprechen | /ˈsɛʁvɪsfɛɐ̯ˌʃpʁɛçn̩/
+### Serviceversprechen | /ˈsɛʁvɪsfɛɐ̯ˌʃpʁɛçn̩/
 - 품사: 명사
 - 뜻:
   1. 서비스 약속
@@ -1611,7 +1611,7 @@
   - vol8-15 / 응용 대화 1
 - 상태: draft
 
-### shuttlebus | /ˈʃatl̩bʊs/
+### Shuttlebus | /ˈʃatl̩bʊs/
 - 품사: 명사
 - 뜻:
   1. 셔틀버스
@@ -2043,7 +2043,7 @@
   - vol7-04 / 응용 대화 1
 - 상태: draft
 
-### sicherheit | /ˈzɪçɐhaɪt/
+### Sicherheit | /ˈzɪçɐhaɪt/
 - 품사: 명사
 - 뜻:
   1. 확신, 안전
@@ -2051,7 +2051,7 @@
   - vol7-08 / 응용 대화 1
 - 상태: draft
 
-### sicherheitshinweise | /ˈzɪçɐhaɪtsˌhɪnvaɪzə/
+### Sicherheitshinweise | /ˈzɪçɐhaɪtsˌhɪnvaɪzə/
 - 품사: 명사
 - 뜻:
   1. 안전 지침
@@ -2059,7 +2059,7 @@
   - vol5-08 / 응용 대화 1
 - 상태: draft
 
-### sicherheitskontrolle | /ˈzɪçɐhaɪtskɔnˌtʁɔlə/
+### Sicherheitskontrolle | /ˈzɪçɐhaɪtskɔnˌtʁɔlə/
 - 품사: 명사
 - 뜻:
   1. 보안 검색
@@ -2087,7 +2087,7 @@
   - vol5-11 / 묶음 단어 2
 - 상태: draft
 
-### sicherungskasten | /ˈzɪçəʁʊŋskastn̩/
+### Sicherungskasten | /ˈzɪçəʁʊŋskastn̩/
 - 품사: 명사
 - 뜻:
   1. 배전함
@@ -2095,7 +2095,7 @@
   - vol3-08 / 기본 대화 1
 - 상태: draft
 
-### sicht | /zɪçt/
+### Sicht | /zɪçt/
 - 품사: 명사
 - 뜻:
   1. 견해, 시야
@@ -2449,7 +2449,7 @@
   - vol8-08 / 묶음 단어 2
 - 상태: draft
 
-### signaturtermin | /zɪɡnaˈtuːɐ̯tɛʁmiːn/
+### Signaturtermin | /zɪɡnaˈtuːɐ̯tɛʁmiːn/
 - 품사: 명사
 - 뜻:
   1. 서명 일정
@@ -2457,7 +2457,7 @@
   - vol6-19 / 응용 대화 1
 - 상태: draft
 
-### sim | /zɪm/
+### Sim | /zɪm/
 - 품사: 명사
 - 뜻:
   1. 유심
@@ -2595,7 +2595,7 @@
   - vol1-13 / 응용 대화 1
 - 상태: draft
 
-### sitzplatz | /ˈzɪtsplats/
+### Sitzplatz | /ˈzɪtsplats/
 - 품사: 명사
 - 뜻:
   1. 좌석
@@ -2604,7 +2604,7 @@
   - vol2-12 / 응용 대화 1
 - 상태: draft
 
-### sitzung | /ˈzɪtsʊŋ/
+### Sitzung | /ˈzɪtsʊŋ/
 - 품사: 명사
 - 뜻:
   1. 회의
@@ -2612,7 +2612,7 @@
   - vol7-18 / 기본 대화 1
 - 상태: draft
 
-### skalierbarkeit | /skaliːɐ̯ˈbaːɐ̯kaɪt/
+### Skalierbarkeit | /skaliːɐ̯ˈbaːɐ̯kaɪt/
 - 품사: 명사
 - 뜻:
   1. 확장성
@@ -2620,7 +2620,7 @@
   - vol6-14 / 응용 대화 1
 - 상태: draft
 
-### skonto | /ˈskɔnto/
+### Skonto | /ˈskɔnto/
 - 품사: 명사
 - 뜻:
   1. 즉시 할인
@@ -2629,7 +2629,7 @@
   - vol6-11 / 기본 대화 1
 - 상태: draft
 
-### slack | /slɛk/
+### Slack | /slɛk/
 - 품사: 고유명사
 - 뜻:
   1. 슬랙
@@ -2716,7 +2716,7 @@
   - vol5-13 / 응용 대화 1
 - 상태: draft
 
-### sofa | /ˈzoːfa/
+### Sofa | /ˈzoːfa/
 - 품사: 명사
 - 뜻:
   1. 소파
@@ -2766,7 +2766,7 @@
   - vol8-17 / 응용 대화 1
 - 상태: draft
 
-### software | /ˈzɔftvɛːɐ̯/
+### Software | /ˈzɔftvɛːɐ̯/
 - 품사: 명사
 - 뜻:
   1. 소프트웨어
@@ -2782,7 +2782,7 @@
   - vol6-09 / 응용 대화 1
 - 상태: draft
 
-### sohn | /zoːn/
+### Sohn | /zoːn/
 - 품사: 명사
 - 뜻:
   1. 아들
@@ -2919,7 +2919,7 @@
   - vol8-20 / 응용 대화 1
 - 상태: draft
 
-### sommer | /ˈzɔmɐ/
+### Sommer | /ˈzɔmɐ/
 - 품사: 고유명사
 - 뜻:
   1. 조머
@@ -2936,7 +2936,7 @@
   - vol7-12 / 기본 대화 1
 - 상태: draft
 
-### sonderausstellung | /ˈzɔndɐʔaʊsʃtɛlʊŋ/
+### Sonderausstellung | /ˈzɔndɐʔaʊsʃtɛlʊŋ/
 - 품사: 명사
 - 뜻:
   1. 특별전
@@ -2956,7 +2956,7 @@
   - vol8-13 / 응용 대화 1
 - 상태: draft
 
-### sonderschichten | /ˈzɔndɐʃɪçtn̩/
+### Sonderschichten | /ˈzɔndɐʃɪçtn̩/
 - 품사: 명사
 - 뜻:
   1. 특별 근무조
@@ -2964,7 +2964,7 @@
   - vol6-02 / 응용 대화 1
 - 상태: draft
 
-### sonderverpackung | /ˈzɔndɐfɛɐ̯ˌpakʊŋ/
+### Sonderverpackung | /ˈzɔndɐfɛɐ̯ˌpakʊŋ/
 - 품사: 명사
 - 뜻:
   1. 특수 포장
@@ -2981,7 +2981,7 @@
   - vol1-11 / 응용 대화 1
 - 상태: draft
 
-### sonntag | /ˈzɔntaːk/
+### Sonntag | /ˈzɔntaːk/
 - 품사: 명사
 - 뜻:
   1. 일요일
@@ -3000,7 +3000,7 @@
   - vol8-19 / 기본 대화 1
 - 상태: draft
 
-### sora | /ˈzoːʁa/
+### Sora | /ˈzoːʁa/
 - 품사: 고유명사
 - 뜻:
   1. 소라
@@ -3008,7 +3008,7 @@
   - vol1-09 / 응용 대화 1
 - 상태: draft
 
-### sorge | /ˈzɔʁɡə/
+### Sorge | /ˈzɔʁɡə/
 - 품사: 명사
 - 뜻:
   1. 걱정
@@ -3042,7 +3042,7 @@
   - vol6-06 / 응용 대화 1
 - 상태: draft
 
-### sortiment | /zɔʁtiˈmɛnt/
+### Sortiment | /zɔʁtiˈmɛnt/
 - 품사: 명사
 - 뜻:
   1. 품목 구성
@@ -3075,7 +3075,7 @@
   - vol6-16 / 기본 대화 1
 - 상태: draft
 
-### spalte | /ˈʃpaltə/
+### Spalte | /ˈʃpaltə/
 - 품사: 명사
 - 뜻:
   1. 열
@@ -3092,7 +3092,7 @@
   - vol8-16 / 응용 대화 1
 - 상태: draft
 
-### spaß | /ʃpaːs/
+### Spaß | /ʃpaːs/
 - 품사: 명사
 - 뜻:
   1. 즐거움, 재미
@@ -3170,7 +3170,7 @@
   - vol5-01 / 응용 대화 1
 - 상태: draft
 
-### speisekarte | /ˈʃpaɪzəkartə/
+### Speisekarte | /ˈʃpaɪzəkartə/
 - 품사: 명사
 - 뜻:
   1. 메뉴판
@@ -3186,7 +3186,7 @@
   - vol6-06 / 기본 대화 1
 - 상태: draft
 
-### sperrmüll | /ˈʃpɛʁmʏl/
+### Sperrmüll | /ˈʃpɛʁmʏl/
 - 품사: 명사
 - 뜻:
   1. 큰 쓰레기
@@ -3203,7 +3203,7 @@
   - vol3-15 / 기본 대화 1
 - 상태: draft
 
-### spielraum | /ˈʃpiːlʁaʊm/
+### Spielraum | /ˈʃpiːlʁaʊm/
 - 품사: 명사
 - 뜻:
   1. 조정 여지
@@ -3221,7 +3221,7 @@
   - vol3-15 / 응용 대화 1
 - 상태: draft
 
-### spitzen | /ˈʃpɪtsn̩/
+### Spitzen | /ˈʃpɪtsn̩/
 - 품사: 명사
 - 뜻:
   1. 끝머리
@@ -3237,7 +3237,7 @@
   - vol3-06 / 기본 대화 1
 - 상태: draft
 
-### sport | /ʃpɔʁt/
+### Sport | /ʃpɔʁt/
 - 품사: 명사
 - 뜻:
   1. 운동
@@ -3323,7 +3323,7 @@
   - vol5-02 / 묶음 단어 1
 - 상태: draft
 
-### stadt | /ʃtat/
+### Stadt | /ʃtat/
 - 품사: 명사
 - 뜻:
   1. 도시
@@ -3333,7 +3333,7 @@
   - vol2-06 / 응용 대화 1
 - 상태: draft
 
-### stadtführung | /ˈʃtatfyːʁʊŋ/
+### Stadtführung | /ˈʃtatfyːʁʊŋ/
 - 품사: 명사
 - 뜻:
   1. 시내 투어
@@ -3341,7 +3341,7 @@
   - vol2-16 / 기본 대화 1
 - 상태: draft
 
-### stadtmitte | /ˈʃtatmɪtə/
+### Stadtmitte | /ˈʃtatmɪtə/
 - 품사: 명사
 - 뜻:
   1. 시내 중심
@@ -3349,7 +3349,7 @@
   - vol1-04 / 응용 대화 1
 - 상태: draft
 
-### stadtmuseum | /ˈʃtatmuˌzeːʊm/
+### Stadtmuseum | /ˈʃtatmuˌzeːʊm/
 - 품사: 명사
 - 뜻:
   1. 시립 박물관
@@ -3357,7 +3357,7 @@
   - vol1-03 / 기본 대화 1
 - 상태: draft
 
-### stadtpark | /ˈʃtatpaʁk/
+### Stadtpark | /ˈʃtatpaʁk/
 - 품사: 명사
 - 뜻:
   1. 시립 공원
@@ -3365,7 +3365,7 @@
   - vol2-11 / 응용 대화 1
 - 상태: draft
 
-### stadtplan | /ˈʃtatplaːn/
+### Stadtplan | /ˈʃtatplaːn/
 - 품사: 명사
 - 뜻:
   1. 시내 지도
@@ -3373,7 +3373,7 @@
   - vol2-14 / 응용 대화 1
 - 상태: draft
 
-### staffel | /ˈʃtafl̩/
+### Staffel | /ˈʃtafl̩/
 - 품사: 명사
 - 뜻:
   1. 구간, 단계
@@ -3381,7 +3381,7 @@
   - vol6-09 / 기본 대화 1
 - 상태: draft
 
-### staffelpreise | /ˈʃtafl̩pʁaɪzə/
+### Staffelpreise | /ˈʃtafl̩pʁaɪzə/
 - 품사: 명사
 - 뜻:
   1. 구간별 가격
@@ -3389,7 +3389,7 @@
   - vol6-09 / 응용 대화 1
 - 상태: draft
 
-### staffelung | /ˈʃtafəlʊŋ/
+### Staffelung | /ˈʃtafəlʊŋ/
 - 품사: 명사
 - 뜻:
   1. 단계별 배분
@@ -3397,7 +3397,7 @@
   - vol6-17 / 기본 대화 1
 - 상태: draft
 
-### stahlpreis | /ˈʃtaːlpʁaɪs/
+### Stahlpreis | /ˈʃtaːlpʁaɪs/
 - 품사: 명사
 - 뜻:
   1. 철강 가격
@@ -3416,7 +3416,7 @@
   - vol8-10 / 응용 대화 1
 - 상태: draft
 
-### stand | /ʃtant/
+### Stand | /ʃtant/
 - 품사: 명사
 - 뜻:
   1. 상태
@@ -3437,7 +3437,7 @@
   - vol7-15 / 응용 대화 1
 - 상태: draft
 
-### standard | /ˈʃtandaʁt/
+### Standard | /ˈʃtandaʁt/
 - 품사: 명사
 - 뜻:
   1. 기준
@@ -3445,7 +3445,7 @@
   - vol6-11 / 기본 대화 1
 - 상태: draft
 
-### stände | /ˈʃtɛndə/
+### Stände | /ˈʃtɛndə/
 - 품사: 명사
 - 뜻:
   1. 부스들
@@ -3469,7 +3469,7 @@
   - vol7-06 / 응용 대화 1
 - 상태: draft
 
-### standpunkt | /ˈʃtantpʊŋkt/
+### Standpunkt | /ˈʃtantpʊŋkt/
 - 품사: 명사
 - 뜻:
   1. 관점, 입장
@@ -3477,7 +3477,7 @@
   - vol8-11 / 응용 대화 1
 - 상태: draft
 
-### standpunkte | /ˈʃtantpʊŋktə/
+### Standpunkte | /ˈʃtantpʊŋktə/
 - 품사: 명사
 - 뜻:
   1. 입장들
@@ -3543,7 +3543,7 @@
   - vol8-16 / 응용 대화 1
 - 상태: draft
 
-### start | /ʃtaʁt/
+### Start | /ʃtaʁt/
 - 품사: 명사
 - 뜻:
   1. 시작
@@ -3580,7 +3580,7 @@
   - vol7-16 / 기본 대화 1
 - 상태: draft
 
-### starttermin | /ˈʃtaʁttɛʁmiːn/
+### Starttermin | /ˈʃtaʁttɛʁmiːn/
 - 품사: 명사
 - 뜻:
   1. 시작일
@@ -3589,7 +3589,7 @@
   - vol7-16 / 기본 대화 1
 - 상태: draft
 
-### station | /ʃtaˈtsi̯oːn/
+### Station | /ʃtaˈtsi̯oːn/
 - 품사: 명사
 - 뜻:
   1. 역
@@ -3598,7 +3598,7 @@
   - vol2-14 / 응용 대화 1
 - 상태: draft
 
-### stationen | /ʃtaˈtsi̯oːnən/
+### Stationen | /ʃtaˈtsi̯oːnən/
 - 품사: 명사
 - 뜻:
   1. 역들
@@ -3641,7 +3641,7 @@
   - vol3-02 / 응용 대화 1
 - 상태: draft
 
-### steckdose | /ˈʃtɛkdoːzə/
+### Steckdose | /ˈʃtɛkdoːzə/
 - 품사: 명사
 - 뜻:
   1. 콘센트
@@ -3707,7 +3707,7 @@
   - vol2-11 / 응용 대화 1
 - 상태: draft
 
-### steigerung | /ˈʃtaɪɡəʁʊŋ/
+### Steigerung | /ˈʃtaɪɡəʁʊŋ/
 - 품사: 명사
 - 뜻:
   1. 상승, 인상
@@ -3724,7 +3724,7 @@
   - vol6-17 / 기본 대화 1
 - 상태: draft
 
-### stelle | /ˈʃtɛlə/
+### Stelle | /ˈʃtɛlə/
 - 품사: 명사
 - 뜻:
   1. 자리, 곳
@@ -3790,7 +3790,7 @@
   - vol8-03 / 기본 대화 1
 - 상태: draft
 
-### stich | /ʃtɪç/
+### Stich | /ʃtɪç/
 - 품사: 명사
 - 뜻:
   1. 저버림, 결함
@@ -3799,7 +3799,7 @@
   - vol7-04 / 응용 대화 1
 - 상태: draft
 
-### stichprobe | /ˈʃtɪçpʁoːbə/
+### Stichprobe | /ˈʃtɪçpʁoːbə/
 - 품사: 명사
 - 뜻:
   1. 표본 검사
@@ -3855,7 +3855,7 @@
   - vol8-19 / 기본 대화 1
 - 상태: draft
 
-### stock | /ʃtɔk/
+### Stock | /ʃtɔk/
 - 품사: 명사
 - 뜻:
   1. 층
@@ -3907,7 +3907,7 @@
   - vol7-13 / 기본 대화 1
 - 상태: draft
 
-### strafe | /ˈʃtʁaːfə/
+### Strafe | /ˈʃtʁaːfə/
 - 품사: 명사
 - 뜻:
   1. 위약금, 벌금
@@ -3918,7 +3918,7 @@
   - vol6-19 / 응용 대화 1
 - 상태: draft
 
-### strafen | /ˈʃtʁaːfn̩/
+### Strafen | /ˈʃtʁaːfn̩/
 - 품사: 명사
 - 뜻:
   1. 위약금들
@@ -3926,7 +3926,7 @@
   - vol6-12 / 기본 대화 1
 - 상태: draft
 
-### strafklausel | /ˈʃtʁaːfklɔɪzl̩/
+### Strafklausel | /ˈʃtʁaːfklɔɪzl̩/
 - 품사: 명사
 - 뜻:
   1. 위약 조항
@@ -3934,7 +3934,7 @@
   - vol6-12 / 응용 대화 1
 - 상태: draft
 
-### straße | /ˈʃtʁaːsə/
+### Straße | /ˈʃtʁaːsə/
 - 품사: 명사
 - 뜻:
   1. 길, 거리
@@ -3943,7 +3943,7 @@
   - vol2-14 / 응용 대화 1
 - 상태: draft
 
-### straßenrand | /ˈʃtʁaːsn̩ʁant/
+### Straßenrand | /ˈʃtʁaːsn̩ʁant/
 - 품사: 명사
 - 뜻:
   1. 길가
@@ -3951,7 +3951,7 @@
   - vol3-07 / 응용 대화 1
 - 상태: draft
 
-### strategie | /ʃtʁateˈɡiː/
+### Strategie | /ʃtʁateˈɡiː/
 - 품사: 명사
 - 뜻:
   1. 전략
@@ -3959,7 +3959,7 @@
   - vol7-17 / 응용 대화 1
 - 상태: draft
 
-### streit | /ʃtʁaɪt/
+### Streit | /ʃtʁaɪt/
 - 품사: 명사
 - 뜻:
   1. 다툼, 분쟁
@@ -3991,7 +3991,7 @@
   - vol1-10 / 응용 대화 1
 - 상태: draft
 
-### strom | /ʃtʁoːm/
+### Strom | /ʃtʁoːm/
 - 품사: 명사
 - 뜻:
   1. 전기
@@ -3999,7 +3999,7 @@
   - vol3-08 / 기본 대화 1
 - 상태: draft
 
-### struktur | /ʃtʁʊkˈtuːɐ̯/
+### Struktur | /ʃtʁʊkˈtuːɐ̯/
 - 품사: 명사
 - 뜻:
   1. 구조
@@ -4023,7 +4023,7 @@
   - vol4-13 / 응용 대화 1
 - 상태: draft
 
-### stück | /ʃtʏk/
+### Stück | /ʃtʏk/
 - 품사: 명사
 - 뜻:
   1. 개, 조각
@@ -4038,7 +4038,7 @@
   - vol7-01 / 기본 대화 1
 - 상태: draft
 
-### stückpreis | /ˈʃtʏkpʁaɪs/
+### Stückpreis | /ˈʃtʏkpʁaɪs/
 - 품사: 명사
 - 뜻:
   1. 단가
@@ -4050,7 +4050,7 @@
   - vol6-20 / 기본 대화 1
 - 상태: draft
 
-### studentenausweis | /ʃtuˈdɛntn̩ʔaʊsvaɪs/
+### Studentenausweis | /ʃtuˈdɛntn̩ʔaʊsvaɪs/
 - 품사: 명사
 - 뜻:
   1. 학생증
@@ -4058,7 +4058,7 @@
   - vol2-15 / 기본 대화 1
 - 상태: draft
 
-### studentenrabatt | /ʃtuˈdɛntn̩ʁabat/
+### Studentenrabatt | /ʃtuˈdɛntn̩ʁabat/
 - 품사: 명사
 - 뜻:
   1. 학생 할인
@@ -4066,7 +4066,7 @@
   - vol2-15 / 기본 대화 1
 - 상태: draft
 
-### studie | /ˈʃtuːdi̯ə/
+### Studie | /ˈʃtuːdi̯ə/
 - 품사: 명사
 - 뜻:
   1. 연구
@@ -4076,7 +4076,7 @@
   - vol8-10 / 응용 대화 1
 - 상태: draft
 
-### stufe | /ˈʃtuːfə/
+### Stufe | /ˈʃtuːfə/
 - 품사: 명사
 - 뜻:
   1. 단계
@@ -4085,7 +4085,7 @@
   - vol6-05 / 기본 대화 1
 - 상태: draft
 
-### stunde | /ˈʃtʊndə/
+### Stunde | /ˈʃtʊndə/
 - 품사: 명사
 - 뜻:
   1. 시간
@@ -4095,7 +4095,7 @@
   - vol4-15 / 응용 대화 1
 - 상태: draft
 
-### stunden | /ˈʃtʊndn̩/
+### Stunden | /ˈʃtʊndn̩/
 - 품사: 명사
 - 뜻:
   1. 시간들
@@ -4110,7 +4110,7 @@
   - vol7-06 / 기본 대화 1
 - 상태: draft
 
-### stundennachweise | /ˈʃtʊndn̩naːxvaɪzə/
+### Stundennachweise | /ˈʃtʊndn̩naːxvaɪzə/
 - 품사: 명사
 - 뜻:
   1. 작업 시간 증빙
@@ -4159,7 +4159,7 @@
   - vol7-16 / 기본 대화 1
 - 상태: draft
 
-### summe | /ˈzʊmə/
+### Summe | /ˈzʊmə/
 - 품사: 명사
 - 뜻:
   1. 합계, 금액
@@ -4168,7 +4168,7 @@
   - vol6-17 / 응용 대화 1
 - 상태: draft
 
-### summen | /ˈzʊmən/
+### Summen | /ˈzʊmən/
 - 품사: 명사
 - 뜻:
   1. 합계들
@@ -4186,7 +4186,7 @@
   - vol1-14 / 기본 대화 1
 - 상태: draft
 
-### support | /səˈpɔʁt/
+### Support | /səˈpɔʁt/
 - 품사: 명사
 - 뜻:
   1. 지원
@@ -4202,7 +4202,7 @@
   - vol5-04 / 묶음 단어 1
 - 상태: draft
 
-### system | /zʏsˈteːm/
+### System | /zʏsˈteːm/
 - 품사: 명사
 - 뜻:
   1. 시스템
@@ -4213,7 +4213,7 @@
   - vol7-15 / 응용 대화 1
 - 상태: draft
 
-### systeme | /zʏsˈteːmə/
+### Systeme | /zʏsˈteːmə/
 - 품사: 명사
 - 뜻:
   1. 시스템들
@@ -4221,7 +4221,7 @@
   - vol4-15 / 기본 대화 1
 - 상태: draft
 
-### szenarien | /stseˈnaːʁiən/
+### Szenarien | /stseˈnaːʁiən/
 - 품사: 명사
 - 뜻:
   1. 시나리오들

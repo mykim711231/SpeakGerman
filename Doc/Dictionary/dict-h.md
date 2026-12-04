@@ -2,7 +2,7 @@
 
 단어 수: 124
 
-### haar | /haːɐ̯/
+### Haar | /haːɐ̯/
 - 품사: 명사
 - 뜻:
   1. 머리카락
@@ -10,7 +10,7 @@
   - vol3-13 / 응용 대화 1
 - 상태: draft
 
-### haare | /ˈhaːʁə/
+### Haare | /ˈhaːʁə/
 - 품사: 명사
 - 뜻:
   1. 머리카락(복수)
@@ -18,7 +18,7 @@
   - vol3-13 / 응용 대화 1
 - 상태: draft
 
-### haarschnitt | /ˈhaːɐ̯ˌʃnɪt/
+### Haarschnitt | /ˈhaːɐ̯ˌʃnɪt/
 - 품사: 명사
 - 뜻:
   1. 커트, 이발
@@ -242,7 +242,7 @@
   - vol4-08 / 묶음 단어 2
 - 상태: draft
 
-### hafermilch | /ˈhaːfɐˌmɪlç/
+### Hafermilch | /ˈhaːfɐˌmɪlç/
 - 품사: 명사
 - 뜻:
   1. 귀리 우유
@@ -250,7 +250,7 @@
   - vol1-01 / 응용 대화 1
 - 상태: draft
 
-### haftung | /ˈhaftʊŋ/
+### Haftung | /ˈhaftʊŋ/
 - 품사: 명사
 - 뜻:
   1. 책임
@@ -258,7 +258,7 @@
   - vol6-18 / 응용 대화 1
 - 상태: draft
 
-### haftungsgrenze | /ˈhaftʊŋsˌɡʁɛnt͡sə/
+### Haftungsgrenze | /ˈhaftʊŋsˌɡʁɛnt͡sə/
 - 품사: 명사
 - 뜻:
   1. 책임 한도
@@ -266,7 +266,7 @@
   - vol6-18 / 기본 대화 1
 - 상태: draft
 
-### haftungsklauseln | /ˈhaftʊŋsˌklaʊ̯zl̩n/
+### Haftungsklauseln | /ˈhaftʊŋsˌklaʊ̯zl̩n/
 - 품사: 명사
 - 뜻:
   1. 책임 조항들
@@ -274,7 +274,7 @@
   - vol4-09 / 기본 대화 1
 - 상태: draft
 
-### haftungsobergrenze | /ˈhaftʊŋsˌoːbɐɡʁɛnt͡sə/
+### Haftungsobergrenze | /ˈhaftʊŋsˌoːbɐɡʁɛnt͡sə/
 - 품사: 명사
 - 뜻:
   1. 책임 상한
@@ -334,7 +334,7 @@
   - vol7-19 / 응용 대화 1
 - 상태: draft
 
-### hälfte | /ˈhɛlftə/
+### Hälfte | /ˈhɛlftə/
 - 품사: 명사
 - 뜻:
   1. 절반
@@ -382,7 +382,7 @@
   - vol1-09 / 묶음 단어 2
 - 상태: draft
 
-### halsschmerzen | /ˈhalsˌʃmɛʁt͡sn̩/
+### Halsschmerzen | /ˈhalsˌʃmɛʁt͡sn̩/
 - 품사: 명사
 - 뜻:
   1. 인후통, 목 통증
@@ -472,7 +472,7 @@
   - vol2-10 / 묶음 단어 2
 - 상태: draft
 
-### hamburg | /ˈhambʊʁk/
+### Hamburg | /ˈhambʊʁk/
 - 품사: 명사
 - 뜻:
   1. 함부르크
@@ -482,7 +482,7 @@
   - vol4-17 / 응용 대화 1
 - 상태: draft
 
-### han | /han/
+### Han | /han/
 - 품사: 명사
 - 뜻:
   1. 한(성씨)
@@ -491,7 +491,7 @@
   - vol6-06 / 응용 대화 1
 - 상태: draft
 
-### hand | /hant/
+### Hand | /hant/
 - 품사: 명사
 - 뜻:
   1. 손
@@ -500,7 +500,7 @@
   - vol8-09 / 기본 대화 1
 - 상태: draft
 
-### handbücher | /ˈhantˌbyːçɐ/
+### Handbücher | /ˈhantˌbyːçɐ/
 - 품사: 명사
 - 뜻:
   1. 매뉴얼들
@@ -508,7 +508,7 @@
   - vol5-08 / 응용 대화 1
 - 상태: draft
 
-### handbüchern | /ˈhantˌbyːçɐn/
+### Handbüchern | /ˈhantˌbyːçɐn/
 - 품사: 명사
 - 뜻:
   1. 매뉴얼들
@@ -516,7 +516,7 @@
   - vol5-08 / 응용 대화 1
 - 상태: draft
 
-### hände | /ˈhɛndə/
+### Hände | /ˈhɛndə/
 - 품사: 명사
 - 뜻:
   1. 손들
@@ -534,7 +534,7 @@
   - vol6-06 / 기본 대화 1
 - 상태: draft
 
-### handgepäck | /ˈhantɡəˌpɛk/
+### Handgepäck | /ˈhantɡəˌpɛk/
 - 품사: 명사
 - 뜻:
   1. 기내 수하물
@@ -543,7 +543,7 @@
   - vol2-02 / 응용 대화 1
 - 상태: draft
 
-### handwerker | /ˈhantˌvɛʁkɐ/
+### Handwerker | /ˈhantˌvɛʁkɐ/
 - 품사: 명사
 - 뜻:
   1. 기술자, 수리공
@@ -552,7 +552,7 @@
   - vol3-09 / 응용 대화 1
 - 상태: draft
 
-### handy | /ˈhɛndi/
+### Handy | /ˈhɛndi/
 - 품사: 명사
 - 뜻:
   1. 휴대폰
@@ -562,7 +562,7 @@
   - vol4-16 / 기본 대화 1
 - 상태: draft
 
-### handynummer | /ˈhɛndiˌnʊmɐ/
+### Handynummer | /ˈhɛndiˌnʊmɐ/
 - 품사: 명사
 - 뜻:
   1. 휴대폰 번호
@@ -570,7 +570,7 @@
   - vol3-04 / 응용 대화 1
 - 상태: draft
 
-### handytarif | /ˈhɛndiˌtaʁiːf/
+### Handytarif | /ˈhɛndiˌtaʁiːf/
 - 품사: 명사
 - 뜻:
   1. 휴대폰 요금제
@@ -578,7 +578,7 @@
   - vol3-04 / 기본 대화 1
 - 상태: draft
 
-### handzeichen | /ˈhantˌt͡saɪ̯çn̩/
+### Handzeichen | /ˈhantˌt͡saɪ̯çn̩/
 - 품사: 명사
 - 뜻:
   1. 수신호, 손들기
@@ -704,7 +704,7 @@
   - vol5-12 / 기본 대화 1
 - 상태: draft
 
-### hauptbahnhof | /ˈhaʊ̯ptbaːnˌhoːf/
+### Hauptbahnhof | /ˈhaʊ̯ptbaːnˌhoːf/
 - 품사: 명사
 - 뜻:
   1. 중앙역
@@ -724,7 +724,7 @@
   - vol5-02 / 응용 대화 1
 - 상태: draft
 
-### hauptteil | /ˈhaʊ̯ptˌtaɪ̯l/
+### Hauptteil | /ˈhaʊ̯ptˌtaɪ̯l/
 - 품사: 명사
 - 뜻:
   1. 본론, 주요 부분
@@ -732,7 +732,7 @@
   - vol8-08 / 응용 대화 1
 - 상태: draft
 
-### hauptziel | /ˈhaʊ̯ptˌt͡siːl/
+### Hauptziel | /ˈhaʊ̯ptˌt͡siːl/
 - 품사: 명사
 - 뜻:
   1. 주 목표
@@ -740,7 +740,7 @@
   - vol5-10 / 기본 대화 1
 - 상태: draft
 
-### haus | /haʊ̯s/
+### Haus | /haʊ̯s/
 - 품사: 명사
 - 뜻:
   1. 집
@@ -750,7 +750,7 @@
   - vol3-10 / 응용 대화 1
 - 상태: draft
 
-### hause | /ˈhaʊ̯zə/
+### Hause | /ˈhaʊ̯zə/
 - 품사: 명사
 - 뜻:
   1. 집(에)
@@ -763,7 +763,7 @@
   - vol4-16 / 응용 대화 1
 - 상태: draft
 
-### hausflur | /ˈhaʊ̯sˌfluːɐ̯/
+### Hausflur | /ˈhaʊ̯sˌfluːɐ̯/
 - 품사: 명사
 - 뜻:
   1. 현관, 계단 통로
@@ -771,7 +771,7 @@
   - vol3-18 / 기본 대화 1
 - 상태: draft
 
-### hausordnung | /ˈhaʊ̯sˌʔɔʁdnʊŋ/
+### Hausordnung | /ˈhaʊ̯sˌʔɔʁdnʊŋ/
 - 품사: 명사
 - 뜻:
   1. 건물 관리 규정
@@ -779,7 +779,7 @@
   - vol3-01 / 응용 대화 1
 - 상태: draft
 
-### hausverwaltung | /ˈhaʊ̯sfɛɐ̯ˌvaltʊŋ/
+### Hausverwaltung | /ˈhaʊ̯sfɛɐ̯ˌvaltʊŋ/
 - 품사: 명사
 - 뜻:
   1. 관리사무소
@@ -795,7 +795,7 @@
   - vol8-09 / 기본 대화 1
 - 상태: draft
 
-### hefte | /ˈhɛftə/
+### Hefte | /ˈhɛftə/
 - 품사: 명사
 - 뜻:
   1. 교재들, 공책들
@@ -846,7 +846,7 @@
   - vol7-17 / 응용 대화 1
 - 상태: draft
 
-### heizung | /ˈhaɪ̯t͡sʊŋ/
+### Heizung | /ˈhaɪ̯t͡sʊŋ/
 - 품사: 명사
 - 뜻:
   1. 난방
@@ -870,7 +870,7 @@
   - vol7-13 / 응용 대화 1
 - 상태: draft
 
-### hemd | /hɛmt/
+### Hemd | /hɛmt/
 - 품사: 명사
 - 뜻:
   1. 셔츠
@@ -895,7 +895,7 @@
   - vol2-02 / 기본 대화 1
 - 상태: draft
 
-### herbst | /hɛʁpst/
+### Herbst | /hɛʁpst/
 - 품사: 명사
 - 뜻:
   1. 가을
@@ -903,7 +903,7 @@
   - vol1-11 / 응용 대화 1
 - 상태: draft
 
-### herr | /hɛʁ/
+### Herr | /hɛʁ/
 - 품사: 명사
 - 뜻:
   1. 씨, 신사
@@ -981,7 +981,7 @@
   - vol7-14 / 기본 대화 1
 - 상태: draft
 
-### herren | /ˈhɛʁən/
+### Herren | /ˈhɛʁən/
 - 품사: 명사
 - 뜻:
   1. 신사들
@@ -989,7 +989,7 @@
   - vol8-01 / 기본 대화 1
 - 상태: draft
 
-### herrn | /hɛʁn/
+### Herrn | /hɛʁn/
 - 품사: 명사
 - 뜻:
   1. ~씨(남성 경칭)
@@ -1199,7 +1199,7 @@
   - vol8-05 / 응용 대화 1
 - 상태: draft
 
-### hilfe | /ˈhɪlfə/
+### Hilfe | /ˈhɪlfə/
 - 품사: 명사
 - 뜻:
   1. 도움
@@ -1295,7 +1295,7 @@
   - vol1-04 / 기본 대화 1
 - 상태: draft
 
-### hinweis | /ˈhɪnˌvaɪ̯s/
+### Hinweis | /ˈhɪnˌvaɪ̯s/
 - 품사: 명사
 - 뜻:
   1. 안내, 알림
@@ -1364,7 +1364,7 @@
   - vol8-12 / 기본 대화 1
 - 상태: draft
 
-### hochstuhl | /ˈhoːxˌʃtuːl/
+### Hochstuhl | /ˈhoːxˌʃtuːl/
 - 품사: 명사
 - 뜻:
   1. 높은 의자, 유아용 의자
@@ -1372,7 +1372,7 @@
   - vol1-02 / 응용 대화 1
 - 상태: draft
 
-### hof | /hoːf/
+### Hof | /hoːf/
 - 품사: 명사
 - 뜻:
   1. 안뜰, 마당
@@ -1424,7 +1424,7 @@
   - vol5-13 / 기본 대화 1
 - 상태: draft
 
-### höhe | /ˈhøːə/
+### Höhe | /ˈhøːə/
 - 품사: 명사
 - 뜻:
   1. 높이, 금액
@@ -1467,7 +1467,7 @@
   - vol4-05 / 응용 대화 1
 - 상태: draft
 
-### homeoffice | /ˈhɔmˌʔɔfɪs/
+### Homeoffice | /ˈhɔmˌʔɔfɪs/
 - 품사: 명사
 - 뜻:
   1. 재택근무
@@ -1505,7 +1505,7 @@
   - vol8-09 / 기본 대화 1
 - 상태: draft
 
-### hotel | /hoˈtɛl/
+### Hotel | /hoˈtɛl/
 - 품사: 명사
 - 뜻:
   1. 호텔
@@ -1519,7 +1519,7 @@
   - vol4-17 / 응용 대화 1
 - 상태: draft
 
-### hotelbuchung | /hoˈtɛlˌbuːxʊŋ/
+### Hotelbuchung | /hoˈtɛlˌbuːxʊŋ/
 - 품사: 명사
 - 뜻:
   1. 호텔 예약
@@ -1527,7 +1527,7 @@
   - vol4-17 / 응용 대화 1
 - 상태: draft
 
-### hotelzimmer | /hoˈtɛlˌt͡sɪmɐ/
+### Hotelzimmer | /hoˈtɛlˌt͡sɪmɐ/
 - 품사: 명사
 - 뜻:
   1. 호텔 방
@@ -1551,7 +1551,7 @@
   - vol3-16 / 기본 대화 1
 - 상태: draft
 
-### hunger | /ˈhʊŋɐ/
+### Hunger | /ˈhʊŋɐ/
 - 품사: 명사
 - 뜻:
   1. 배고픔
@@ -1559,7 +1559,7 @@
   - vol1-14 / 기본 대화 1
 - 상태: draft
 
-### husten | /ˈhuːstn̩/
+### Husten | /ˈhuːstn̩/
 - 품사: 명사
 - 뜻:
   1. 기침

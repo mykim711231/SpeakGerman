@@ -2,7 +2,7 @@
 
 단어 수: 253
 
-### b | /beː/
+### B | /beː/
 - 품사: 명사
 - 뜻:
   1. B (게이트·좌석 표기)
@@ -12,7 +12,7 @@
   - vol8-14 / 응용 대화 1
 - 상태: draft
 
-### b12 | /beː ˈtsvœlf/
+### B12 | /beː ˈtsvœlf/
 - 품사: 명사
 - 뜻:
   1. B12 (게이트 표기)
@@ -20,7 +20,7 @@
   - vol2-03 / 응용 대화 1
 - 상태: draft
 
-### b7 | /beː ˈziːbn̩/
+### B7 | /beː ˈziːbn̩/
 - 품사: 명사
 - 뜻:
   1. B7 (게이트 표기)
@@ -28,7 +28,7 @@
   - vol2-01 / 기본 대화 1
 - 상태: draft
 
-### bäcker | /ˈbɛkɐ/
+### Bäcker | /ˈbɛkɐ/
 - 품사: 명사
 - 뜻:
   1. 빵집, 제과점
@@ -36,7 +36,7 @@
   - vol3-10 / 응용 대화 1
 - 상태: draft
 
-### backstation | /ˈbakʃtaˌtsi̯oːn/
+### Backstation | /ˈbakʃtaˌtsi̯oːn/
 - 품사: 명사
 - 뜻:
   1. 빵 코너, 제빵 코너
@@ -44,7 +44,7 @@
   - vol3-11 / 기본 대화 1
 - 상태: draft
 
-### bahn | /baːn/
+### Bahn | /baːn/
 - 품사: 명사
 - 뜻:
   1. 철도, 지하철
@@ -57,7 +57,7 @@
   - vol2-14 / 응용 대화 1
 - 상태: draft
 
-### bahnhof | /ˈbaːnhoːf/
+### Bahnhof | /ˈbaːnhoːf/
 - 품사: 명사
 - 뜻:
   1. 역, 기차역
@@ -65,7 +65,7 @@
   - vol2-17 / 기본 대화 1
 - 상태: draft
 
-### bahnsteig | /ˈbaːnʃtaɪk/
+### Bahnsteig | /ˈbaːnʃtaɪk/
 - 품사: 명사
 - 뜻:
   1. 승강장, 플랫폼
@@ -73,7 +73,7 @@
   - vol1-04 / 기본 대화 1
 - 상태: draft
 
-### balkon | /balˈkɔŋ/
+### Balkon | /balˈkɔŋ/
 - 품사: 명사
 - 뜻:
   1. 발코니
@@ -81,7 +81,7 @@
   - vol3-01 / 기본 대화 1
 - 상태: draft
 
-### band | /bant/
+### Band | /bant/
 - 품사: 명사
 - 뜻:
   1. 벨트, 컨베이어 벨트
@@ -93,7 +93,7 @@
   - vol3-15 / 응용 대화 1
 - 상태: draft
 
-### bank | /baŋk/
+### Bank | /baŋk/
 - 품사: 명사
 - 뜻:
   1. 벤치
@@ -103,7 +103,7 @@
   - vol3-06 / 응용 대화 1
 - 상태: draft
 
-### bankbürgschaft | /ˈbaŋkbʏʁkʃaft/
+### Bankbürgschaft | /ˈbaŋkbʏʁkʃaft/
 - 품사: 명사
 - 뜻:
   1. 은행 보증(서)
@@ -111,7 +111,7 @@
   - vol6-11 / 응용 대화 1
 - 상태: draft
 
-### banking | /ˈbɛŋkɪŋ/
+### Banking | /ˈbɛŋkɪŋ/
 - 품사: 명사
 - 뜻:
   1. 뱅킹, 은행 거래
@@ -119,7 +119,7 @@
   - vol3-05 / 응용 대화 1
 - 상태: draft
 
-### bankkarte | /ˈbaŋkˌkaʁtə/
+### Bankkarte | /ˈbaŋkˌkaʁtə/
 - 품사: 명사
 - 뜻:
   1. 은행 카드
@@ -139,7 +139,7 @@
   - vol3-12 / 응용 대화 1
 - 상태: draft
 
-### bargeld | /ˈbaːɐ̯ɡɛlt/
+### Bargeld | /ˈbaːɐ̯ɡɛlt/
 - 품사: 명사
 - 뜻:
   1. 현금
@@ -155,7 +155,7 @@
   - vol8-02 / 응용 대화 1
 - 상태: draft
 
-### basis | /ˈbaːzɪs/
+### Basis | /ˈbaːzɪs/
 - 품사: 명사
 - 뜻:
   1. 기반, 토대
@@ -169,7 +169,7 @@
   - vol8-13 / 기본 대화 1
 - 상태: draft
 
-### basiszins | /ˈbaːzɪsˌtsɪns/
+### Basiszins | /ˈbaːzɪsˌtsɪns/
 - 품사: 명사
 - 뜻:
   1. 기준 금리
@@ -185,7 +185,7 @@
   - vol1-10 / 묶음 단어 1
 - 상태: draft
 
-### bauchschmerzen | /ˈbaʊ̯xˌʃmɛʁtsn̩/
+### Bauchschmerzen | /ˈbaʊ̯xˌʃmɛʁtsn̩/
 - 품사: 명사
 - 뜻:
   1. 복통
@@ -209,7 +209,7 @@
   - vol8-15 / 기본 대화 1
 - 상태: draft
 
-### bauer | /ˈbaʊ̯ɐ/
+### Bauer | /ˈbaʊ̯ɐ/
 - 품사: 고유명사
 - 뜻:
   1. 바우어 (성)
@@ -220,7 +220,7 @@
   - vol6-13 / 응용 대화 1
 - 상태: draft
 
-### baumann | /ˈbaʊ̯man/
+### Baumann | /ˈbaʊ̯man/
 - 품사: 고유명사
 - 뜻:
   1. 바우만 (성)
@@ -229,7 +229,7 @@
   - vol7-02 / 응용 대화 1
 - 상태: draft
 
-### bauteile | /ˈbaʊ̯ˌtaɪ̯lə/
+### Bauteile | /ˈbaʊ̯ˌtaɪ̯lə/
 - 품사: 명사
 - 뜻:
   1. 부품들
@@ -238,7 +238,7 @@
   - vol6-06 / 기본 대화 1
 - 상태: draft
 
-### bauteilen | /ˈbaʊ̯ˌtaɪ̯lən/
+### Bauteilen | /ˈbaʊ̯ˌtaɪ̯lən/
 - 품사: 명사
 - 뜻:
   1. 부품들
@@ -304,7 +304,7 @@
   - vol3-06 / 응용 대화 1
 - 상태: draft
 
-### bearbeitung | /bəˈʔaʁbaɪ̯tʊŋ/
+### Bearbeitung | /bəˈʔaʁbaɪ̯tʊŋ/
 - 품사: 명사
 - 뜻:
   1. 처리
@@ -320,7 +320,7 @@
   - vol5-14 / 묶음 단어 1
 - 상태: draft
 
-### becken | /ˈbɛkn̩/
+### Becken | /ˈbɛkn̩/
 - 품사: 명사
 - 뜻:
   1. 세면대, 대야
@@ -328,7 +328,7 @@
   - vol3-08 / 응용 대화 1
 - 상태: draft
 
-### bedarf | /bəˈdaʁf/
+### Bedarf | /bəˈdaʁf/
 - 품사: 명사
 - 뜻:
   1. 수요, 필요
@@ -365,7 +365,7 @@
   - vol7-17 / 기본 대화 1
 - 상태: draft
 
-### bedenken | /bəˈdɛŋkn̩/
+### Bedenken | /bəˈdɛŋkn̩/
 - 품사: 명사
 - 뜻:
   1. 우려, 염려
@@ -386,7 +386,7 @@
   - vol7-17 / 응용 대화 1
 - 상태: draft
 
-### bedingungen | /bəˈdɪŋʊŋən/
+### Bedingungen | /bəˈdɪŋʊŋən/
 - 품사: 명사
 - 뜻:
   1. 조건들
@@ -463,7 +463,7 @@
   - vol5-06 / 응용 대화 1
 - 상태: draft
 
-### beginn | /bəˈɡɪn/
+### Beginn | /bəˈɡɪn/
 - 품사: 명사
 - 뜻:
   1. 시작, 개시
@@ -549,7 +549,7 @@
   - vol8-10 / 기본 대화 1
 - 상태: draft
 
-### begründung | /bəˈɡʁʏndʊŋ/
+### Begründung | /bəˈɡʁʏndʊŋ/
 - 품사: 명사
 - 뜻:
   1. 근거, 이유
@@ -583,7 +583,7 @@
   - vol7-11 / 기본 대화 1
 - 상태: draft
 
-### behandlung | /bəˈhandlʊŋ/
+### Behandlung | /bəˈhandlʊŋ/
 - 품사: 명사
 - 뜻:
   1. 치료, 처리
@@ -591,7 +591,7 @@
   - vol7-10 / 응용 대화 1
 - 상태: draft
 
-### behauptung | /bəˈhaʊ̯ptʊŋ/
+### Behauptung | /bəˈhaʊ̯ptʊŋ/
 - 품사: 명사
 - 뜻:
   1. 주장
@@ -790,7 +790,7 @@
   - vol4-10 / 묶음 단어 2
 - 상태: draft
 
-### beispiel | /ˈbaɪ̯ˌʃpiːl/
+### Beispiel | /ˈbaɪ̯ˌʃpiːl/
 - 품사: 명사
 - 뜻:
   1. 예, 보기
@@ -800,7 +800,7 @@
   - vol8-10 / 응용 대화 1
 - 상태: draft
 
-### beispiele | /ˈbaɪ̯ˌʃpiːlə/
+### Beispiele | /ˈbaɪ̯ˌʃpiːlə/
 - 품사: 명사
 - 뜻:
   1. 예들, 보기들
@@ -886,7 +886,7 @@
   - vol7-06 / 응용 대화 1
 - 상태: draft
 
-### belege | /bəˈleːɡə/
+### Belege | /bəˈleːɡə/
 - 품사: 명사
 - 뜻:
   1. 증빙 서류, 영수증
@@ -967,7 +967,7 @@
   - vol7-09 / 기본 대화 1
 - 상태: draft
 
-### beratung | /bəˈʁaːtʊŋ/
+### Beratung | /bəˈʁaːtʊŋ/
 - 품사: 명사
 - 뜻:
   1. 상담, 조언
@@ -1071,7 +1071,7 @@
   - vol7-05 / 응용 대화 1
 - 상태: draft
 
-### berger | /ˈbɛʁɡɐ/
+### Berger | /ˈbɛʁɡɐ/
 - 품사: 고유명사
 - 뜻:
   1. 베르거 (성)
@@ -1084,7 +1084,7 @@
   - vol7-04 / 기본 대화 1
 - 상태: draft
 
-### bericht | /bəˈʁɪçt/
+### Bericht | /bəˈʁɪçt/
 - 품사: 명사
 - 뜻:
   1. 보고서, 보고
@@ -1101,7 +1101,7 @@
   - vol8-10 / 응용 대화 1
 - 상태: draft
 
-### berichte | /bəˈʁɪçtə/
+### Berichte | /bəˈʁɪçtə/
 - 품사: 명사
 - 뜻:
   1. 보고서들
@@ -1126,7 +1126,7 @@
   - vol7-02 / 묶음 단어 1
 - 상태: draft
 
-### berichtsrhythmus | /bəˈʁɪçtsˌʁʏtmʊs/
+### Berichtsrhythmus | /bəˈʁɪçtsˌʁʏtmʊs/
 - 품사: 명사
 - 뜻:
   1. 보고 주기
@@ -1134,7 +1134,7 @@
   - vol6-17 / 응용 대화 1
 - 상태: draft
 
-### berichtsweg | /bəˈʁɪçtsˌveːk/
+### Berichtsweg | /bəˈʁɪçtsˌveːk/
 - 품사: 명사
 - 뜻:
   1. 보고 경로
@@ -1142,7 +1142,7 @@
   - vol5-10 / 응용 대화 1
 - 상태: draft
 
-### berlin | /bɛʁˈliːn/
+### Berlin | /bɛʁˈliːn/
 - 품사: 고유명사
 - 뜻:
   1. 베를린
@@ -1164,7 +1164,7 @@
   - vol8-17 / 묶음 단어 2
 - 상태: draft
 
-### berufstätige | /bəˈʁuːfsˌtɛːtɪɡə/
+### Berufstätige | /bəˈʁuːfsˌtɛːtɪɡə/
 - 품사: 명사
 - 뜻:
   1. 직장인
@@ -1199,7 +1199,7 @@
   - vol6-15 / 응용 대화 1
 - 상태: draft
 
-### bescheid | /bəˈʃaɪ̯t/
+### Bescheid | /bəˈʃaɪ̯t/
 - 품사: 명사
 - 뜻:
   1. 알림, 통지
@@ -1235,7 +1235,7 @@
   - vol1-01 / 묶음 단어 2
 - 상태: draft
 
-### bescheinigung | /bəˈʃaɪ̯nɪɡʊŋ/
+### Bescheinigung | /bəˈʃaɪ̯nɪɡʊŋ/
 - 품사: 명사
 - 뜻:
   1. 확인서, 증명서
@@ -1261,7 +1261,7 @@
   - vol8-15 / 기본 대화 1
 - 상태: draft
 
-### beschluss | /bəˈʃlʊs/
+### Beschluss | /bəˈʃlʊs/
 - 품사: 명사
 - 뜻:
   1. 결의, 결정
@@ -1269,7 +1269,7 @@
   - vol5-15 / 응용 대화 1
 - 상태: draft
 
-### beschlüsse | /bəˈʃlʏsə/
+### Beschlüsse | /bəˈʃlʏsə/
 - 품사: 명사
 - 뜻:
   1. 결의들, 결정들
@@ -1312,7 +1312,7 @@
   - vol5-08 / 묶음 단어 2
 - 상태: draft
 
-### beschwerden | /bəˈʃveːɐ̯dn̩/
+### Beschwerden | /bəˈʃveːɐ̯dn̩/
 - 품사: 명사
 - 뜻:
   1. 불편, 증상, 불만
@@ -1384,7 +1384,7 @@
   - vol7-10 / 응용 대화 1
 - 상태: draft
 
-### besprechung | /bəˈʃpʁɛçʊŋ/
+### Besprechung | /bəˈʃpʁɛçʊŋ/
 - 품사: 명사
 - 뜻:
   1. 회의, 논의
@@ -1515,7 +1515,7 @@
   - vol8-02 / 기본 대화 1
 - 상태: draft
 
-### bestätigung | /bəˈʃtɛːtɪɡʊŋ/
+### Bestätigung | /bəˈʃtɛːtɪɡʊŋ/
 - 품사: 명사
 - 뜻:
   1. 확인, 확인서
@@ -1555,7 +1555,7 @@
   - vol6-09 / 기본 대화 1
 - 상태: draft
 
-### bestellnummer | /bəˈʃtɛlˌnʊmɐ/
+### Bestellnummer | /bəˈʃtɛlˌnʊmɐ/
 - 품사: 명사
 - 뜻:
   1. 주문 번호
@@ -1564,7 +1564,7 @@
   - vol3-18 / 응용 대화 1
 - 상태: draft
 
-### bestellsystem | /bəˈʃtɛlzʏsˌteːm/
+### Bestellsystem | /bəˈʃtɛlzʏsˌteːm/
 - 품사: 명사
 - 뜻:
   1. 주문 시스템
@@ -1572,7 +1572,7 @@
   - vol4-15 / 기본 대화 1
 - 상태: draft
 
-### bestellung | /bəˈʃtɛlʊŋ/
+### Bestellung | /bəˈʃtɛlʊŋ/
 - 품사: 명사
 - 뜻:
   1. 주문
@@ -1586,7 +1586,7 @@
   - vol7-06 / 기본 대화 1
 - 상태: draft
 
-### bestellungen | /bəˈʃtɛlʊŋən/
+### Bestellungen | /bəˈʃtɛlʊŋən/
 - 품사: 명사
 - 뜻:
   1. 주문들, 주문량
@@ -1644,7 +1644,7 @@
   - vol1-18 / 응용 대화 1
 - 상태: draft
 
-### beteiligten | /bəˈtaɪ̯lɪçtn̩/
+### Beteiligten | /bəˈtaɪ̯lɪçtn̩/
 - 품사: 명사
 - 뜻:
   1. 참여자들
@@ -1652,7 +1652,7 @@
   - vol5-11 / 기본 대화 1
 - 상태: draft
 
-### beteiligung | /bəˈtaɪ̯lɪɡʊŋ/
+### Beteiligung | /bəˈtaɪ̯lɪɡʊŋ/
 - 품사: 명사
 - 뜻:
   1. 참여, 참가
@@ -1670,7 +1670,7 @@
   - vol8-19 / 묶음 단어 2
 - 상태: draft
 
-### betrag | /bəˈtʁaːk/
+### Betrag | /bəˈtʁaːk/
 - 품사: 명사
 - 뜻:
   1. 금액
@@ -1681,7 +1681,7 @@
   - vol6-11 / 기본 대화 1
 - 상태: draft
 
-### beträge | /bəˈtʁɛːɡə/
+### Beträge | /bəˈtʁɛːɡə/
 - 품사: 명사
 - 뜻:
   1. 금액들
@@ -1718,7 +1718,7 @@
   - vol6-14 / 기본 대화 1
 - 상태: draft
 
-### betreuung | /bəˈtʁɔɪ̯ʊŋ/
+### Betreuung | /bəˈtʁɔɪ̯ʊŋ/
 - 품사: 명사
 - 뜻:
   1. 돌봄, 관리, 담당
@@ -1726,7 +1726,7 @@
   - vol5-09 / 기본 대화 1
 - 상태: draft
 
-### betrieb | /bəˈtʁiːp/
+### Betrieb | /bəˈtʁiːp/
 - 품사: 명사
 - 뜻:
   1. 운영
@@ -1735,7 +1735,7 @@
   - vol4-12 / 기본 대화 1
 - 상태: draft
 
-### betriebe | /bəˈtʁiːbə/
+### Betriebe | /bəˈtʁiːbə/
 - 품사: 명사
 - 뜻:
   1. 사업체들, 기업들
@@ -1743,7 +1743,7 @@
   - vol6-14 / 기본 대화 1
 - 상태: draft
 
-### betriebshaftpflichtversicherung | /bəˈtʁiːpsˌhaftpflɪçtfɛɐ̯ˌzɪçəʁʊŋ/
+### Betriebshaftpflichtversicherung | /bəˈtʁiːpsˌhaftpflɪçtfɛɐ̯ˌzɪçəʁʊŋ/
 - 품사: 명사
 - 뜻:
   1. 기업 배상 책임 보험
@@ -1751,7 +1751,7 @@
   - vol6-18 / 기본 대화 1
 - 상태: draft
 
-### betriebsrat | /bəˈtʁiːpsˌʁaːt/
+### Betriebsrat | /bəˈtʁiːpsˌʁaːt/
 - 품사: 명사
 - 뜻:
   1. 직원 대표(위원회)
@@ -1843,7 +1843,7 @@
   - vol7-15 / 기본 대화 1
 - 상태: draft
 
-### bewertungen | /bəˈveːɐ̯tʊŋən/
+### Bewertungen | /bəˈveːɐ̯tʊŋən/
 - 품사: 명사
 - 뜻:
   1. 평가들, 후기
@@ -1898,7 +1898,7 @@
   - vol3-18 / 기본 대화 1
 - 상태: draft
 
-### beziehung | /bəˈtsiːʊŋ/
+### Beziehung | /bəˈtsiːʊŋ/
 - 품사: 명사
 - 뜻:
   1. 관계
@@ -1932,7 +1932,7 @@
   - vol6-07 / 기본 대화 1
 - 상태: draft
 
-### bildschirm | /ˈbɪltˌʃɪʁm/
+### Bildschirm | /ˈbɪltˌʃɪʁm/
 - 품사: 명사
 - 뜻:
   1. 화면, 모니터
@@ -2400,7 +2400,7 @@
   - vol8-09 / 응용 대화 1
 - 상태: draft
 
-### blick | /blɪk/
+### Blick | /blɪk/
 - 품사: 명사
 - 뜻:
   1. 시선, 눈길, 관심
@@ -2417,7 +2417,7 @@
   - vol7-20 / 기본 대화 1
 - 상태: draft
 
-### blickkontakt | /ˈblɪkˌkɔntakt/
+### Blickkontakt | /ˈblɪkˌkɔntakt/
 - 품사: 명사
 - 뜻:
   1. 눈맞춤
@@ -2450,7 +2450,7 @@
   - vol1-19 / 주요 단어
 - 상태: draft
 
-### blumen | /ˈbluːmən/
+### Blumen | /ˈbluːmən/
 - 품사: 명사
 - 뜻:
   1. 꽃들
@@ -2458,7 +2458,7 @@
   - vol1-19 / 기본 대화 1
 - 상태: draft
 
-### board | /bɔːɐ̯t/
+### Board | /bɔːɐ̯t/
 - 품사: 명사
 - 뜻:
   1. 게시판, 보드
@@ -2466,7 +2466,7 @@
   - vol5-16 / 응용 대화 1
 - 상태: draft
 
-### boarding | /ˈbɔːɐ̯dɪŋ/
+### Boarding | /ˈbɔːɐ̯dɪŋ/
 - 품사: 명사
 - 뜻:
   1. 탑승
@@ -2474,7 +2474,7 @@
   - vol2-20 / 응용 대화 1
 - 상태: draft
 
-### boden | /ˈboːdn̩/
+### Boden | /ˈboːdn̩/
 - 품사: 명사
 - 뜻:
   1. 바닥
@@ -2483,7 +2483,7 @@
   - vol3-08 / 기본 대화 1
 - 상태: draft
 
-### bord | /bɔʁt/
+### Bord | /bɔʁt/
 - 품사: 명사
 - 뜻:
   1. 기내, 배 위
@@ -2491,7 +2491,7 @@
   - vol2-20 / 응용 대화 1
 - 상태: draft
 
-### bordkarte | /ˈbɔʁtˌkaʁtə/
+### Bordkarte | /ˈbɔʁtˌkaʁtə/
 - 품사: 명사
 - 뜻:
   1. 탑승권
@@ -2499,7 +2499,7 @@
   - vol2-01 / 응용 대화 1
 - 상태: draft
 
-### botschaft | /ˈboːtʃaft/
+### Botschaft | /ˈboːtʃaft/
 - 품사: 명사
 - 뜻:
   1. 대사관
@@ -2508,7 +2508,7 @@
   - vol2-17 / 응용 대화 1
 - 상태: draft
 
-### brandenburger | /ˈbʁandn̩ˌbʊʁɡɐ/
+### Brandenburger | /ˈbʁandn̩ˌbʊʁɡɐ/
 - 품사: 고유명사
 - 뜻:
   1. 브란덴부르크(의)
@@ -2516,7 +2516,7 @@
   - vol2-14 / 기본 대화 1
 - 상태: draft
 
-### brandt | /bʁant/
+### Brandt | /bʁant/
 - 품사: 고유명사
 - 뜻:
   1. 브란트 (성)
@@ -2631,7 +2631,7 @@
   - vol7-04 / 기본 대화 1
 - 상태: draft
 
-### braun | /bʁaʊ̯n/
+### Braun | /bʁaʊ̯n/
 - 품사: 고유명사
 - 뜻:
   1. 브라운 (성)
@@ -2673,7 +2673,7 @@
   - vol2-10 / 묶음 단어 2
 - 상태: draft
 
-### brot | /bʁoːt/
+### Brot | /bʁoːt/
 - 품사: 명사
 - 뜻:
   1. 빵
@@ -2681,7 +2681,7 @@
   - vol3-11 / 기본 대화 1
 - 상태: draft
 
-### brücke | /ˈbʁʏkə/
+### Brücke | /ˈbʁʏkə/
 - 품사: 명사
 - 뜻:
   1. 다리
@@ -2689,7 +2689,7 @@
   - vol1-19 / 응용 대화 1
 - 상태: draft
 
-### brunnen | /ˈbʁʊnən/
+### Brunnen | /ˈbʁʊnən/
 - 품사: 명사
 - 뜻:
   1. 분수대, 우물
@@ -2697,7 +2697,7 @@
   - vol1-20 / 응용 대화 1
 - 상태: draft
 
-### buch | /buːx/
+### Buch | /buːx/
 - 품사: 명사
 - 뜻:
   1. 책
@@ -2721,7 +2721,7 @@
   - vol4-17 / 응용 대화 1
 - 상태: draft
 
-### buchhaltung | /ˈbuːxˌhaltʊŋ/
+### Buchhaltung | /ˈbuːxˌhaltʊŋ/
 - 품사: 명사
 - 뜻:
   1. 회계(팀)
@@ -2729,7 +2729,7 @@
   - vol5-15 / 기본 대화 1
 - 상태: draft
 
-### buchung | /ˈbuːxʊŋ/
+### Buchung | /ˈbuːxʊŋ/
 - 품사: 명사
 - 뜻:
   1. 예약
@@ -2740,7 +2740,7 @@
   - vol2-20 / 응용 대화 1
 - 상태: draft
 
-### budget | /byˈdʒeː/
+### Budget | /byˈdʒeː/
 - 품사: 명사
 - 뜻:
   1. 예산
@@ -2753,7 +2753,7 @@
   - vol8-15 / 기본 대화 1
 - 상태: draft
 
-### budgetfrage | /byˈdʒeːˌfʁaːɡə/
+### Budgetfrage | /byˈdʒeːˌfʁaːɡə/
 - 품사: 명사
 - 뜻:
   1. 예산 문제
@@ -2761,7 +2761,7 @@
   - vol5-13 / 응용 대화 1
 - 상태: draft
 
-### budgets | /byˈdʒeːs/
+### Budgets | /byˈdʒeːs/
 - 품사: 명사
 - 뜻:
   1. 예산
@@ -2769,7 +2769,7 @@
   - vol6-16 / 기본 대화 1
 - 상태: draft
 
-### budgetverteilung | /byˈdʒeːfɛɐ̯ˌtaɪ̯lʊŋ/
+### Budgetverteilung | /byˈdʒeːfɛɐ̯ˌtaɪ̯lʊŋ/
 - 품사: 명사
 - 뜻:
   1. 예산 배분
@@ -2777,7 +2777,7 @@
   - vol5-13 / 기본 대화 1
 - 상태: draft
 
-### bühne | /ˈbyːnə/
+### Bühne | /ˈbyːnə/
 - 품사: 명사
 - 뜻:
   1. 무대
@@ -2801,7 +2801,7 @@
   - vol5-04 / 기본 대화 1
 - 상태: draft
 
-### büro | /byˈʁoː/
+### Büro | /byˈʁoː/
 - 품사: 명사
 - 뜻:
   1. 사무실
@@ -2809,7 +2809,7 @@
   - vol4-16 / 기본 대화 1
 - 상태: draft
 
-### bürotage | /byˈʁoːˌtaːɡə/
+### Bürotage | /byˈʁoːˌtaːɡə/
 - 품사: 명사
 - 뜻:
   1. 출근일, 사무실 근무일
@@ -2817,7 +2817,7 @@
   - vol4-16 / 응용 대화 1
 - 상태: draft
 
-### butter | /ˈbʊtɐ/
+### Butter | /ˈbʊtɐ/
 - 품사: 명사
 - 뜻:
   1. 버터

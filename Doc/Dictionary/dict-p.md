@@ -21,7 +21,7 @@
   - vol3-20 / 묶음 단어 1
 - 상태: draft
 
-### paket | /paˈkeːt/
+### Paket | /paˈkeːt/
 - 품사: 명사
 - 뜻:
   1. 소포, 택배
@@ -31,7 +31,7 @@
   - vol6-01 / 응용 대화 1
 - 상태: draft
 
-### pakete | /paˈkeːtə/
+### Pakete | /paˈkeːtə/
 - 품사: 명사
 - 뜻:
   1. 묶음들, 소포들
@@ -39,7 +39,7 @@
   - vol5-03 / 응용 대화 1
 - 상태: draft
 
-### pankow | /ˈpaŋkoː/
+### Pankow | /ˈpaŋkoː/
 - 품사: 명사
 - 뜻:
   1. 판코(베를린 지명)
@@ -47,7 +47,7 @@
   - vol1-04 / 응용 대화 1
 - 상태: draft
 
-### paragraphen | /paʁaˈɡʁaːfn̩/
+### Paragraphen | /paʁaˈɡʁaːfn̩/
 - 품사: 명사
 - 뜻:
   1. 조항(들)
@@ -64,7 +64,7 @@
   - vol6-10 / 응용 대화 1
 - 상태: draft
 
-### park | /paʁk/
+### Park | /paʁk/
 - 품사: 명사
 - 뜻:
   1. 공원
@@ -75,7 +75,7 @@
   - vol6-06 / 기본 대화 1
 - 상태: draft
 
-### parkplatzes | /ˈpaʁkplat͡səs/
+### Parkplatzes | /ˈpaʁkplat͡səs/
 - 품사: 명사
 - 뜻:
   1. 주차 자리(의)
@@ -83,7 +83,7 @@
   - vol3-19 / 응용 대화 1
 - 상태: draft
 
-### partnerschaft | /ˈpaʁtnɐʃaft/
+### Partnerschaft | /ˈpaʁtnɐʃaft/
 - 품사: 명사
 - 뜻:
   1. 파트너십, 동업 관계
@@ -91,7 +91,7 @@
   - vol6-13 / 기본 대화 1
 - 상태: draft
 
-### pass | /pas/
+### Pass | /pas/
 - 품사: 명사
 - 뜻:
   1. 여권
@@ -191,7 +191,7 @@
   - vol7-17 / 응용 대화 1
 - 상태: draft
 
-### passwort | /ˈpasvɔʁt/
+### Passwort | /ˈpasvɔʁt/
 - 품사: 명사
 - 뜻:
   1. 비밀번호
@@ -200,7 +200,7 @@
   - vol2-07 / 기본 대화 1
 - 상태: draft
 
-### pdf | /ˌpeːdeːˈɛf/
+### Pdf | /ˌpeːdeːˈɛf/
 - 품사: 명사
 - 뜻:
   1. PDF
@@ -208,7 +208,7 @@
   - vol6-20 / 응용 대화 1
 - 상태: draft
 
-### penicillin | /ˌpɛnitsiˈliːn/
+### Penicillin | /ˌpɛnitsiˈliːn/
 - 품사: 명사
 - 뜻:
   1. 페니실린
@@ -253,7 +253,7 @@
   - vol8-07 / 기본 대화 1
 - 상태: draft
 
-### person | /pɛʁˈzoːn/
+### Person | /pɛʁˈzoːn/
 - 품사: 명사
 - 뜻:
   1. 사람, 인원
@@ -263,7 +263,7 @@
   - vol2-16 / 기본 대화 1
 - 상태: draft
 
-### personalausweis | /pɛʁzoˈnaːlʔaʊsvaɪs/
+### Personalausweis | /pɛʁzoˈnaːlʔaʊsvaɪs/
 - 품사: 명사
 - 뜻:
   1. 신분증
@@ -271,7 +271,7 @@
   - vol3-06 / 기본 대화 1
 - 상태: draft
 
-### personalbudget | /pɛʁzoˈnaːlbydʒe/
+### Personalbudget | /pɛʁzoˈnaːlbydʒe/
 - 품사: 명사
 - 뜻:
   1. 인건비 예산
@@ -279,7 +279,7 @@
   - vol4-12 / 응용 대화 1
 - 상태: draft
 
-### personen | /pɛʁˈzoːnən/
+### Personen | /pɛʁˈzoːnən/
 - 품사: 명사
 - 뜻:
   1. 사람들, 인원
@@ -305,7 +305,7 @@
   - vol7-19 / 기본 대화 1
 - 상태: draft
 
-### pfand | /pfant/
+### Pfand | /pfant/
 - 품사: 명사
 - 뜻:
   1. 보증금, 담보
@@ -313,7 +313,7 @@
   - vol2-15 / 응용 대화 1
 - 상태: draft
 
-### pflege | /ˈpfleːɡə/
+### Pflege | /ˈpfleːɡə/
 - 품사: 명사
 - 뜻:
   1. 관리, 돌봄
@@ -329,7 +329,7 @@
   - vol7-19 / 주요 단어
 - 상태: draft
 
-### phase | /ˈfaːzə/
+### Phase | /ˈfaːzə/
 - 품사: 명사
 - 뜻:
   1. 단계, 국면
@@ -338,7 +338,7 @@
   - vol8-14 / 기본 대화 1
 - 상태: draft
 
-### phasen | /ˈfaːzn̩/
+### Phasen | /ˈfaːzn̩/
 - 품사: 명사
 - 뜻:
   1. 단계들
@@ -346,7 +346,7 @@
   - vol8-14 / 기본 대화 1
 - 상태: draft
 
-### pilotkosten | /piˈloːtkɔstn̩/
+### Pilotkosten | /piˈloːtkɔstn̩/
 - 품사: 명사
 - 뜻:
   1. 시범 비용
@@ -354,7 +354,7 @@
   - vol6-13 / 응용 대화 1
 - 상태: draft
 
-### pilotphase | /piˈloːtfaːzə/
+### Pilotphase | /piˈloːtfaːzə/
 - 품사: 명사
 - 뜻:
   1. 시범 단계
@@ -362,7 +362,7 @@
   - vol6-13 / 응용 대화 1
 - 상태: draft
 
-### pilotprojekt | /piˈloːtpʁojɛkt/
+### Pilotprojekt | /piˈloːtpʁojɛkt/
 - 품사: 명사
 - 뜻:
   1. 시범 프로젝트
@@ -370,7 +370,7 @@
   - vol5-04 / 응용 대화 1
 - 상태: draft
 
-### pizza | /ˈpɪtsa/
+### Pizza | /ˈpɪtsa/
 - 품사: 명사
 - 뜻:
   1. 피자
@@ -379,7 +379,7 @@
   - vol1-14 / 응용 대화 1
 - 상태: draft
 
-### plan | /plaːn/
+### Plan | /plaːn/
 - 품사: 명사
 - 뜻:
   1. 계획, 좌석표
@@ -416,7 +416,7 @@
   - vol8-20 / 주요 단어
 - 상태: draft
 
-### planung | /ˈplaːnʊŋ/
+### Planung | /ˈplaːnʊŋ/
 - 품사: 명사
 - 뜻:
   1. 계획, 기획
@@ -425,7 +425,7 @@
   - vol8-10 / 기본 대화 1
 - 상태: draft
 
-### planungssicherheit | /ˈplaːnʊŋszɪçɐhaɪt/
+### Planungssicherheit | /ˈplaːnʊŋszɪçɐhaɪt/
 - 품사: 명사
 - 뜻:
   1. 계획 안정성
@@ -433,7 +433,7 @@
   - vol6-15 / 기본 대화 1
 - 상태: draft
 
-### plastik | /ˈplastɪk/
+### Plastik | /ˈplastɪk/
 - 품사: 명사
 - 뜻:
   1. 플라스틱
@@ -441,7 +441,7 @@
   - vol3-07 / 기본 대화 1
 - 상태: draft
 
-### plastikmüll | /ˈplastɪkmʏl/
+### Plastikmüll | /ˈplastɪkmʏl/
 - 품사: 명사
 - 뜻:
   1. 플라스틱 쓰레기
@@ -449,7 +449,7 @@
   - vol3-07 / 기본 대화 1
 - 상태: draft
 
-### plattform | /ˈplatfɔʁm/
+### Plattform | /ˈplatfɔʁm/
 - 품사: 명사
 - 뜻:
   1. 플랫폼
@@ -458,7 +458,7 @@
   - vol6-14 / 응용 대화 1
 - 상태: draft
 
-### platz | /plat͡s/
+### Platz | /plat͡s/
 - 품사: 명사
 - 뜻:
   1. 자리, 장소
@@ -468,7 +468,7 @@
   - vol3-17 / 기본 대화 1
 - 상태: draft
 
-### plätze | /ˈplɛt͡sə/
+### Plätze | /ˈplɛt͡sə/
 - 품사: 명사
 - 뜻:
   1. 자리들, 좌석들
@@ -479,7 +479,7 @@
   - vol3-16 / 응용 대화 1
 - 상태: draft
 
-### polizei | /poliˈt͡saɪ/
+### Polizei | /poliˈt͡saɪ/
 - 품사: 명사
 - 뜻:
   1. 경찰
@@ -487,7 +487,7 @@
   - vol2-17 / 응용 대화 1
 - 상태: draft
 
-### pool | /puːl/
+### Pool | /puːl/
 - 품사: 명사
 - 뜻:
   1. 수영장
@@ -495,7 +495,7 @@
   - vol2-08 / 기본 대화 1
 - 상태: draft
 
-### portemonnaie | /pɔʁtəmɔˈneː/
+### Portemonnaie | /pɔʁtəmɔˈneː/
 - 품사: 명사
 - 뜻:
   1. 지갑
@@ -503,7 +503,7 @@
   - vol2-17 / 응용 대화 1
 - 상태: draft
 
-### position | /poziˈt͡si̯oːn/
+### Position | /poziˈt͡si̯oːn/
 - 품사: 명사
 - 뜻:
   1. 항목, 위치
@@ -513,7 +513,7 @@
   - vol7-14 / 응용 대화 1
 - 상태: draft
 
-### positionen | /poziˈt͡si̯oːnən/
+### Positionen | /poziˈt͡si̯oːnən/
 - 품사: 명사
 - 뜻:
   1. 항목들
@@ -532,7 +532,7 @@
   - vol7-09 / 묶음 단어 2
 - 상태: draft
 
-### post | /pɔst/
+### Post | /pɔst/
 - 품사: 명사
 - 뜻:
   1. 우편
@@ -541,7 +541,7 @@
   - vol3-20 / 응용 대화 1
 - 상태: draft
 
-### posten | /ˈpɔstn̩/
+### Posten | /ˈpɔstn̩/
 - 품사: 명사
 - 뜻:
   1. 항목
@@ -554,7 +554,7 @@
   - vol6-08 / 응용 대화 1
 - 상태: draft
 
-### potenzial | /potɛnˈt͡si̯aːl/
+### Potenzial | /potɛnˈt͡si̯aːl/
 - 품사: 명사
 - 뜻:
   1. 잠재력
@@ -570,7 +570,7 @@
   - vol5-11 / 기본 대화 1
 - 상태: draft
 
-### präsentation | /pʁɛzɛntaˈt͡si̯oːn/
+### Präsentation | /pʁɛzɛntaˈt͡si̯oːn/
 - 품사: 명사
 - 뜻:
   1. 발표, 프레젠테이션
@@ -588,7 +588,7 @@
   - vol8-20 / 기본 대화 1
 - 상태: draft
 
-### präsentationsprobe | /pʁɛzɛntaˈt͡si̯oːnspʁoːbə/
+### Präsentationsprobe | /pʁɛzɛntaˈt͡si̯oːnspʁoːbə/
 - 품사: 명사
 - 뜻:
   1. 발표 리허설
@@ -596,7 +596,7 @@
   - vol8-19 / 기본 대화 1
 - 상태: draft
 
-### praxis | /ˈpʁaksɪs/
+### Praxis | /ˈpʁaksɪs/
 - 품사: 명사
 - 뜻:
   1. (의원) 병원, 진료소
@@ -620,7 +620,7 @@
   - vol8-06 / 주요 단어
 - 상태: draft
 
-### preis | /pʁaɪs/
+### Preis | /pʁaɪs/
 - 품사: 명사
 - 뜻:
   1. 가격
@@ -641,7 +641,7 @@
   - vol7-16 / 응용 대화 1
 - 상태: draft
 
-### preisabweichung | /ˈpʁaɪsapvaɪçʊŋ/
+### Preisabweichung | /ˈpʁaɪsapvaɪçʊŋ/
 - 품사: 명사
 - 뜻:
   1. 가격 차이
@@ -649,7 +649,7 @@
   - vol6-08 / 응용 대화 1
 - 상태: draft
 
-### preisbindung | /ˈpʁaɪsbɪndʊŋ/
+### Preisbindung | /ˈpʁaɪsbɪndʊŋ/
 - 품사: 명사
 - 뜻:
   1. 가격 고정
@@ -657,7 +657,7 @@
   - vol6-07 / 응용 대화 1
 - 상태: draft
 
-### preisgleitklausel | /ˈpʁaɪsɡlaɪtklɔʏzl̩/
+### Preisgleitklausel | /ˈpʁaɪsɡlaɪtklɔʏzl̩/
 - 품사: 명사
 - 뜻:
   1. 가격 연동 조항
@@ -665,7 +665,7 @@
   - vol6-08 / 응용 대화 1
 - 상태: draft
 
-### preisobergrenze | /ˈpʁaɪsʔoːbɐɡʁɛnt͡sə/
+### Preisobergrenze | /ˈpʁaɪsʔoːbɐɡʁɛnt͡sə/
 - 품사: 명사
 - 뜻:
   1. 가격 상한선
@@ -673,7 +673,7 @@
   - vol6-15 / 응용 대화 1
 - 상태: draft
 
-### priorität | /pʁioʁiˈtɛːt/
+### Priorität | /pʁioʁiˈtɛːt/
 - 품사: 명사
 - 뜻:
   1. 우선 사항, 우선순위
@@ -683,7 +683,7 @@
   - vol5-10 / 기본 대화 1
 - 상태: draft
 
-### prioritäten | /pʁioʁiˈtɛːtn̩/
+### Prioritäten | /pʁioʁiˈtɛːtn̩/
 - 품사: 명사
 - 뜻:
   1. 우선순위들
@@ -720,7 +720,7 @@
   - vol8-08 / 응용 대화 1
 - 상태: draft
 
-### probefassung | /ˈpʁoːbəfasʊŋ/
+### Probefassung | /ˈpʁoːbəfasʊŋ/
 - 품사: 명사
 - 뜻:
   1. 리허설용 문안
@@ -736,7 +736,7 @@
   - vol8-20 / 기본 대화 1
 - 상태: draft
 
-### probestunde | /ˈpʁoːbəʃtʊndə/
+### Probestunde | /ˈpʁoːbəʃtʊndə/
 - 품사: 명사
 - 뜻:
   1. 체험 수업
@@ -752,7 +752,7 @@
   - vol1-01 / 응용 대화 1
 - 상태: draft
 
-### problem | /pʁoˈbleːm/
+### Problem | /pʁoˈbleːm/
 - 품사: 명사
 - 뜻:
   1. 문제
@@ -774,7 +774,7 @@
   - vol7-12 / 기본 대화 1
 - 상태: draft
 
-### probleme | /pʁoˈbleːmə/
+### Probleme | /pʁoˈbleːmə/
 - 품사: 명사
 - 뜻:
   1. 문제들
@@ -783,7 +783,7 @@
   - vol7-19 / 기본 대화 1
 - 상태: draft
 
-### problemen | /pʁoˈbleːmən/
+### Problemen | /pʁoˈbleːmən/
 - 품사: 명사
 - 뜻:
   1. 문제들
@@ -791,7 +791,7 @@
   - vol7-20 / 기본 대화 1
 - 상태: draft
 
-### problems | /pʁoˈbleːms/
+### Problems | /pʁoˈbleːms/
 - 품사: 명사
 - 뜻:
   1. 문제의
@@ -799,7 +799,7 @@
   - vol3-08 / 기본 대화 1
 - 상태: draft
 
-### produkte | /pʁoˈdʊktə/
+### Produkte | /pʁoˈdʊktə/
 - 품사: 명사
 - 뜻:
   1. 제품들
@@ -809,7 +809,7 @@
   - vol6-16 / 기본 대화 1
 - 상태: draft
 
-### produktentwicklung | /pʁoˈdʊktʔɛntvɪklʊŋ/
+### Produktentwicklung | /pʁoˈdʊktʔɛntvɪklʊŋ/
 - 품사: 명사
 - 뜻:
   1. 제품 개발
@@ -817,7 +817,7 @@
   - vol6-13 / 기본 대화 1
 - 상태: draft
 
-### produktion | /pʁodʊkˈt͡si̯oːn/
+### Produktion | /pʁodʊkˈt͡si̯oːn/
 - 품사: 명사
 - 뜻:
   1. 생산
@@ -835,7 +835,7 @@
   - vol7-09 / 응용 대화 1
 - 상태: draft
 
-### programme | /pʁoˈɡʁamə/
+### Programme | /pʁoˈɡʁamə/
 - 품사: 명사
 - 뜻:
   1. 프로그램들
@@ -843,7 +843,7 @@
   - vol4-14 / 응용 대화 1
 - 상태: draft
 
-### projekt | /pʁoˈjɛkt/
+### Projekt | /pʁoˈjɛkt/
 - 품사: 명사
 - 뜻:
   1. 프로젝트
@@ -861,7 +861,7 @@
   - vol8-15 / 기본 대화 1
 - 상태: draft
 
-### projektarbeit | /pʁoˈjɛktʔaʁbaɪt/
+### Projektarbeit | /pʁoˈjɛktʔaʁbaɪt/
 - 품사: 명사
 - 뜻:
   1. 프로젝트 작업
@@ -869,7 +869,7 @@
   - vol4-18 / 기본 대화 1
 - 상태: draft
 
-### projektbudget | /pʁoˈjɛktbydʒe/
+### Projektbudget | /pʁoˈjɛktbydʒe/
 - 품사: 명사
 - 뜻:
   1. 프로젝트 예산
@@ -877,7 +877,7 @@
   - vol4-12 / 기본 대화 1
 - 상태: draft
 
-### projekte | /pʁoˈjɛktə/
+### Projekte | /pʁoˈjɛktə/
 - 품사: 명사
 - 뜻:
   1. 프로젝트들
@@ -888,7 +888,7 @@
   - vol8-10 / 기본 대화 1
 - 상태: draft
 
-### projektgruppe | /pʁoˈjɛktɡʁʊpə/
+### Projektgruppe | /pʁoˈjɛktɡʁʊpə/
 - 품사: 명사
 - 뜻:
   1. 프로젝트 그룹
@@ -896,7 +896,7 @@
   - vol5-15 / 기본 대화 1
 - 상태: draft
 
-### projektingenieur | /pʁoˈjɛktʔɪnʒeˈni̯øːɐ̯/
+### Projektingenieur | /pʁoˈjɛktʔɪnʒeˈni̯øːɐ̯/
 - 품사: 명사
 - 뜻:
   1. 프로젝트 엔지니어
@@ -904,7 +904,7 @@
   - vol4-13 / 기본 대화 1
 - 상태: draft
 
-### projektmanagement | /pʁoˈjɛktmɛnɪt͡ʃmənt/
+### Projektmanagement | /pʁoˈjɛktmɛnɪt͡ʃmənt/
 - 품사: 명사
 - 뜻:
   1. 프로젝트 관리
@@ -912,7 +912,7 @@
   - vol4-14 / 응용 대화 1
 - 상태: draft
 
-### projektplan | /pʁoˈjɛktplaːn/
+### Projektplan | /pʁoˈjɛktplaːn/
 - 품사: 명사
 - 뜻:
   1. 프로젝트 계획
@@ -920,7 +920,7 @@
   - vol8-01 / 기본 대화 1
 - 상태: draft
 
-### projekts | /pʁoˈjɛkt͡s/
+### Projekts | /pʁoˈjɛkt͡s/
 - 품사: 명사
 - 뜻:
   1. 프로젝트의
@@ -928,7 +928,7 @@
   - vol6-18 / 기본 대화 1
 - 상태: draft
 
-### projektumfang | /pʁoˈjɛktʔʊmfaŋ/
+### Projektumfang | /pʁoˈjɛktʔʊmfaŋ/
 - 품사: 명사
 - 뜻:
   1. 프로젝트 범위
@@ -936,7 +936,7 @@
   - vol7-07 / 응용 대화 1
 - 상태: draft
 
-### projektvertrag | /pʁoˈjɛktfɛɐ̯tʁaːk/
+### Projektvertrag | /pʁoˈjɛktfɛɐ̯tʁaːk/
 - 품사: 명사
 - 뜻:
   1. 프로젝트 계약서
@@ -944,7 +944,7 @@
   - vol4-09 / 기본 대화 1
 - 상태: draft
 
-### protokoll | /pʁotoˈkɔl/
+### Protokoll | /pʁotoˈkɔl/
 - 품사: 명사
 - 뜻:
   1. 회의록
@@ -961,7 +961,7 @@
   - vol8-18 / 기본 대화 1
 - 상태: draft
 
-### protokolle | /pʁotoˈkɔlə/
+### Protokolle | /pʁotoˈkɔlə/
 - 품사: 명사
 - 뜻:
   1. 회의록들
@@ -980,7 +980,7 @@
   - vol7-03 / 응용 대화 1
 - 상태: draft
 
-### prototyp | /pʁotoˈtyːp/
+### Prototyp | /pʁotoˈtyːp/
 - 품사: 명사
 - 뜻:
   1. 프로토타입, 시제품
@@ -988,7 +988,7 @@
   - vol8-15 / 기본 대화 1
 - 상태: draft
 
-### prozent | /pʁoˈt͡sɛnt/
+### Prozent | /pʁoˈt͡sɛnt/
 - 품사: 명사
 - 뜻:
   1. 퍼센트
@@ -1014,7 +1014,7 @@
   - vol8-03 / 응용 대화 1
 - 상태: draft
 
-### prozentzahlen | /pʁoˈt͡sɛntt͡saːln̩/
+### Prozentzahlen | /pʁoˈt͡sɛntt͡saːln̩/
 - 품사: 명사
 - 뜻:
   1. 비율, 퍼센트 수치
@@ -1022,7 +1022,7 @@
   - vol6-17 / 기본 대화 1
 - 상태: draft
 
-### prozess | /pʁoˈt͡sɛs/
+### Prozess | /pʁoˈt͡sɛs/
 - 품사: 명사
 - 뜻:
   1. 과정, 절차
@@ -1030,7 +1030,7 @@
   - vol7-20 / 기본 대화 1
 - 상태: draft
 
-### prüfbericht | /ˈpʁyːfbəʁɪçt/
+### Prüfbericht | /ˈpʁyːfbəʁɪçt/
 - 품사: 명사
 - 뜻:
   1. 검사 보고서
@@ -1110,7 +1110,7 @@
   - vol8-20 / 응용 대화 1
 - 상태: draft
 
-### prüfkriterien | /ˈpʁyːfkʁiteʁi̯ən/
+### Prüfkriterien | /ˈpʁyːfkʁiteʁi̯ən/
 - 품사: 명사
 - 뜻:
   1. 검수 기준
@@ -1119,7 +1119,7 @@
   - vol6-05 / 응용 대화 1
 - 상태: draft
 
-### prüfplan | /ˈpʁyːfplaːn/
+### Prüfplan | /ˈpʁyːfplaːn/
 - 품사: 명사
 - 뜻:
   1. 검사 계획
@@ -1129,7 +1129,7 @@
   - vol6-06 / 응용 대화 1
 - 상태: draft
 
-### prüfprotokolle | /ˈpʁyːfpʁotokɔlə/
+### Prüfprotokolle | /ˈpʁyːfpʁotokɔlə/
 - 품사: 명사
 - 뜻:
   1. 검사 기록
@@ -1137,7 +1137,7 @@
   - vol6-05 / 응용 대화 1
 - 상태: draft
 
-### prüfung | /ˈpʁyːfʊŋ/
+### Prüfung | /ˈpʁyːfʊŋ/
 - 품사: 명사
 - 뜻:
   1. 검사, 심사
@@ -1155,7 +1155,7 @@
   - vol8-18 / 기본 대화 1
 - 상태: draft
 
-### publikum | /ˈpuːblikʊm/
+### Publikum | /ˈpuːblikʊm/
 - 품사: 명사
 - 뜻:
   1. 청중, 관객
@@ -1164,7 +1164,7 @@
   - vol8-19 / 기본 대화 1
 - 상태: draft
 
-### puffer | /ˈpʊfɐ/
+### Puffer | /ˈpʊfɐ/
 - 품사: 명사
 - 뜻:
   1. 여유, 완충
@@ -1172,7 +1172,7 @@
   - vol8-05 / 기본 대화 1
 - 상태: draft
 
-### punkt | /pʊŋkt/
+### Punkt | /pʊŋkt/
 - 품사: 명사
 - 뜻:
   1. 항목, 부분, 점
@@ -1189,7 +1189,7 @@
   - vol8-18 / 응용 대화 1
 - 상태: draft
 
-### punkte | /ˈpʊŋktə/
+### Punkte | /ˈpʊŋktə/
 - 품사: 명사
 - 뜻:
   1. 항목들, 점들
@@ -1242,7 +1242,7 @@
   - vol5-10 / 기본 대화 1
 - 상태: draft
 
-### puppentheater | /ˈpʊpn̩teˌaːtɐ/
+### Puppentheater | /ˈpʊpn̩teˌaːtɐ/
 - 품사: 명사
 - 뜻:
   1. 인형극

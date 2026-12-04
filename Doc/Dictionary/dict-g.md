@@ -12,7 +12,7 @@
   - vol7-09 / 기본 대화 1
 - 상태: draft
 
-### gang | /ɡaŋ/
+### Gang | /ɡaŋ/
 - 품사: 명사
 - 뜻:
   1. 복도, 통로
@@ -71,7 +71,7 @@
   - vol7-13 / 응용 대화 1
 - 상태: draft
 
-### garantie | /ɡaʁanˈtiː/
+### Garantie | /ɡaʁanˈtiː/
 - 품사: 명사
 - 뜻:
   1. 보증
@@ -79,7 +79,7 @@
   - vol6-20 / 응용 대화 1
 - 상태: draft
 
-### garantieklausel | /ɡaʁanˈtiːklaʊzl̩/
+### Garantieklausel | /ɡaʁanˈtiːklaʊzl̩/
 - 품사: 명사
 - 뜻:
   1. 보증 조항
@@ -99,7 +99,7 @@
   - vol6-15 / 기본 대화 1
 - 상태: draft
 
-### gäste | /ˈɡɛstə/
+### Gäste | /ˈɡɛstə/
 - 품사: 명사
 - 뜻:
   1. 손님들, 투숙객들
@@ -107,7 +107,7 @@
   - vol2-09 / 응용 대화 1
 - 상태: draft
 
-### gate | /ɡeːt/
+### Gate | /ɡeːt/
 - 품사: 명사
 - 뜻:
   1. 게이트, 탑승구
@@ -186,7 +186,7 @@
   - vol4-09 / 묶음 단어 2
 - 상태: draft
 
-### gebietsschutz | /ɡəˈbiːtsʃʊts/
+### Gebietsschutz | /ɡəˈbiːtsʃʊts/
 - 품사: 명사
 - 뜻:
   1. 지역 보호(독점 판매 보호)
@@ -203,7 +203,7 @@
   - vol2-05 / 응용 대화 1
 - 상태: draft
 
-### gebühr | /ɡəˈbyːɐ̯/
+### Gebühr | /ɡəˈbyːɐ̯/
 - 품사: 명사
 - 뜻:
   1. 수수료
@@ -230,7 +230,7 @@
   - vol6-02 / 응용 대화 1
 - 상태: draft
 
-### geduld | /ɡəˈdʊlt/
+### Geduld | /ɡəˈdʊlt/
 - 품사: 명사
 - 뜻:
   1. 인내, 참을성
@@ -297,7 +297,7 @@
   - vol7-14 / 기본 대화 1
 - 상태: draft
 
-### gefühl | /ɡəˈfyːl/
+### Gefühl | /ɡəˈfyːl/
 - 품사: 명사
 - 뜻:
   1. 느낌, 감정
@@ -347,7 +347,7 @@
   - vol7-05 / 응용 대화 1
 - 상태: draft
 
-### gegenmaßnahmen | /ˈɡeːɡn̩maːsnaːmən/
+### Gegenmaßnahmen | /ˈɡeːɡn̩maːsnaːmən/
 - 품사: 명사
 - 뜻:
   1. 대응책, 대책
@@ -395,7 +395,7 @@
   - vol6-20 / 묶음 단어 2
 - 상태: draft
 
-### gegenzug | /ˈɡeːɡn̩tsuːk/
+### Gegenzug | /ˈɡeːɡn̩tsuːk/
 - 품사: 명사
 - 뜻:
   1. 반대급부, 그 대신(im Gegenzug)
@@ -416,7 +416,7 @@
   - vol5-18 / 기본 대화 1
 - 상태: draft
 
-### gehaltsvorstellungen | /ɡəˈhaltsfɔɐ̯ʃtɛlʊŋən/
+### Gehaltsvorstellungen | /ɡəˈhaltsfɔɐ̯ʃtɛlʊŋən/
 - 품사: 명사
 - 뜻:
   1. 희망 급여
@@ -591,7 +591,7 @@
   - vol3-07 / 기본 대화 1
 - 상태: draft
 
-### geld | /ɡɛlt/
+### Geld | /ɡɛlt/
 - 품사: 명사
 - 뜻:
   1. 돈
@@ -603,7 +603,7 @@
   - vol7-13 / 응용 대화 1
 - 상태: draft
 
-### geldeingang | /ˈɡɛltʔaɪnɡaŋ/
+### Geldeingang | /ˈɡɛltʔaɪnɡaŋ/
 - 품사: 명사
 - 뜻:
   1. 입금
@@ -611,7 +611,7 @@
   - vol3-05 / 기본 대화 1
 - 상태: draft
 
-### gelegenheit | /ɡəˈleːɡn̩haɪt/
+### Gelegenheit | /ɡəˈleːɡn̩haɪt/
 - 품사: 명사
 - 뜻:
   1. 기회
@@ -866,7 +866,7 @@
   - vol4-09 / 응용 대화 1
 - 상태: draft
 
-### gepäck | /ɡəˈpɛk/
+### Gepäck | /ɡəˈpɛk/
 - 품사: 명사
 - 뜻:
   1. 짐, 수하물
@@ -883,7 +883,7 @@
   - vol2-20 / 기본 대화 1
 - 상태: draft
 
-### gepäckausgabe | /ɡəˈpɛkʔaʊsɡaːbə/
+### Gepäckausgabe | /ɡəˈpɛkʔaʊsɡaːbə/
 - 품사: 명사
 - 뜻:
   1. 수하물 수취대
@@ -891,7 +891,7 @@
   - vol2-05 / 기본 대화 1
 - 상태: draft
 
-### gepäckband | /ɡəˈpɛkbant/
+### Gepäckband | /ɡəˈpɛkbant/
 - 품사: 명사
 - 뜻:
   1. 수하물 벨트
@@ -899,7 +899,7 @@
   - vol2-05 / 기본 대화 1
 - 상태: draft
 
-### gepäckmarke | /ɡəˈpɛkmaʁkə/
+### Gepäckmarke | /ɡəˈpɛkmaʁkə/
 - 품사: 명사
 - 뜻:
   1. 수하물 표
@@ -907,7 +907,7 @@
   - vol2-05 / 응용 대화 1
 - 상태: draft
 
-### gepäckschein | /ɡəˈpɛkʃaɪn/
+### Gepäckschein | /ɡəˈpɛkʃaɪn/
 - 품사: 명사
 - 뜻:
   1. 수하물 보관증
@@ -982,7 +982,7 @@
   - vol2-14 / 주요 단어
 - 상태: draft
 
-### gerät | /ɡəˈʁɛːt/
+### Gerät | /ɡəˈʁɛːt/
 - 품사: 명사
 - 뜻:
   1. 기기, 장치
@@ -998,7 +998,7 @@
   - vol4-08 / 응용 대화 1
 - 상태: draft
 
-### geräte | /ɡəˈʁɛːtə/
+### Geräte | /ɡəˈʁɛːtə/
 - 품사: 명사
 - 뜻:
   1. 기구들, 장치들
@@ -1030,7 +1030,7 @@
   - vol3-09 / 응용 대화 1
 - 상태: draft
 
-### gerichte | /ɡəˈʁɪçtə/
+### Gerichte | /ɡəˈʁɪçtə/
 - 품사: 명사
 - 뜻:
   1. 요리, 음식
@@ -1038,7 +1038,7 @@
   - vol2-08 / 응용 대화 1
 - 상태: draft
 
-### gerichtsstand | /ɡəˈʁɪçtsʃtant/
+### Gerichtsstand | /ɡəˈʁɪçtsʃtant/
 - 품사: 명사
 - 뜻:
   1. 관할 법원
@@ -1235,7 +1235,7 @@
   - vol8-06 / 응용 대화 1
 - 상태: draft
 
-### gesamtbetrag | /ɡəˈzamtbətʁaːk/
+### Gesamtbetrag | /ɡəˈzamtbətʁaːk/
 - 품사: 명사
 - 뜻:
   1. 총액
@@ -1259,7 +1259,7 @@
   - vol6-11 / 기본 대화 1
 - 상태: draft
 
-### gesamtkosten | /ɡəˈzamtkɔstn̩/
+### Gesamtkosten | /ɡəˈzamtkɔstn̩/
 - 품사: 명사
 - 뜻:
   1. 총비용
@@ -1268,7 +1268,7 @@
   - vol6-14 / 응용 대화 1
 - 상태: draft
 
-### gesamtpaket | /ɡəˈzamptpaˌkeːt/
+### Gesamtpaket | /ɡəˈzamptpaˌkeːt/
 - 품사: 명사
 - 뜻:
   1. 전체 패키지
@@ -1276,7 +1276,7 @@
   - vol6-01 / 응용 대화 1
 - 상태: draft
 
-### gesamtpreis | /ɡəˈzamtpʁaɪs/
+### Gesamtpreis | /ɡəˈzamtpʁaɪs/
 - 품사: 명사
 - 뜻:
   1. 총액, 총가격
@@ -1284,7 +1284,7 @@
   - vol4-06 / 응용 대화 1
 - 상태: draft
 
-### gesamtrahmen | /ɡəˈzamptʁaːmən/
+### Gesamtrahmen | /ɡəˈzamptʁaːmən/
 - 품사: 명사
 - 뜻:
   1. 총예산 범위
@@ -1292,7 +1292,7 @@
   - vol4-12 / 기본 대화 1
 - 상태: draft
 
-### gesamtsumme | /ɡəˈzamptzʊmə/
+### Gesamtsumme | /ɡəˈzamptzʊmə/
 - 품사: 명사
 - 뜻:
   1. 총액
@@ -1316,7 +1316,7 @@
   - vol7-09 / 기본 대화 1
 - 상태: draft
 
-### geschäft | /ɡəˈʃɛft/
+### Geschäft | /ɡəˈʃɛft/
 - 품사: 명사
 - 뜻:
   1. 사업, 거래; 가게
@@ -1324,7 +1324,7 @@
   - vol6-17 / 기본 대화 1
 - 상태: draft
 
-### geschäftsführung | /ɡəˈʃɛftsfyːʁʊŋ/
+### Geschäftsführung | /ɡəˈʃɛftsfyːʁʊŋ/
 - 품사: 명사
 - 뜻:
   1. 경영진
@@ -1332,7 +1332,7 @@
   - vol7-10 / 기본 대화 1
 - 상태: draft
 
-### geschäftsleitung | /ɡəˈʃɛftslaɪtʊŋ/
+### Geschäftsleitung | /ɡəˈʃɛftslaɪtʊŋ/
 - 품사: 명사
 - 뜻:
   1. 경영진
@@ -1340,7 +1340,7 @@
   - vol5-18 / 응용 대화 1
 - 상태: draft
 
-### geschäftspartner | /ɡəˈʃɛftspaʁtnɐ/
+### Geschäftspartner | /ɡəˈʃɛftspaʁtnɐ/
 - 품사: 명사
 - 뜻:
   1. 사업 파트너
@@ -1348,7 +1348,7 @@
   - vol2-04 / 응용 대화 1
 - 상태: draft
 
-### geschäftsreise | /ɡəˈʃɛftsʁaɪzə/
+### Geschäftsreise | /ɡəˈʃɛftsʁaɪzə/
 - 품사: 명사
 - 뜻:
   1. 출장
@@ -1356,7 +1356,7 @@
   - vol4-17 / 기본 대화 1
 - 상태: draft
 
-### geschäftsvisum | /ɡəˈʃɛftsviːzʊm/
+### Geschäftsvisum | /ɡəˈʃɛftsviːzʊm/
 - 품사: 명사
 - 뜻:
   1. 업무 비자
@@ -1413,7 +1413,7 @@
   - vol6-04 / 응용 대화 1
 - 상태: draft
 
-### geschwindigkeit | /ɡəˈʃvɪndɪçkaɪt/
+### Geschwindigkeit | /ɡəˈʃvɪndɪçkaɪt/
 - 품사: 명사
 - 뜻:
   1. 속도
@@ -1486,7 +1486,7 @@
   - vol1-10 / 응용 대화 1
 - 상태: draft
 
-### gespräch | /ɡəˈʃpʁɛːç/
+### Gespräch | /ɡəˈʃpʁɛːç/
 - 품사: 명사
 - 뜻:
   1. 대화, 통화
@@ -1643,7 +1643,7 @@
   - vol6-15 / 기본 대화 1
 - 상태: draft
 
-### gewährleistung | /ɡəˈvɛːɐ̯laɪstʊŋ/
+### Gewährleistung | /ɡəˈvɛːɐ̯laɪstʊŋ/
 - 품사: 명사
 - 뜻:
   1. 하자 보증
@@ -1652,7 +1652,7 @@
   - vol6-18 / 응용 대화 1
 - 상태: draft
 
-### gewalt | /ɡəˈvalt/
+### Gewalt | /ɡəˈvalt/
 - 품사: 명사
 - 뜻:
   1. 폭력; 권한(불가항력)
@@ -1676,7 +1676,7 @@
   - vol5-18 / 응용 대화 1
 - 상태: draft
 
-### gewicht | /ɡəˈvɪçt/
+### Gewicht | /ɡəˈvɪçt/
 - 품사: 명사
 - 뜻:
   1. 무게
@@ -1684,7 +1684,7 @@
   - vol2-01 / 응용 대화 1
 - 상태: draft
 
-### gewinn | /ɡəˈvɪn/
+### Gewinn | /ɡəˈvɪn/
 - 품사: 명사
 - 뜻:
   1. 이익, 수익
@@ -1693,7 +1693,7 @@
   - vol6-17 / 응용 대화 1
 - 상태: draft
 
-### gewinnbeteiligung | /ɡəˈvɪnbətaɪlɪɡʊŋ/
+### Gewinnbeteiligung | /ɡəˈvɪnbətaɪlɪɡʊŋ/
 - 품사: 명사
 - 뜻:
   1. 이익 배분, 수익 분배
@@ -1779,7 +1779,7 @@
   - vol2-08 / 묶음 단어 2
 - 상태: draft
 
-### gigabyte | /ˈɡiːɡabaɪt/
+### Gigabyte | /ˈɡiːɡabaɪt/
 - 품사: 명사
 - 뜻:
   1. 기가바이트
@@ -1801,7 +1801,7 @@
   - vol6-18 / 기본 대화 1
 - 상태: draft
 
-### girokonto | /ˈɡiːʁokɔnto/
+### Girokonto | /ˈɡiːʁokɔnto/
 - 품사: 명사
 - 뜻:
   1. 입출금 계좌
@@ -1809,7 +1809,7 @@
   - vol3-05 / 기본 대화 1
 - 상태: draft
 
-### gitarre | /ɡiˈtaʁə/
+### Gitarre | /ɡiˈtaʁə/
 - 품사: 명사
 - 뜻:
   1. 기타
@@ -1881,7 +1881,7 @@
   - vol8-12 / 응용 대화 1
 - 상태: draft
 
-### gleis | /ɡlaɪs/
+### Gleis | /ɡlaɪs/
 - 품사: 명사
 - 뜻:
   1. 선로, 플랫폼
@@ -1899,7 +1899,7 @@
   - vol8-18 / 묶음 단어 1
 - 상태: draft
 
-### gliederung | /ˈɡliːdəʁʊŋ/
+### Gliederung | /ˈɡliːdəʁʊŋ/
 - 품사: 명사
 - 뜻:
   1. 구성, 목차
@@ -1909,7 +1909,7 @@
   - vol8-17 / 기본 대화 1
 - 상태: draft
 
-### grad | /ɡʁaːt/
+### Grad | /ɡʁaːt/
 - 품사: 명사
 - 뜻:
   1. 도(온도); 정도
@@ -1917,7 +1917,7 @@
   - vol1-11 / 기본 대화 1
 - 상태: draft
 
-### grafik | /ˈɡʁaːfɪk/
+### Grafik | /ˈɡʁaːfɪk/
 - 품사: 명사
 - 뜻:
   1. 그래프, 도표
@@ -1926,7 +1926,7 @@
   - vol8-03 / 기본 대화 1
 - 상태: draft
 
-### grafiken | /ˈɡʁaːfɪkn̩/
+### Grafiken | /ˈɡʁaːfɪkn̩/
 - 품사: 명사
 - 뜻:
   1. 그래프들, 그림들
@@ -1983,7 +1983,7 @@
   - vol8-09 / 기본 대화 1
 - 상태: draft
 
-### großbestellung | /ˈɡʁoːsbəʃtɛlʊŋ/
+### Großbestellung | /ˈɡʁoːsbəʃtɛlʊŋ/
 - 품사: 명사
 - 뜻:
   1. 대량 주문
@@ -2000,7 +2000,7 @@
   - vol3-11 / 응용 대화 1
 - 상태: draft
 
-### größe | /ˈɡʁøːsə/
+### Größe | /ˈɡʁøːsə/
 - 품사: 명사
 - 뜻:
   1. 크기, 사이즈
@@ -2069,7 +2069,7 @@
   - vol6-14 / 기본 대화 1
 - 상태: draft
 
-### grund | /ɡʁʊnt/
+### Grund | /ɡʁʊnt/
 - 품사: 명사
 - 뜻:
   1. 이유, 원인; 기초
@@ -2079,7 +2079,7 @@
   - vol8-10 / 응용 대화 1
 - 상태: draft
 
-### gründe | /ˈɡʁʏndə/
+### Gründe | /ˈɡʁʏndə/
 - 품사: 명사
 - 뜻:
   1. 이유들
@@ -2087,7 +2087,7 @@
   - vol7-09 / 기본 대화 1
 - 상태: draft
 
-### grundidee | /ˈɡʁʊntʔiˌdeː/
+### Grundidee | /ˈɡʁʊntʔiˌdeː/
 - 품사: 명사
 - 뜻:
   1. 기본 구상
@@ -2095,7 +2095,7 @@
   - vol6-13 / 응용 대화 1
 - 상태: draft
 
-### grundlage | /ˈɡʁʊntlaːɡə/
+### Grundlage | /ˈɡʁʊntlaːɡə/
 - 품사: 명사
 - 뜻:
   1. 기초, 근거
@@ -2114,7 +2114,7 @@
   - vol8-13 / 기본 대화 1
 - 상태: draft
 
-### grundsatz | /ˈɡʁʊntzat͡s/
+### Grundsatz | /ˈɡʁʊntzat͡s/
 - 품사: 명사
 - 뜻:
   1. 원칙
@@ -2139,7 +2139,7 @@
   - vol6-20 / 응용 대화 1
 - 상태: draft
 
-### gruppe | /ˈɡʁʊpə/
+### Gruppe | /ˈɡʁʊpə/
 - 품사: 명사
 - 뜻:
   1. 집단, 그룹
@@ -2156,7 +2156,7 @@
   - vol3-10 / 주요 단어
 - 상태: draft
 
-### guide | /ɡaɪt/
+### Guide | /ɡaɪt/
 - 품사: 명사
 - 뜻:
   1. 가이드, 안내자
@@ -2195,7 +2195,7 @@
   - vol8-14 / 응용 대화 1
 - 상태: draft
 
-### gürtel | /ˈɡʏʁtl̩/
+### Gürtel | /ˈɡʏʁtl̩/
 - 품사: 명사
 - 뜻:
   1. 벨트
@@ -2535,7 +2535,7 @@
   - vol7-13 / 응용 대화 1
 - 상태: draft
 
-### gutschein | /ˈɡuːtʃaɪn/
+### Gutschein | /ˈɡuːtʃaɪn/
 - 품사: 명사
 - 뜻:
   1. 상품권

@@ -2,7 +2,7 @@
 
 단어 수: 309
 
-### a | /aː/
+### A | /aː/
 - 품사: 명사
 - 뜻:
   1. A (팀 이름의 A)
@@ -63,7 +63,7 @@
   - vol2-14 / 응용 대화 1
 - 상태: draft
 
-### abend | /ˈaːbn̩t/
+### Abend | /ˈaːbn̩t/
 - 품사: 명사
 - 뜻:
   1. 저녁
@@ -153,7 +153,7 @@
   - vol8-19 / 응용 대화 1
 - 상태: draft
 
-### abfahrt | /ˈapfaːɐ̯t/
+### Abfahrt | /ˈapfaːɐ̯t/
 - 품사: 명사
 - 뜻:
   1. 출발
@@ -161,7 +161,7 @@
   - vol2-20 / 기본 대화 1
 - 상태: draft
 
-### abflug | /ˈapfluːk/
+### Abflug | /ˈapfluːk/
 - 품사: 명사
 - 뜻:
   1. (비행기) 출발
@@ -170,7 +170,7 @@
   - vol2-18 / 기본 대화 1
 - 상태: draft
 
-### abgabetermin | /ˈapɡaːbətɛʁˌmiːn/
+### Abgabetermin | /ˈapɡaːbətɛʁˌmiːn/
 - 품사: 명사
 - 뜻:
   1. 제출 기한
@@ -272,7 +272,7 @@
   - vol6-14 / 응용 대화 1
 - 상태: draft
 
-### abhebungen | /ˈapheːbʊŋən/
+### Abhebungen | /ˈapheːbʊŋən/
 - 품사: 명사
 - 뜻:
   1. 인출
@@ -298,7 +298,7 @@
   - vol4-05 / 주요 단어
 - 상태: draft
 
-### abholschein | /ˈaphoːlˌʃaɪ̯n/
+### Abholschein | /ˈaphoːlˌʃaɪ̯n/
 - 품사: 명사
 - 뜻:
   1. 수령증
@@ -306,7 +306,7 @@
   - vol3-12 / 응용 대화 1
 - 상태: draft
 
-### abholtag | /ˈaphoːlˌtaːk/
+### Abholtag | /ˈaphoːlˌtaːk/
 - 품사: 명사
 - 뜻:
   1. 수거일
@@ -314,7 +314,7 @@
   - vol3-07 / 응용 대화 1
 - 상태: draft
 
-### abholung | /ˈaphoːlʊŋ/
+### Abholung | /ˈaphoːlʊŋ/
 - 품사: 명사
 - 뜻:
   1. 수거, 수령
@@ -322,7 +322,7 @@
   - vol3-07 / 응용 대화 1
 - 상태: draft
 
-### ablauf | /ˈaplaʊ̯f/
+### Ablauf | /ˈaplaʊ̯f/
 - 품사: 명사
 - 뜻:
   1. 진행, 절차
@@ -332,7 +332,7 @@
   - vol8-12 / 기본 대화 1
 - 상태: draft
 
-### abläufe | /ˈaplɔʏ̯fə/
+### Abläufe | /ˈaplɔʏ̯fə/
 - 품사: 명사
 - 뜻:
   1. 진행 절차들
@@ -358,7 +358,7 @@
   - vol8-11 / 묶음 단어 1
 - 상태: draft
 
-### abnahme | /ˈapnaːmə/
+### Abnahme | /ˈapnaːmə/
 - 품사: 명사
 - 뜻:
   1. 인수
@@ -374,7 +374,7 @@
   - vol6-15 / 응용 대화 1
 - 상태: draft
 
-### abrechnung | /ˈapʁɛçnʊŋ/
+### Abrechnung | /ˈapʁɛçnʊŋ/
 - 품사: 명사
 - 뜻:
   1. 정산
@@ -383,7 +383,7 @@
   - vol6-17 / 응용 대화 1
 - 상태: draft
 
-### abrechnungsbericht | /ˈapʁɛçnʊŋsbəˌʁɪçt/
+### Abrechnungsbericht | /ˈapʁɛçnʊŋsbəˌʁɪçt/
 - 품사: 명사
 - 뜻:
   1. 정산 보고서
@@ -402,7 +402,7 @@
   - vol7-01 / 주요 단어
 - 상태: draft
 
-### absatz | /ˈapzats/
+### Absatz | /ˈapzats/
 - 품사: 명사
 - 뜻:
   1. 항, 조항
@@ -449,7 +449,7 @@
   - vol8-16 / 묶음 단어 2
 - 상태: draft
 
-### abschluss | /ˈapʃlʊs/
+### Abschluss | /ˈapʃlʊs/
 - 품사: 명사
 - 뜻:
   1. 마무리
@@ -459,7 +459,7 @@
   - vol8-18 / 응용 대화 1
 - 상태: draft
 
-### abschlussgespräch | /ˈapʃlʊsɡəˌʃpʁɛːç/
+### Abschlussgespräch | /ˈapʃlʊsɡəˌʃpʁɛːç/
 - 품사: 명사
 - 뜻:
   1. 마무리 대화
@@ -475,7 +475,7 @@
   - vol3-13 / 응용 대화 1
 - 상태: draft
 
-### abschnitt | /ˈapʃnɪt/
+### Abschnitt | /ˈapʃnɪt/
 - 품사: 명사
 - 뜻:
   1. 항, 절
@@ -485,7 +485,7 @@
   - vol8-08 / 응용 대화 1
 - 상태: draft
 
-### abschnitte | /ˈapʃnɪtə/
+### Abschnitte | /ˈapʃnɪtə/
 - 품사: 명사
 - 뜻:
   1. 항목들, 절들
@@ -505,7 +505,7 @@
   - vol7-19 / 묶음 단어 2
 - 상태: draft
 
-### absicherung | /ˈapzɪçəʁʊŋ/
+### Absicherung | /ˈapzɪçəʁʊŋ/
 - 품사: 명사
 - 뜻:
   1. 안전장치, 보장
@@ -513,7 +513,7 @@
   - vol6-11 / 기본 대화 1
 - 상태: draft
 
-### absicht | /ˈapzɪçt/
+### Absicht | /ˈapzɪçt/
 - 품사: 명사
 - 뜻:
   1. 의도
@@ -521,7 +521,7 @@
   - vol7-09 / 응용 대화 1
 - 상태: draft
 
-### absichtserklärung | /ˈapzɪçt͡sʔɛɐ̯ˌklɛːʁʊŋ/
+### Absichtserklärung | /ˈapzɪçt͡sʔɛɐ̯ˌklɛːʁʊŋ/
 - 품사: 명사
 - 뜻:
   1. 의향서
@@ -529,7 +529,7 @@
   - vol6-13 / 응용 대화 1
 - 상태: draft
 
-### absprache | /ˈapʃpʁaːxə/
+### Absprache | /ˈapʃpʁaːxə/
 - 품사: 명사
 - 뜻:
   1. 협의, 합의
@@ -537,7 +537,7 @@
   - vol5-19 / 기본 대화 1
 - 상태: draft
 
-### absprachen | /ˈapʃpʁaːxn̩/
+### Absprachen | /ˈapʃpʁaːxn̩/
 - 품사: 명사
 - 뜻:
   1. 합의들
@@ -581,7 +581,7 @@
   - vol8-20 / 묶음 단어 1
 - 상태: draft
 
-### abstimmung | /ˈapʃtɪmʊŋ/
+### Abstimmung | /ˈapʃtɪmʊŋ/
 - 품사: 명사
 - 뜻:
   1. 조율
@@ -593,7 +593,7 @@
   - vol5-16 / 기본 대화 1
 - 상태: draft
 
-### abstimmungen | /ˈapʃtɪmʊŋən/
+### Abstimmungen | /ˈapʃtɪmʊŋən/
 - 품사: 명사
 - 뜻:
   1. 조율들
@@ -602,7 +602,7 @@
   - vol5-20 / 응용 대화 1
 - 상태: draft
 
-### abteilung | /ˈapˌtaɪ̯lʊŋ/
+### Abteilung | /ˈapˌtaɪ̯lʊŋ/
 - 품사: 명사
 - 뜻:
   1. 부서
@@ -614,7 +614,7 @@
   - vol7-11 / 응용 대화 1
 - 상태: draft
 
-### abteilungen | /ˈapˌtaɪ̯lʊŋən/
+### Abteilungen | /ˈapˌtaɪ̯lʊŋən/
 - 품사: 명사
 - 뜻:
   1. 부서들
@@ -646,7 +646,7 @@
   - vol8-13 / 묶음 단어 1
 - 상태: draft
 
-### abzug | /ˈapt͡suːk/
+### Abzug | /ˈapt͡suːk/
 - 품사: 명사
 - 뜻:
   1. 공제, 차감
@@ -732,7 +732,7 @@
   - vol4-12 / 기본 대화 1
 - 상태: draft
 
-### adler | /ˈaːdlɐ/
+### Adler | /ˈaːdlɐ/
 - 품사: 명사
 - 뜻:
   1. 아들러 (호텔 이름)
@@ -740,7 +740,7 @@
   - vol2-10 / 응용 대화 1
 - 상태: draft
 
-### adresse | /aˈdʁɛsə/
+### Adresse | /aˈdʁɛsə/
 - 품사: 명사
 - 뜻:
   1. 주소
@@ -751,7 +751,7 @@
   - vol3-04 / 응용 대화 1
 - 상태: draft
 
-### agenda | /aˈɡɛnda/
+### Agenda | /aˈɡɛnda/
 - 품사: 명사
 - 뜻:
   1. 안건, 의제
@@ -891,7 +891,7 @@
   - vol7-18 / 묶음 단어 1
 - 상태: draft
 
-### alexanderplatz | /alɛkˈsandɐˌplats/
+### Alexanderplatz | /alɛkˈsandɐˌplats/
 - 품사: 명사
 - 뜻:
   1. 알렉산더플라츠
@@ -932,7 +932,7 @@
   - vol8-15 / 기본 대화 1
 - 상태: draft
 
-### alleinverkaufsrecht | /aˈlaɪ̯nfɛɐ̯ˌkaʊ̯fsʁɛçt/
+### Alleinverkaufsrecht | /aˈlaɪ̯nfɛɐ̯ˌkaʊ̯fsʁɛçt/
 - 품사: 명사
 - 뜻:
   1. 독점 판매권
@@ -1021,7 +1021,7 @@
   - vol8-19 / 기본 대화 1
 - 상태: draft
 
-### alltag | /ˈaltaːk/
+### Alltag | /ˈaltaːk/
 - 품사: 명사
 - 뜻:
   1. 일상
@@ -1096,7 +1096,7 @@
   - vol8-14 / 묶음 단어 1
 - 상태: draft
 
-### alternative | /altɐnaˈtiːvə/
+### Alternative | /altɐnaˈtiːvə/
 - 품사: 명사
 - 뜻:
   1. 대안
@@ -1104,7 +1104,7 @@
   - vol8-14 / 기본 대화 1
 - 상태: draft
 
-### alternativen | /altɐnaˈtiːvn̩/
+### Alternativen | /altɐnaˈtiːvn̩/
 - 품사: 명사
 - 뜻:
   1. 대안들
@@ -1201,7 +1201,7 @@
   - vol1-10 / 묶음 단어 2
 - 상태: draft
 
-### ampel | /ˈampl̩/
+### Ampel | /ˈampl̩/
 - 품사: 명사
 - 뜻:
   1. 신호등
@@ -1286,7 +1286,7 @@
   - vol1-03 / 묶음 단어 1
 - 상태: draft
 
-### analyse | /aˈnaːlʏzə/
+### Analyse | /aˈnaːlʏzə/
 - 품사: 명사
 - 뜻:
   1. 분석
@@ -1310,7 +1310,7 @@
   - vol7-14 / 응용 대화 1
 - 상태: draft
 
-### anbieter | /ˈanˌbiːtɐ/
+### Anbieter | /ˈanˌbiːtɐ/
 - 품사: 명사
 - 뜻:
   1. 공급업체
@@ -1391,7 +1391,7 @@
   - vol7-08 / 기본 대화 1
 - 상태: draft
 
-### änderung | /ˈɛndəʁʊŋ/
+### Änderung | /ˈɛndəʁʊŋ/
 - 품사: 명사
 - 뜻:
   1. 변경
@@ -1402,7 +1402,7 @@
   - vol8-06 / 응용 대화 1
 - 상태: draft
 
-### änderungen | /ˈɛndəʁʊŋən/
+### Änderungen | /ˈɛndəʁʊŋən/
 - 품사: 명사
 - 뜻:
   1. 변경 사항
@@ -1413,7 +1413,7 @@
   - vol7-19 / 응용 대화 1
 - 상태: draft
 
-### änderungswünschen | /ˈɛndəʁʊŋsˌvʏnʃn̩/
+### Änderungswünschen | /ˈɛndəʁʊŋsˌvʏnʃn̩/
 - 품사: 명사
 - 뜻:
   1. 변경 요청
@@ -1440,7 +1440,7 @@
   - vol5-18 / 주요 단어
 - 상태: draft
 
-### anerkennung | /ˈanʔɛɐ̯ˌkɛnʊŋ/
+### Anerkennung | /ˈanʔɛɐ̯ˌkɛnʊŋ/
 - 품사: 명사
 - 뜻:
   1. 인정
@@ -1456,7 +1456,7 @@
   - vol6-13 / 응용 대화 1
 - 상태: draft
 
-### anfang | /ˈanfaŋ/
+### Anfang | /ˈanfaŋ/
 - 품사: 명사
 - 뜻:
   1. 처음, 맨 앞
@@ -1485,7 +1485,7 @@
   - vol8-01 / 묶음 단어 1
 - 상태: draft
 
-### anfrage | /ˈanfʁaːɡə/
+### Anfrage | /ˈanfʁaːɡə/
 - 품사: 명사
 - 뜻:
   1. 문의, 요청
@@ -1507,7 +1507,7 @@
   - vol6-16 / 응용 대화 1
 - 상태: draft
 
-### angaben | /ˈanɡaːbn̩/
+### Angaben | /ˈanɡaːbn̩/
 - 품사: 명사
 - 뜻:
   1. 기재 사항
@@ -1517,7 +1517,7 @@
   - vol7-15 / 응용 대화 1
 - 상태: draft
 
-### angebot | /ˈanɡəboːt/
+### Angebot | /ˈanɡəboːt/
 - 품사: 명사
 - 뜻:
   1. 제안, 견적
@@ -1539,7 +1539,7 @@
   - vol7-17 / 응용 대화 1
 - 상태: draft
 
-### angebote | /ˈanɡəboːtə/
+### Angebote | /ˈanɡəboːtə/
 - 품사: 명사
 - 뜻:
   1. 제안들, 견적서
@@ -1624,7 +1624,7 @@
   - vol4-01 / 응용 대화 1
 - 상태: draft
 
-### angst | /aŋst/
+### Angst | /aŋst/
 - 품사: 명사
 - 뜻:
   1. 두려움
@@ -1650,7 +1650,7 @@
   - vol7-19 / 응용 대화 1
 - 상태: draft
 
-### ankündigung | /ˈankʏndɪɡʊŋ/
+### Ankündigung | /ˈankʏndɪɡʊŋ/
 - 품사: 명사
 - 뜻:
   1. 발표, 공지
@@ -1658,7 +1658,7 @@
   - vol7-11 / 응용 대화 1
 - 상태: draft
 
-### anlagen | /ˈanlaːɡn̩/
+### Anlagen | /ˈanlaːɡn̩/
 - 품사: 명사
 - 뜻:
   1. 설비
@@ -1674,7 +1674,7 @@
   - vol2-02 / 기본 대화 1
 - 상태: draft
 
-### anleitung | /ˈanˌlaɪ̯tʊŋ/
+### Anleitung | /ˈanˌlaɪ̯tʊŋ/
 - 품사: 명사
 - 뜻:
   1. 안내서
@@ -1682,7 +1682,7 @@
   - vol4-14 / 응용 대화 1
 - 상태: draft
 
-### anliegen | /ˈanˌliːɡn̩/
+### Anliegen | /ˈanˌliːɡn̩/
 - 품사: 명사
 - 뜻:
   1. 요청 사항, 용건
@@ -1703,7 +1703,7 @@
   - vol3-16 / 응용 대화 1
 - 상태: draft
 
-### anmeldung | /ˈanmɛldʊŋ/
+### Anmeldung | /ˈanmɛldʊŋ/
 - 품사: 명사
 - 뜻:
   1. 신고, 등록
@@ -1712,7 +1712,7 @@
   - vol3-06 / 응용 대화 1
 - 상태: draft
 
-### anmerkung | /ˈanmɛʁkʊŋ/
+### Anmerkung | /ˈanmɛʁkʊŋ/
 - 품사: 명사
 - 뜻:
   1. 의견, 언급
@@ -1720,7 +1720,7 @@
   - vol8-17 / 응용 대화 1
 - 상태: draft
 
-### anmerkungen | /ˈanmɛʁkʊŋən/
+### Anmerkungen | /ˈanmɛʁkʊŋən/
 - 품사: 명사
 - 뜻:
   1. 의견들
@@ -1729,7 +1729,7 @@
   - vol5-12 / 기본 대화 1
 - 상태: draft
 
-### anna | /ˈana/
+### Anna | /ˈana/
 - 품사: 명사
 - 뜻:
   1. 안나 (이름)
@@ -1767,7 +1767,7 @@
   - vol8-17 / 묶음 단어 2
 - 상태: draft
 
-### anpassung | /ˈanpasʊŋ/
+### Anpassung | /ˈanpasʊŋ/
 - 품사: 명사
 - 뜻:
   1. 조정
@@ -1802,7 +1802,7 @@
   - vol6-12 / 응용 대화 1
 - 상태: draft
 
-### anruf | /ˈanʁuːf/
+### Anruf | /ˈanʁuːf/
 - 품사: 명사
 - 뜻:
   1. 전화
@@ -1820,7 +1820,7 @@
   - vol1-15 / 주요 단어
 - 상태: draft
 
-### ansatz | /ˈanzats/
+### Ansatz | /ˈanzats/
 - 품사: 명사
 - 뜻:
   1. 책정액, 접근
@@ -1847,7 +1847,7 @@
   - vol6-01 / 응용 대화 1
 - 상태: draft
 
-### anschluss | /ˈanʃlʊs/
+### Anschluss | /ˈanʃlʊs/
 - 품사: 명사
 - 뜻:
   1. 환승편, 연결
@@ -1856,7 +1856,7 @@
   - vol3-03 / 기본 대화 1
 - 상태: draft
 
-### anschlussflug | /ˈanʃlʊsˌfluːk/
+### Anschlussflug | /ˈanʃlʊsˌfluːk/
 - 품사: 명사
 - 뜻:
   1. 환승 항공편
@@ -1902,7 +1902,7 @@
   - vol7-18 / 기본 대화 1
 - 상태: draft
 
-### ansprechpartner | /ˈanʃpʁɛçˌpaʁtnɐ/
+### Ansprechpartner | /ˈanʃpʁɛçˌpaʁtnɐ/
 - 품사: 명사
 - 뜻:
   1. 담당자
@@ -1912,7 +1912,7 @@
   - vol7-03 / 응용 대화 1
 - 상태: draft
 
-### ansprüchen | /ˈanʃpʁʏçn̩/
+### Ansprüchen | /ˈanʃpʁʏçn̩/
 - 품사: 명사
 - 뜻:
   1. 청구
@@ -1920,7 +1920,7 @@
   - vol6-18 / 기본 대화 1
 - 상태: draft
 
-### anstieg | /ˈanʃtiːk/
+### Anstieg | /ˈanʃtiːk/
 - 품사: 명사
 - 뜻:
   1. 상승
@@ -1936,7 +1936,7 @@
   - vol7-06 / 응용 대화 1
 - 상태: draft
 
-### anteil | /ˈantaɪ̯l/
+### Anteil | /ˈantaɪ̯l/
 - 품사: 명사
 - 뜻:
   1. 분담액, 몫
@@ -1948,7 +1948,7 @@
   - vol8-03 / 응용 대화 1
 - 상태: draft
 
-### anträge | /ˈantʁɛːɡə/
+### Anträge | /ˈantʁɛːɡə/
 - 품사: 명사
 - 뜻:
   1. 신청서들
@@ -1956,7 +1956,7 @@
   - vol5-02 / 기본 대화 1
 - 상태: draft
 
-### antwort | /ˈantvɔʁt/
+### Antwort | /ˈantvɔʁt/
 - 품사: 명사
 - 뜻:
   1. 답변
@@ -2009,7 +2009,7 @@
   - vol6-19 / 응용 대화 1
 - 상태: draft
 
-### anzahlung | /ˈant͡saːlʊŋ/
+### Anzahlung | /ˈant͡saːlʊŋ/
 - 품사: 명사
 - 뜻:
   1. 선수금
@@ -2017,7 +2017,7 @@
   - vol6-11 / 기본 대화 1
 - 상태: draft
 
-### anzeige | /ˈant͡saɪ̯ɡə/
+### Anzeige | /ˈant͡saɪ̯ɡə/
 - 품사: 명사
 - 뜻:
   1. 신고
@@ -2034,7 +2034,7 @@
   - vol8-08 / 묶음 단어 2
 - 상태: draft
 
-### anzeigenbestätigung | /ˈant͡saɪ̯ɡn̩bəˌʃtɛːtɪɡʊŋ/
+### Anzeigenbestätigung | /ˈant͡saɪ̯ɡn̩bəˌʃtɛːtɪɡʊŋ/
 - 품사: 명사
 - 뜻:
   1. 신고 확인서
@@ -2050,7 +2050,7 @@
   - vol7-08 / 응용 대화 1
 - 상태: draft
 
-### apfelkuchen | /ˈapfl̩ˌkuːxn̩/
+### Apfelkuchen | /ˈapfl̩ˌkuːxn̩/
 - 품사: 명사
 - 뜻:
   1. 사과 케이크
@@ -2058,7 +2058,7 @@
   - vol1-01 / 응용 대화 1
 - 상태: draft
 
-### apfelsaft | /ˈapfl̩ˌzaft/
+### Apfelsaft | /ˈapfl̩ˌzaft/
 - 품사: 명사
 - 뜻:
   1. 사과주스
@@ -2066,7 +2066,7 @@
   - vol3-15 / 응용 대화 1
 - 상태: draft
 
-### apotheke | /apoˈteːkə/
+### Apotheke | /apoˈteːkə/
 - 품사: 명사
 - 뜻:
   1. 약국
@@ -2074,7 +2074,7 @@
   - vol2-19 / 응용 대화 1
 - 상태: draft
 
-### app | /ɛp/
+### App | /ɛp/
 - 품사: 명사
 - 뜻:
   1. 앱
@@ -2082,7 +2082,7 @@
   - vol1-11 / 응용 대화 1
 - 상태: draft
 
-### april | /aˈpʁiːl/
+### April | /aˈpʁiːl/
 - 품사: 명사
 - 뜻:
   1. 4월
@@ -2090,7 +2090,7 @@
   - vol4-13 / 응용 대화 1
 - 상태: draft
 
-### arbeit | /ˈaʁbaɪ̯t/
+### Arbeit | /ˈaʁbaɪ̯t/
 - 품사: 명사
 - 뜻:
   1. 일, 업무
@@ -2121,7 +2121,7 @@
   - vol7-16 / 응용 대화 1
 - 상태: draft
 
-### arbeitsaufwand | /ˈaʁbaɪ̯t͡sʔaʊ̯fvant/
+### Arbeitsaufwand | /ˈaʁbaɪ̯t͡sʔaʊ̯fvant/
 - 품사: 명사
 - 뜻:
   1. 업무량
@@ -2129,7 +2129,7 @@
   - vol5-02 / 응용 대화 1
 - 상태: draft
 
-### arbeitshandbuch | /ˈaʁbaɪ̯t͡shantˌbuːx/
+### Arbeitshandbuch | /ˈaʁbaɪ̯t͡shantˌbuːx/
 - 품사: 명사
 - 뜻:
   1. 업무 매뉴얼
@@ -2137,7 +2137,7 @@
   - vol5-08 / 기본 대화 1
 - 상태: draft
 
-### arbeitsplatz | /ˈaʁbaɪ̯t͡sˌplats/
+### Arbeitsplatz | /ˈaʁbaɪ̯t͡sˌplats/
 - 품사: 명사
 - 뜻:
   1. 근무 자리
@@ -2145,7 +2145,7 @@
   - vol4-14 / 기본 대화 1
 - 상태: draft
 
-### arbeitstage | /ˈaʁbaɪ̯t͡sˌtaːɡə/
+### Arbeitstage | /ˈaʁbaɪ̯t͡sˌtaːɡə/
 - 품사: 명사
 - 뜻:
   1. 작업일
@@ -2178,7 +2178,7 @@
   - vol7-13 / 기본 대화 1
 - 상태: draft
 
-### argument | /aʁɡuˈmɛnt/
+### Argument | /aʁɡuˈmɛnt/
 - 품사: 명사
 - 뜻:
   1. 논거
@@ -2187,7 +2187,7 @@
   - vol8-10 / 응용 대화 1
 - 상태: draft
 
-### argumentation | /aʁɡumɛntaˈt͡si̯oːn/
+### Argumentation | /aʁɡumɛntaˈt͡si̯oːn/
 - 품사: 명사
 - 뜻:
   1. 논리, 논증
@@ -2195,7 +2195,7 @@
   - vol5-12 / 기본 대화 1
 - 상태: draft
 
-### ärmel | /ˈɛʁml̩/
+### Ärmel | /ˈɛʁml̩/
 - 품사: 명사
 - 뜻:
   1. 소매
@@ -2204,7 +2204,7 @@
   - vol3-12 / 응용 대화 1
 - 상태: draft
 
-### artikel | /aʁˈtiːkl̩/
+### Artikel | /aʁˈtiːkl̩/
 - 품사: 명사
 - 뜻:
   1. 물품, 기사
@@ -2212,7 +2212,7 @@
   - vol3-18 / 응용 대화 1
 - 상태: draft
 
-### arzt | /aːɐ̯t͡st/
+### Arzt | /aːɐ̯t͡st/
 - 품사: 명사
 - 뜻:
   1. 의사
@@ -2302,7 +2302,7 @@
   - vol8-17 / 기본 대화 1
 - 상태: draft
 
-### audioguide | /ˈaʊ̯di̯oˌɡaɪ̯t/
+### Audioguide | /ˈaʊ̯di̯oˌɡaɪ̯t/
 - 품사: 명사
 - 뜻:
   1. 오디오 가이드
@@ -2471,7 +2471,7 @@
   - vol2-09 / 주요 단어
 - 상태: draft
 
-### aufbewahrung | /ˈaʊ̯fbəvaːʁʊŋ/
+### Aufbewahrung | /ˈaʊ̯fbəvaːʁʊŋ/
 - 품사: 명사
 - 뜻:
   1. 보관
@@ -2479,7 +2479,7 @@
   - vol2-09 / 응용 대화 1
 - 상태: draft
 
-### aufenthalts | /ˈaʊ̯fʔɛnthalts/
+### Aufenthalts | /ˈaʊ̯fʔɛnthalts/
 - 품사: 명사
 - 뜻:
   1. 체류
@@ -2503,7 +2503,7 @@
   - vol8-09 / 주요 단어
 - 상태: draft
 
-### aufgabe | /ˈaʊ̯fɡaːbə/
+### Aufgabe | /ˈaʊ̯fɡaːbə/
 - 품사: 명사
 - 뜻:
   1. 과제, 업무
@@ -2516,7 +2516,7 @@
   - vol7-18 / 응용 대화 1
 - 상태: draft
 
-### aufgaben | /ˈaʊ̯fɡaːbn̩/
+### Aufgaben | /ˈaʊ̯fɡaːbn̩/
 - 품사: 명사
 - 뜻:
   1. 업무들
@@ -2534,7 +2534,7 @@
   - vol8-14 / 기본 대화 1
 - 상태: draft
 
-### aufgabenliste | /ˈaʊ̯fɡaːbn̩ˌlɪstə/
+### Aufgabenliste | /ˈaʊ̯fɡaːbn̩ˌlɪstə/
 - 품사: 명사
 - 뜻:
   1. 업무 목록
@@ -2542,7 +2542,7 @@
   - vol5-16 / 응용 대화 1
 - 상태: draft
 
-### aufgabenteilung | /ˈaʊ̯fɡaːbn̩ˌtaɪ̯lʊŋ/
+### Aufgabenteilung | /ˈaʊ̯fɡaːbn̩ˌtaɪ̯lʊŋ/
 - 품사: 명사
 - 뜻:
   1. 업무 분담
@@ -2551,7 +2551,7 @@
   - vol6-16 / 응용 대화 1
 - 상태: draft
 
-### aufgabenverteilung | /ˈaʊ̯fɡaːbn̩fɛɐ̯ˌtaɪ̯lʊŋ/
+### Aufgabenverteilung | /ˈaʊ̯fɡaːbn̩fɛɐ̯ˌtaɪ̯lʊŋ/
 - 품사: 명사
 - 뜻:
   1. 업무 분장
@@ -2673,7 +2673,7 @@
   - vol8-19 / 묶음 단어 1
 - 상태: draft
 
-### aufmerksamkeit | /ˈaʊ̯fmɛʁkzaːmkaɪ̯t/
+### Aufmerksamkeit | /ˈaʊ̯fmɛʁkzaːmkaɪ̯t/
 - 품사: 명사
 - 뜻:
   1. 관심, 주의
@@ -2692,7 +2692,7 @@
   - vol8-11 / 묶음 단어 2
 - 상태: draft
 
-### aufpreis | /ˈaʊ̯fˌpʁaɪ̯s/
+### Aufpreis | /ˈaʊ̯fˌpʁaɪ̯s/
 - 품사: 명사
 - 뜻:
   1. 할증료
@@ -2729,7 +2729,7 @@
   - vol6-04 / 묶음 단어 2
 - 상태: draft
 
-### aufschlag | /ˈaʊ̯fʃlaːk/
+### Aufschlag | /ˈaʊ̯fʃlaːk/
 - 품사: 명사
 - 뜻:
   1. 인상, 할증
@@ -2775,7 +2775,7 @@
   - vol8-14 / 기본 대화 1
 - 상태: draft
 
-### aufteilung | /ˈaʊ̯ftaɪ̯lʊŋ/
+### Aufteilung | /ˈaʊ̯ftaɪ̯lʊŋ/
 - 품사: 명사
 - 뜻:
   1. 분할
@@ -2785,7 +2785,7 @@
   - vol6-16 / 기본 대화 1
 - 상태: draft
 
-### auftrag | /ˈaʊ̯ftʁaːk/
+### Auftrag | /ˈaʊ̯ftʁaːk/
 - 품사: 명사
 - 뜻:
   1. 주문, 의뢰
@@ -2794,7 +2794,7 @@
   - vol7-02 / 기본 대화 1
 - 상태: draft
 
-### auftragserteilung | /ˈaʊ̯ftʁaːksʔɛɐ̯ˌtaɪ̯lʊŋ/
+### Auftragserteilung | /ˈaʊ̯ftʁaːksʔɛɐ̯ˌtaɪ̯lʊŋ/
 - 품사: 명사
 - 뜻:
   1. 주문
@@ -2802,7 +2802,7 @@
   - vol6-11 / 기본 대화 1
 - 상태: draft
 
-### auftragssumme | /ˈaʊ̯ftʁaːksˌzʊmə/
+### Auftragssumme | /ˈaʊ̯ftʁaːksˌzʊmə/
 - 품사: 명사
 - 뜻:
   1. 주문 금액
@@ -2810,7 +2810,7 @@
   - vol6-11 / 응용 대화 1
 - 상태: draft
 
-### auftragswerts | /ˈaʊ̯ftʁaːksveːɐ̯t͡s/
+### Auftragswerts | /ˈaʊ̯ftʁaːksveːɐ̯t͡s/
 - 품사: 명사
 - 뜻:
   1. 주문 금액
@@ -2820,7 +2820,7 @@
   - vol6-19 / 응용 대화 1
 - 상태: draft
 
-### aufwand | /ˈaʊ̯fvant/
+### Aufwand | /ˈaʊ̯fvant/
 - 품사: 명사
 - 뜻:
   1. 공수, 비용
@@ -2836,7 +2836,7 @@
   - vol8-02 / 묶음 단어 2
 - 상태: draft
 
-### aufzug | /ˈaʊ̯ft͡suːk/
+### Aufzug | /ˈaʊ̯ft͡suːk/
 - 품사: 명사
 - 뜻:
   1. 엘리베이터
@@ -2852,7 +2852,7 @@
   - vol4-07 / 응용 대화 1
 - 상태: draft
 
-### augenblick | /ˈaʊ̯ɡn̩ˌblɪk/
+### Augenblick | /ˈaʊ̯ɡn̩ˌblɪk/
 - 품사: 명사
 - 뜻:
   1. 잠시
@@ -2932,7 +2932,7 @@
   - vol2-20 / 주요 단어
 - 상태: draft
 
-### ausdruck | /ˈaʊ̯sdʁʊk/
+### Ausdruck | /ˈaʊ̯sdʁʊk/
 - 품사: 명사
 - 뜻:
   1. 표현
@@ -2965,7 +2965,7 @@
   - vol7-07 / 응용 대화 1
 - 상태: draft
 
-### ausfall | /ˈaʊ̯sfal/
+### Ausfall | /ˈaʊ̯sfal/
 - 품사: 명사
 - 뜻:
   1. 장애, 고장
@@ -2982,7 +2982,7 @@
   - vol6-12 / 기본 대화 1
 - 상태: draft
 
-### ausflug | /ˈaʊ̯sfluːk/
+### Ausflug | /ˈaʊ̯sfluːk/
 - 품사: 명사
 - 뜻:
   1. 나들이
@@ -3001,7 +3001,7 @@
   - vol3-16 / 묶음 단어 2
 - 상태: draft
 
-### ausgang | /ˈaʊ̯sɡaŋ/
+### Ausgang | /ˈaʊ̯sɡaŋ/
 - 품사: 명사
 - 뜻:
   1. 출구
@@ -3011,7 +3011,7 @@
   - vol2-15 / 응용 대화 1
 - 상태: draft
 
-### ausgangspunkt | /ˈaʊ̯sɡaŋsˌpʊŋkt/
+### Ausgangspunkt | /ˈaʊ̯sɡaŋsˌpʊŋkt/
 - 품사: 명사
 - 뜻:
   1. 출발점
@@ -3110,7 +3110,7 @@
   - vol8-16 / 묶음 단어 1
 - 상태: draft
 
-### ausland | /ˈaʊ̯slant/
+### Ausland | /ˈaʊ̯slant/
 - 품사: 명사
 - 뜻:
   1. 해외
@@ -3128,7 +3128,7 @@
   - vol2-15 / 응용 대화 1
 - 상태: draft
 
-### auslieferung | /ˈaʊ̯sliːfəʁʊŋ/
+### Auslieferung | /ˈaʊ̯sliːfəʁʊŋ/
 - 품사: 명사
 - 뜻:
   1. 출하, 인도
@@ -3175,7 +3175,7 @@
   - vol8-12 / 주요 단어
 - 상태: draft
 
-### aussage | /ˈaʊ̯szaːɡə/
+### Aussage | /ˈaʊ̯szaːɡə/
 - 품사: 명사
 - 뜻:
   1. 주장, 진술
@@ -3255,7 +3255,7 @@
   - vol2-18 / 묶음 단어 2
 - 상태: draft
 
-### austausch | /ˈaʊ̯staʊ̯ʃ/
+### Austausch | /ˈaʊ̯staʊ̯ʃ/
 - 품사: 명사
 - 뜻:
   1. 교류, 소통
@@ -3283,7 +3283,7 @@
   - vol1-13 / 주요 단어
 - 상태: draft
 
-### ausweis | /ˈaʊ̯svaɪ̯s/
+### Ausweis | /ˈaʊ̯svaɪ̯s/
 - 품사: 명사
 - 뜻:
   1. 신분증
@@ -3319,7 +3319,7 @@
   - vol6-17 / 기본 대화 1
 - 상태: draft
 
-### auto | /ˈaʊ̯to/
+### Auto | /ˈaʊ̯to/
 - 품사: 명사
 - 뜻:
   1. 자동차
@@ -3328,7 +3328,7 @@
   - vol2-13 / 응용 대화 1
 - 상태: draft
 
-### autobahn | /ˈaʊ̯tobaːn/
+### Autobahn | /ˈaʊ̯tobaːn/
 - 품사: 명사
 - 뜻:
   1. 고속도로
@@ -3336,7 +3336,7 @@
   - vol2-10 / 응용 대화 1
 - 상태: draft
 
-### automaten | /aʊ̯toˈmaːtn̩/
+### Automaten | /aʊ̯toˈmaːtn̩/
 - 품사: 명사
 - 뜻:
   1. 자동판매기
@@ -3346,7 +3346,7 @@
   - vol3-06 / 기본 대화 1
 - 상태: draft
 
-### automatikgetriebe | /aʊ̯toˈmaːtɪkɡəˌtʁiːbə/
+### Automatikgetriebe | /aʊ̯toˈmaːtɪkɡəˌtʁiːbə/
 - 품사: 명사
 - 뜻:
   1. 자동변속기

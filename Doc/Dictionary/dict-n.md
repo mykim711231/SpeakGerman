@@ -77,7 +77,7 @@
   - vol6-06 / 묶음 단어 2
 - 상태: draft
 
-### nachbarn | /ˈnaːxbaʁn/
+### Nachbarn | /ˈnaːxbaʁn/
 - 품사: 명사
 - 뜻:
   1. 이웃들
@@ -86,7 +86,7 @@
   - vol3-19 / 응용 대화 1
 - 상태: draft
 
-### nachbarschaft | /ˈnaːxbaːɐ̯ʃaft/
+### Nachbarschaft | /ˈnaːxbaːɐ̯ʃaft/
 - 품사: 명사
 - 뜻:
   1. 이웃, 동네 사람들
@@ -111,7 +111,7 @@
   - vol7-12 / 주요 단어
 - 상태: draft
 
-### nachfrage | /ˈnaːxfʁaːɡə/
+### Nachfrage | /ˈnaːxfʁaːɡə/
 - 품사: 명사
 - 뜻:
   1. 수요, 문의
@@ -138,7 +138,7 @@
   - vol8-17 / 주요 단어
 - 상태: draft
 
-### nachfrist | /ˈnaːxfʁɪst/
+### Nachfrist | /ˈnaːxfʁɪst/
 - 품사: 명사
 - 뜻:
   1. 유예 기간, 추가 기한
@@ -242,7 +242,7 @@
   - vol8-18 / 묶음 단어 2
 - 상태: draft
 
-### nachmittag | /ˈnaːxmɪtaːk/
+### Nachmittag | /ˈnaːxmɪtaːk/
 - 품사: 명사
 - 뜻:
   1. 오후
@@ -252,7 +252,7 @@
   - vol6-20 / 응용 대화 1
 - 상태: draft
 
-### nachname | /ˈnaːxnaːmə/
+### Nachname | /ˈnaːxnaːmə/
 - 품사: 명사
 - 뜻:
   1. 성(姓)
@@ -278,7 +278,7 @@
   - vol5-06 / 묶음 단어 1
 - 상태: draft
 
-### nachricht | /ˈnaːxʁɪçt/
+### Nachricht | /ˈnaːxʁɪçt/
 - 품사: 명사
 - 뜻:
   1. 메시지, 소식
@@ -290,7 +290,7 @@
   - vol7-10 / 응용 대화 1
 - 상태: draft
 
-### nachrichten | /ˈnaːxʁɪçtn̩/
+### Nachrichten | /ˈnaːxʁɪçtn̩/
 - 품사: 명사
 - 뜻:
   1. 메시지들, 뉴스
@@ -381,7 +381,7 @@
   - vol4-18 / 응용 대화 1
 - 상태: draft
 
-### nächte | /ˈnɛçtə/
+### Nächte | /ˈnɛçtə/
 - 품사: 명사
 - 뜻:
   1. 밤들 (Nacht의 복수)
@@ -398,7 +398,7 @@
   - vol7-04 / 응용 대화 1
 - 상태: draft
 
-### nachverfolgung | /ˈnaːxfɛɐ̯fɔlɡʊŋ/
+### Nachverfolgung | /ˈnaːxfɛɐ̯fɔlɡʊŋ/
 - 품사: 명사
 - 뜻:
   1. 후속 점검, 추적
@@ -471,7 +471,7 @@
   - vol6-14 / 기본 대화 1
 - 상태: draft
 
-### nachzahlung | /ˈnaːxt͡saːlʊŋ/
+### Nachzahlung | /ˈnaːxt͡saːlʊŋ/
 - 품사: 명사
 - 뜻:
   1. 추가 지급, 추납
@@ -479,7 +479,7 @@
   - vol6-17 / 응용 대화 1
 - 상태: draft
 
-### nähe | /ˈnɛːə/
+### Nähe | /ˈnɛːə/
 - 품사: 명사
 - 뜻:
   1. 근처, 가까움
@@ -487,7 +487,7 @@
   - vol2-14 / 응용 대화 1
 - 상태: draft
 
-### name | /ˈnaːmə/
+### Name | /ˈnaːmə/
 - 품사: 명사
 - 뜻:
   1. 이름
@@ -495,7 +495,7 @@
   - vol3-17 / 기본 대화 1
 - 상태: draft
 
-### namen | /ˈnaːmən/
+### Namen | /ˈnaːmən/
 - 품사: 명사
 - 뜻:
   1. 이름
@@ -507,7 +507,7 @@
   - vol8-12 / 응용 대화 1
 - 상태: draft
 
-### namensschild | /ˈnaːmənsʃɪlt/
+### Namensschild | /ˈnaːmənsʃɪlt/
 - 품사: 명사
 - 뜻:
   1. 이름표
@@ -585,7 +585,7 @@
   - vol1-13 / 응용 대화 1
 - 상태: draft
 
-### nebenkosten | /ˈneːbn̩kɔstn̩/
+### Nebenkosten | /ˈneːbn̩kɔstn̩/
 - 품사: 명사
 - 뜻:
   1. 관리비, 부대비용
@@ -756,7 +756,7 @@
   - vol6-11 / 기본 대화 1
 - 상태: draft
 
-### nettoumsatz | /ˈnɛtoʔʊmzat͡s/
+### Nettoumsatz | /ˈnɛtoʔʊmzat͡s/
 - 품사: 명사
 - 뜻:
   1. 순매출
@@ -853,7 +853,7 @@
   - vol5-04 / 기본 대화 1
 - 상태: draft
 
-### neumann | /ˈnɔɪ̯man/
+### Neumann | /ˈnɔɪ̯man/
 - 품사: 명사
 - 뜻:
   1. 노이만 (인명)
@@ -1194,7 +1194,7 @@
   - vol8-19 / 기본 대화 1
 - 상태: draft
 
-### nord | /nɔʁt/
+### Nord | /nɔʁt/
 - 품사: 명사
 - 뜻:
   1. 북쪽
@@ -1202,7 +1202,7 @@
   - vol1-03 / 응용 대화 1
 - 상태: draft
 
-### norm | /nɔʁm/
+### Norm | /nɔʁm/
 - 품사: 명사
 - 뜻:
   1. 규격, 기준
@@ -1250,7 +1250,7 @@
   - vol2-18 / 기본 대화 1
 - 상태: draft
 
-### notion | /ˈnoʊʃn̩/
+### Notion | /ˈnoʊʃn̩/
 - 품사: 명사
 - 뜻:
   1. 노션 (앱 이름)
@@ -1266,7 +1266,7 @@
   - vol1-08 / 기본 대화 1
 - 상태: draft
 
-### nummer | /ˈnʊmɐ/
+### Nummer | /ˈnʊmɐ/
 - 품사: 명사
 - 뜻:
   1. 번호, 사이즈
@@ -1327,7 +1327,7 @@
   - vol8-17 / 응용 대화 1
 - 상태: draft
 
-### nüsse | /ˈnʏsə/
+### Nüsse | /ˈnʏsə/
 - 품사: 명사
 - 뜻:
   1. 견과류 (Nuss의 복수)
@@ -1346,7 +1346,7 @@
   - vol8-12 / 응용 대화 1
 - 상태: draft
 
-### nutzer | /ˈnʊt͡sɐ/
+### Nutzer | /ˈnʊt͡sɐ/
 - 품사: 명사
 - 뜻:
   1. 사용자
@@ -1354,7 +1354,7 @@
   - vol4-15 / 기본 대화 1
 - 상태: draft
 
-### nutzung | /ˈnʊt͡sʊŋ/
+### Nutzung | /ˈnʊt͡sʊŋ/
 - 품사: 명사
 - 뜻:
   1. 사용, 이용

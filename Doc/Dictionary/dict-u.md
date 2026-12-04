@@ -2,7 +2,7 @@
 
 단어 수: 137
 
-### u | /uː/
+### U | /uː/
 - 품사: 명사
 - 뜻:
   1. 지하철 U 노선
@@ -12,7 +12,7 @@
   - vol2-14 / 응용 대화 1
 - 상태: draft
 
-### u2 | /uː t͡svaɪ̯/
+### U2 | /uː t͡svaɪ̯/
 - 품사: 명사
 - 뜻:
   1. 지하철 U2 노선
@@ -21,7 +21,7 @@
   - vol2-11 / 기본 대화 1
 - 상태: draft
 
-### u5 | /uː fʏnf/
+### U5 | /uː fʏnf/
 - 품사: 명사
 - 뜻:
   1. 지하철 U5 노선
@@ -45,7 +45,7 @@
   - vol1-07 / 기본 대화 1
 - 상태: draft
 
-### übelkeit | /ˈyːbl̩kaɪ̯t/
+### Übelkeit | /ˈyːbl̩kaɪ̯t/
 - 품사: 명사
 - 뜻:
   1. 메스꺼움
@@ -150,7 +150,7 @@
   - vol6-07 / 응용 대화 1
 - 상태: draft
 
-### überblick | /ˈyːbɐblɪk/
+### Überblick | /ˈyːbɐblɪk/
 - 품사: 명사
 - 뜻:
   1. 개요
@@ -185,7 +185,7 @@
   - vol5-10 / 묶음 단어 1
 - 상태: draft
 
-### übergabe | /ˈyːbɐɡaːbə/
+### Übergabe | /ˈyːbɐɡaːbə/
 - 품사: 명사
 - 뜻:
   1. 인계
@@ -194,7 +194,7 @@
   - vol5-09 / 응용 대화 1
 - 상태: draft
 
-### übergabedatei | /ˈyːbɐɡaːbədaˌtaɪ̯/
+### Übergabedatei | /ˈyːbɐɡaːbədaˌtaɪ̯/
 - 품사: 명사
 - 뜻:
   1. 인계 파일
@@ -202,7 +202,7 @@
   - vol5-01 / 응용 대화 1
 - 상태: draft
 
-### übergängen | /ˈyːbɐɡɛŋən/
+### Übergängen | /ˈyːbɐɡɛŋən/
 - 품사: 명사
 - 뜻:
   1. 전환 부분
@@ -256,7 +256,7 @@
   - vol7-04 / 응용 대화 1
 - 상태: draft
 
-### überlegungen | /ˌyːbɐˈleːɡʊŋən/
+### Überlegungen | /ˌyːbɐˈleːɡʊŋən/
 - 품사: 명사
 - 뜻:
   1. 고려, 생각
@@ -356,7 +356,7 @@
   - vol5-07 / 묶음 단어 1
 - 상태: draft
 
-### überprüfung | /ˌyːbɐˈpʁyːfʊŋ/
+### Überprüfung | /ˌyːbɐˈpʁyːfʊŋ/
 - 품사: 명사
 - 뜻:
   1. 검토, 점검
@@ -390,7 +390,7 @@
   - vol4-12 / 주요 단어
 - 상태: draft
 
-### überschreitung | /ˌyːbɐˈʃʁaɪ̯tʊŋ/
+### Überschreitung | /ˌyːbɐˈʃʁaɪ̯tʊŋ/
 - 품사: 명사
 - 뜻:
   1. 초과
@@ -398,7 +398,7 @@
   - vol4-12 / 응용 대화 1
 - 상태: draft
 
-### übersicht | /ˈyːbɐzɪçt/
+### Übersicht | /ˈyːbɐzɪçt/
 - 품사: 명사
 - 뜻:
   1. 개요, 요약
@@ -426,7 +426,7 @@
   - vol6-17 / 응용 대화 1
 - 상태: draft
 
-### überstunden | /ˈyːbɐʃtʊndn̩/
+### Überstunden | /ˈyːbɐʃtʊndn̩/
 - 품사: 명사
 - 뜻:
   1. 초과 근무
@@ -452,7 +452,7 @@
   - vol1-08 / 묶음 단어 2
 - 상태: draft
 
-### überweisung | /ˌyːbɐˈvaɪ̯zʊŋ/
+### Überweisung | /ˌyːbɐˈvaɪ̯zʊŋ/
 - 품사: 명사
 - 뜻:
   1. 의뢰서, 송금
@@ -460,7 +460,7 @@
   - vol3-17 / 응용 대화 1
 - 상태: draft
 
-### überweisungsschein | /ˌyːbɐˈvaɪ̯zʊŋsʃaɪ̯n/
+### Überweisungsschein | /ˌyːbɐˈvaɪ̯zʊŋsʃaɪ̯n/
 - 품사: 명사
 - 뜻:
   1. 진료 의뢰서
@@ -529,7 +529,7 @@
   - vol6-20 / 응용 대화 1
 - 상태: draft
 
-### uhr | /uːɐ̯/
+### Uhr | /uːɐ̯/
 - 품사: 명사
 - 뜻:
   1. 시, 시계
@@ -573,7 +573,7 @@
   - vol8-18 / 응용 대화 1
 - 상태: draft
 
-### uhrzeit | /ˈuːɐ̯t͡saɪ̯t/
+### Uhrzeit | /ˈuːɐ̯t͡saɪ̯t/
 - 품사: 명사
 - 뜻:
   1. 시각
@@ -668,7 +668,7 @@
   - vol4-17 / 주요 단어
 - 상태: draft
 
-### umfang | /ˈʊmfaŋ/
+### Umfang | /ˈʊmfaŋ/
 - 품사: 명사
 - 뜻:
   1. 범위, 규모
@@ -687,7 +687,7 @@
   - vol8-05 / 응용 대화 1
 - 상태: draft
 
-### umfeld | /ˈʊmfɛlt/
+### Umfeld | /ˈʊmfɛlt/
 - 품사: 명사
 - 뜻:
   1. 환경, 주변
@@ -695,7 +695,7 @@
   - vol4-13 / 기본 대화 1
 - 상태: draft
 
-### umfrage | /ˈʊmfʁaːɡə/
+### Umfrage | /ˈʊmfʁaːɡə/
 - 품사: 명사
 - 뜻:
   1. 설문
@@ -704,7 +704,7 @@
   - vol8-09 / 응용 대화 1
 - 상태: draft
 
-### umgang | /ˈʊmɡaŋ/
+### Umgang | /ˈʊmɡaŋ/
 - 품사: 명사
 - 뜻:
   1. 대응, 대처
@@ -721,7 +721,7 @@
   - vol7-19 / 기본 대화 1
 - 상태: draft
 
-### umkleidekabine | /ˈʊmklaɪ̯dəkaˌbiːnə/
+### Umkleidekabine | /ˈʊmklaɪ̯dəkaˌbiːnə/
 - 품사: 명사
 - 뜻:
   1. 탈의실
@@ -738,7 +738,7 @@
   - vol4-17 / 주요 단어
 - 상태: draft
 
-### umsatz | /ˈʊmzat͡s/
+### Umsatz | /ˈʊmzat͡s/
 - 품사: 명사
 - 뜻:
   1. 매출
@@ -746,7 +746,7 @@
   - vol4-20 / 기본 대화 1
 - 상태: draft
 
-### umsatzvolumen | /ˈʊmzat͡svoˌluːmən/
+### Umsatzvolumen | /ˈʊmzat͡svoˌluːmən/
 - 품사: 명사
 - 뜻:
   1. 매출 규모
@@ -754,7 +754,7 @@
   - vol6-17 / 기본 대화 1
 - 상태: draft
 
-### umsatzzahlen | /ˈʊmzat͡sˌt͡saːlən/
+### Umsatzzahlen | /ˈʊmzat͡sˌt͡saːlən/
 - 품사: 명사
 - 뜻:
   1. 매출 수치
@@ -762,7 +762,7 @@
   - vol6-17 / 응용 대화 1
 - 상태: draft
 
-### umschichtung | /ˈʊmʃɪçtʊŋ/
+### Umschichtung | /ˈʊmʃɪçtʊŋ/
 - 품사: 명사
 - 뜻:
   1. 전용, 재배분
@@ -770,7 +770,7 @@
   - vol4-12 / 응용 대화 1
 - 상태: draft
 
-### umschlag | /ˈʊmʃlaːk/
+### Umschlag | /ˈʊmʃlaːk/
 - 품사: 명사
 - 뜻:
   1. 표지
@@ -787,7 +787,7 @@
   - vol8-17 / 주요 단어
 - 상태: draft
 
-### umsetzung | /ˈʊmzɛt͡sʊŋ/
+### Umsetzung | /ˈʊmzɛt͡sʊŋ/
 - 품사: 명사
 - 뜻:
   1. 실행, 이행
@@ -820,7 +820,7 @@
   - vol8-14 / 묶음 단어 1
 - 상태: draft
 
-### umstellung | /ˈʊmʃtɛlʊŋ/
+### Umstellung | /ˈʊmʃtɛlʊŋ/
 - 품사: 명사
 - 뜻:
   1. 전환
@@ -838,7 +838,7 @@
   - vol7-11 / 응용 대화 1
 - 상태: draft
 
-### umtausch | /ˈʊmtaʊ̯ʃ/
+### Umtausch | /ˈʊmtaʊ̯ʃ/
 - 품사: 명사
 - 뜻:
   1. 교환, 환전
@@ -882,7 +882,7 @@
   - vol3-20 / 주요 단어
 - 상태: draft
 
-### umzug | /ˈʊmt͡suːk/
+### Umzug | /ˈʊmt͡suːk/
 - 품사: 명사
 - 뜻:
   1. 이사
@@ -1498,7 +1498,7 @@
   - vol7-18 / 기본 대화 1
 - 상태: draft
 
-### untergeschoss | /ˈʊntɐɡəˌʃɔs/
+### Untergeschoss | /ˈʊntɐɡəˌʃɔs/
 - 품사: 명사
 - 뜻:
   1. 지하층
@@ -1507,7 +1507,7 @@
   - vol2-08 / 기본 대화 1
 - 상태: draft
 
-### unterlagen | /ˈʊntɐlaːɡn̩/
+### Unterlagen | /ˈʊntɐlaːɡn̩/
 - 품사: 명사
 - 뜻:
   1. 서류
@@ -1526,7 +1526,7 @@
   - vol7-15 / 기본 대화 1
 - 상태: draft
 
-### unternehmen | /ˌʊntɐˈneːmən/
+### Unternehmen | /ˌʊntɐˈneːmən/
 - 품사: 명사
 - 뜻:
   1. 기업
@@ -1534,7 +1534,7 @@
   - vol6-14 / 기본 대화 1
 - 상태: draft
 
-### unterricht | /ˈʊntɐʁɪçt/
+### Unterricht | /ˈʊntɐʁɪçt/
 - 품사: 명사
 - 뜻:
   1. 수업
@@ -1560,7 +1560,7 @@
   - vol5-04 / 기본 대화 1
 - 상태: draft
 
-### unterschied | /ˈʊntɐʃiːt/
+### Unterschied | /ˈʊntɐʃiːt/
 - 품사: 명사
 - 뜻:
   1. 차이
@@ -1568,7 +1568,7 @@
   - vol7-16 / 기본 대화 1
 - 상태: draft
 
-### unterschiede | /ˈʊntɐʃiːdə/
+### Unterschiede | /ˈʊntɐʃiːdə/
 - 품사: 명사
 - 뜻:
   1. 차이점
@@ -1623,7 +1623,7 @@
   - vol7-11 / 기본 대화 1
 - 상태: draft
 
-### unterschrift | /ˈʊntɐʃʁɪft/
+### Unterschrift | /ˈʊntɐʃʁɪft/
 - 품사: 명사
 - 뜻:
   1. 서명
@@ -1640,7 +1640,7 @@
   - vol4-08 / 묶음 단어 1
 - 상태: draft
 
-### unterstützung | /ˌʊntɐˈʃtʏt͡sʊŋ/
+### Unterstützung | /ˌʊntɐˈʃtʏt͡sʊŋ/
 - 품사: 명사
 - 뜻:
   1. 지원, 도움
@@ -1659,7 +1659,7 @@
   - vol3-17 / 주요 단어
 - 상태: draft
 
-### untersuchungsergebnisse | /ˌʊntɐˈzuːxʊŋsʔɛɐ̯ˌɡeːpnɪsə/
+### Untersuchungsergebnisse | /ˌʊntɐˈzuːxʊŋsʔɛɐ̯ˌɡeːpnɪsə/
 - 품사: 명사
 - 뜻:
   1. 검사 결과
@@ -1684,7 +1684,7 @@
   - vol6-19 / 묶음 단어 2
 - 상태: draft
 
-### unterzeichnung | /ˌʊntɐˈt͡saɪ̯çnʊŋ/
+### Unterzeichnung | /ˌʊntɐˈt͡saɪ̯çnʊŋ/
 - 품사: 명사
 - 뜻:
   1. 서명
@@ -1717,7 +1717,7 @@
   - vol5-17 / 묶음 단어 1
 - 상태: draft
 
-### update | /ˈapdeɪ̯t/
+### Update | /ˈapdeɪ̯t/
 - 품사: 명사
 - 뜻:
   1. 업데이트
@@ -1725,7 +1725,7 @@
   - vol4-15 / 응용 대화 1
 - 상태: draft
 
-### updates | /ˈapdeɪ̯t͡s/
+### Updates | /ˈapdeɪ̯t͡s/
 - 품사: 명사
 - 뜻:
   1. 업데이트
@@ -1733,7 +1733,7 @@
   - vol5-11 / 기본 대화 1
 - 상태: draft
 
-### urlaub | /ˈuːɐ̯laʊ̯p/
+### Urlaub | /ˈuːɐ̯laʊ̯p/
 - 품사: 명사
 - 뜻:
   1. 휴가
@@ -1741,7 +1741,7 @@
   - vol1-12 / 기본 대화 1
 - 상태: draft
 
-### ursache | /ˈuːɐ̯zaxə/
+### Ursache | /ˈuːɐ̯zaxə/
 - 품사: 명사
 - 뜻:
   1. 원인
